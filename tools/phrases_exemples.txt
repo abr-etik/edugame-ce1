@@ -1,0 +1,289 @@
+# mot du livret | phrase d'exemple dite par Milo
+voici|Voici le nid du faucon.
+deux|Le hibou a deux grands yeux.
+un élève|Un élève lit dans la classe.
+une année|Une année compte douze mois.
+l'école|Je vais à l'école le matin.
+un tableau|La maitresse écrit au tableau.
+la maitresse|La maitresse lit une histoire.
+noter|Je dois noter la date.
+un mot|J'écris un mot dans mon cahier.
+le français|J'apprends le français à l'école.
+découvrir|Nous allons découvrir un nid d'aigle.
+nouvelle|Lila a une nouvelle trousse.
+la classe|La classe est très calme.
+arriver|Le car va arriver bientôt.
+dans|Le hibou dort dans un arbre.
+un copain|Tao joue avec un copain.
+retrouver|Je veux retrouver mon livre.
+le car|Le car nous emmène au zoo.
+la cour|Les enfants jouent dans la cour.
+petit|Le faucon crécerelle est petit.
+grand|L'aigle royal est très grand.
+un enfant|Un enfant regarde les oiseaux.
+plus|Le faucon vole plus vite que le pigeon.
+il/elle est (être)|Il est content.
+toujours|Le hibou chasse toujours la nuit.
+beaucoup|Il y a beaucoup d'oiseaux dans le ciel.
+content|Tao est content de son dessin.
+maintenant|Maintenant, il est l'heure de manger.
+ils/elles sont (être)|Ils sont dans la forêt.
+rose|La fleur est rose.
+gros|Le vautour est un gros oiseau.
+la terre|Le ver vit dans la terre.
+un ver|Le merle mange un ver.
+un matin|Un matin, j'ai vu une chouette.
+monsieur|Bonjour monsieur !
+prêter|Tu peux me prêter ta gomme ?
+pour|Ce cadeau est pour toi.
+une loupe|J'observe une plume avec une loupe.
+observer|J'aime observer les oiseaux.
+présenter|Lila va présenter son exposé.
+tout|Il a mangé tout le gâteau.
+le tri|Le tri des déchets protège la nature.
+un exposé|Tao fait un exposé sur les rapaces.
+devant|Le chat est devant la porte.
+une partie|Nous faisons une partie de cartes.
+la pollution|La pollution salit les rivières.
+le déchet|Je jette le déchet dans la poubelle.
+travailler|Les élèves aiment travailler ensemble.
+seulement|Il reste seulement un biscuit.
+le fond|Le poisson nage au fond de l'eau.
+drôle|Ce clown est très drôle.
+regarder|J'aime regarder les étoiles.
+donner|Je vais donner du pain aux canards.
+un cadeau|Tao ouvre un cadeau.
+demander|Je vais demander de l'aide.
+le livre|Le livre parle des aigles.
+aujourd'hui|Aujourd'hui, il fait beau.
+un dragon|Le chevalier combat un dragon.
+madame|Bonjour madame !
+apporter|Tu dois apporter ton cahier.
+une photo|Papa prend une photo du faucon.
+plusieurs|J'ai vu plusieurs buses dans le champ.
+la peur|Le lapin a eu très peur, il tremble de peur.
+un loup|Un loup hurle dans la nuit.
+un éléphant|Un éléphant boit avec sa trompe.
+un chapeau|Le fermier porte un chapeau.
+trop|Cette soupe est trop chaude.
+ils/elles ont (avoir)|Ils ont un chat noir.
+une peluche|Je dors avec une peluche.
+annoncer|La maitresse va annoncer une bonne nouvelle.
+à|Je vais à la piscine.
+au|Je vais au marché.
+un voyage|Le milan noir fait un long voyage.
+la fin|C'est la fin de l'histoire.
+aimer|Les enfants vont aimer ce film.
+ils/elles vont (aller)|Ils vont à la plage.
+la campagne|La buse vit à la campagne.
+la ferme|Les vaches vivent à la ferme.
+un animal|Le lynx est un animal sauvage.
+s'occuper|Il faut s'occuper du chien.
+proposer|Je vais proposer un jeu.
+un marché|Maman achète des fruits au marché.
+inviter|Je vais inviter mes amis.
+les parents|Les parents attendent devant l'école.
+financer|Cette vente sert à financer la sortie.
+la vente|La vente de gâteaux a lieu demain.
+avoir lieu|La fête va avoir lieu dans la cour.
+novembre|En novembre, les feuilles tombent.
+une idée|J'ai une idée géniale !
+après|Après le repas, je joue.
+un vélo|Tao fait du vélo.
+très|Le faucon pèlerin vole très vite.
+la forêt|La chouette hulotte vit dans la forêt.
+un arrêt|Le car fait un arrêt.
+même|Nous avons le même sac.
+voilà|Voilà ton manteau !
+pédaler|J'aime pédaler sur mon vélo.
+à côté de|Le chat dort à côté de moi.
+le château|Le roi vit dans le château.
+préparer|Nous allons préparer un gâteau.
+son|Tao range son cahier.
+sa|Lila range sa trousse.
+le déjeuner|Le déjeuner est prêt.
+la cuisine|Papa fait la cuisine.
+une surprise|J'ai une surprise pour toi.
+une tasse|Je bois dans une tasse.
+du jus|Je bois du jus d'orange.
+le chocolat|J'adore le chocolat.
+du raisin|Je mange du raisin.
+une biscotte|Je mange une biscotte avec du beurre.
+la soupe|La soupe est chaude.
+le poivre|Ne mets pas trop de poivre !
+une carotte|Le lapin croque une carotte.
+avoir besoin|Je vais avoir besoin d'un crayon.
+un potiron|Le potiron est orange.
+souvent|Je vais souvent au parc.
+une soirée|Nous passons une soirée en famille.
+une sœur|Tao a une sœur.
+organiser|Nous allons organiser une fête.
+la maison|La maison a un grand jardin.
+marcher|J'aime marcher dans les bois.
+l'hiver|En hiver, il fait froid.
+dehors|Les enfants jouent dehors.
+proche|L'école est proche de la maison.
+les vacances|Pendant les vacances, je vais à la mer.
+une histoire|Papa lit une histoire.
+heureux|Le chien est heureux.
+la neige|Le harfang est blanc comme la neige.
+chaque|Chaque matin, je me lave les dents.
+écouter|J'aime écouter le chant des oiseaux.
+un manteau|Je mets un manteau quand il fait froid.
+dimanche|Dimanche, nous allons au zoo.
+commencer|La classe va commencer.
+emporter|Je vais emporter mes jumelles.
+comme|Il court comme un guépard.
+compter|Je sais compter jusqu'à mille.
+manquer|Tu vas me manquer.
+un vœu|Je fais un vœu.
+écrire|J'apprends à écrire.
+une carte|J'envoie une carte à ma mamie.
+mercredi|Mercredi, je n'ai pas école.
+un parc|Nous jouons dans un parc.
+une glace|Je mange une glace à la fraise.
+jouer|J'aime jouer au ballon.
+manger|Le faucon va manger.
+la balançoire|Lila monte sur la balançoire.
+un garçon|Un garçon court dans la cour.
+un banc|Je suis assis sur un banc.
+un chemin|Ce chemin va à la forêt.
+la course|Tao gagne la course.
+comment|Comment vas-tu ?
+aussi|Moi aussi, j'aime les rapaces.
+la grammaire|Nous faisons de la grammaire.
+une lettre|J'écris une lettre à mon copain.
+le dictionnaire|Je cherche le mot dans le dictionnaire.
+expliquer|La maitresse va expliquer la règle.
+une voyelle|La lettre a est une voyelle.
+une consonne|La lettre b est une consonne.
+réciter|Je dois réciter ma poésie.
+un pigeon|Un pigeon picore du pain.
+le grenier|La chouette effraie niche dans le grenier.
+gentil|Mon chien est gentil.
+courageux|Le petit oiseau est courageux.
+blessé|Le hibou blessé est soigné.
+une mangeoire|Les mésanges viennent à la mangeoire.
+soigner|Le vétérinaire va soigner la buse.
+le vétérinaire|Le vétérinaire soigne les animaux.
+le sang|Le sang coule de la blessure.
+fabriquer|Nous allons fabriquer un nichoir.
+installer|Nous allons installer la tente.
+un pot|Je range mes crayons dans un pot.
+la peinture|La peinture est encore fraiche.
+vingt|J'ai vingt billes.
+un pinceau|Je peins avec un pinceau.
+rincer|Il faut rincer le pinceau.
+simple|Ce jeu est simple.
+une empreinte|Je vois une empreinte de renard.
+dessiner|J'aime dessiner des aigles.
+une main|Je lève une main.
+une feuille|Une feuille tombe de l'arbre.
+une abeille|Une abeille butine une fleur.
+la citrouille|La citrouille est énorme.
+le soleil|Le soleil brille.
+briller|Les étoiles vont briller cette nuit.
+le voisin|Le voisin a un grand chien.
+vieil|C'est un vieil arbre.
+un épouvantail|Un épouvantail protège le champ.
+tailler|Je dois tailler mon crayon.
+un arbre|Le hibou dort dans un arbre.
+un mois|Les vacances durent un mois.
+un chiot|Le chiot joue avec la balle.
+prochain|Le prochain car arrive.
+loin|Le milan noir part très loin.
+méfiant|Le renard est méfiant.
+bientôt|Ce sera bientôt Noël.
+un panier|Je mets les pommes dans un panier.
+un jouet|Le chiot mordille un jouet.
+acheter|Je vais acheter du pain.
+plein|Le panier est plein.
+une amie|Lila joue avec une amie.
+une bougie|Je souffle une bougie.
+la joie|Le chiot saute de joie.
+une invitée|Une invitée sonne à la porte.
+la venue|Nous attendons la venue de mamie.
+une pâtisserie|Une pâtisserie vend des gâteaux.
+une poupée|La poupée a une robe bleue.
+la journée|La journée est belle.
+une infirmière|Une infirmière soigne le malade.
+une boulangère|La boulangère vend du pain.
+un métier|Vétérinaire est un beau métier.
+leur|Les oiseaux nourrissent leur petit.
+la maman|La maman chouette garde ses œufs.
+une boulangerie|Je vais à la boulangerie.
+visiter|Nous allons visiter un musée.
+déguster|Nous allons déguster une crêpe.
+une écolière|Lila est une écolière.
+fière|Lila est fière de son dessin.
+ancien|Ce château est très ancien.
+un objet|Ce vieux livre est un objet précieux.
+une exposition|Nous visitons une exposition sur les oiseaux.
+beau|Le paon est beau.
+un appareil photo|Papa prend un appareil photo.
+une bille|Je joue avec une bille.
+une affaire|Ce jouet pas cher, c'est une bonne affaire.
+énorme|Le condor est énorme.
+gourmand|Le petit chat est gourmand.
+attraper|Le faucon va attraper un pigeon.
+une assiette|Je pose une assiette sur la table.
+bleu|Le ciel est bleu.
+un gâteau|Mamie fait un gâteau.
+sec|Le pain est sec.
+bon|Ce gâteau est bon.
+partager|Il faut partager le gâteau.
+moelleux|Le gâteau est moelleux.
+un cheval|Un cheval galope dans le pré.
+le journal|Papa lit le journal.
+nombreux|Les oiseaux sont nombreux.
+un oiseau|Un oiseau chante.
+raconter|Je vais te raconter une histoire.
+un article|J'ai lu un article sur les loups.
+un sac|Je range mes affaires dans un sac.
+vert|Le perroquet est vert.
+ranger|Je dois ranger ma chambre.
+une valise|Je prépare une valise.
+impatient|Tao est impatient de partir.
+la météo|La météo annonce de la pluie.
+ensoleillé|Le temps est ensoleillé.
+frais|L'air est frais.
+chaud|Le thé est chaud.
+une chaussette|Je mets une chaussette.
+deuxième|Lila est deuxième à la course.
+rédiger|Je vais rédiger une histoire.
+un texte|Je lis un texte.
+extraordinaire|Cet oiseau est extraordinaire.
+six|J'ai six ans.
+excellent|Ce repas est excellent.
+un séjour|Nous faisons un séjour à la montagne.
+l'extérieur|Le chat joue à l'extérieur.
+un souvenir|C'est un beau souvenir.
+curieux|Le renard est curieux.
+la semaine|La semaine a sept jours.
+une laiterie|Le lait va à la laiterie.
+pendant|Le hibou dort pendant le jour.
+un fromage|Je mange un fromage.
+gouter|Je vais gouter cette tarte.
+le laitier|Le laitier apporte le lait.
+une bouteille|J'ai une bouteille d'eau.
+livrer|Le camion va livrer les colis.
+autrefois|Autrefois, il n'y avait pas de voiture.
+une vache|Une vache broute dans le pré.
+une étoile|Je vois une étoile.
+filant|Un objet filant traverse le ciel.
+le jardin|Le merle chante dans le jardin.
+le ciel|L'aigle plane dans le ciel.
+espérer|On peut espérer du soleil demain.
+l'espace|La fusée part dans l'espace.
+une passion|Les rapaces sont ma passion.
+une planète|La Terre est une planète.
+imaginer|J'aime imaginer des histoires.
+une activité|La pêche est une activité calme.
+dernier|C'est le dernier jour.
+avant|Je me lave les mains avant de manger.
+amusant|Ce jeu est amusant.
+un jeu|Nous jouons à un jeu.
+une sortie|La classe fait une sortie.
+réviser|Je dois réviser mes mots.
+ensemble|Nous jouons ensemble.
+un pique-nique|Nous faisons un pique-nique.

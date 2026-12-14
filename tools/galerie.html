@@ -1,0 +1,6 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Galerie</title>
+<style>body{font-family:sans-serif;display:grid;grid-template-columns:repeat(10,1fr);gap:4px;margin:4px}div{text-align:center;font-size:9px;background:#eef}svg{width:100%}</style>
+<body><script type="module">
+import {ANIMALS} from '../js/data/animals.js'; import {animalSVG, miloSVG} from '../js/art.js';
+document.body.innerHTML = `<div>${miloSVG(ANIMALS)}Milo</div>` + ANIMALS.map(a=>`<div>${animalSVG(a)}${a.nom}</div>`).join('');
+</script>

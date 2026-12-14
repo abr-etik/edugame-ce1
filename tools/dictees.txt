@@ -1,0 +1,32 @@
+# liste | phrase avec groupes séparés par " / " | source (classe = vraie dictée de la classe ; app = proposée par l'appli)
+1|Voici la maitresse. / Elle écrit deux mots / au tableau.|app
+2|Dans la cour, / Tao retrouve un copain / de la classe.|app
+3|Le petit enfant est content : / il a beaucoup de copains.|app
+4|Ce matin, / Tao observe un ver de terre / avec une loupe.|app
+5|Lila présente un exposé / sur le tri / devant toute la classe.|classe
+6|Les élèves regardent le cadeau / au fond de la classe.|classe
+7|Ce matin, / Tao apporte plusieurs photos / en classe.|classe
+8|Ils vont à la campagne / pour s'occuper / des animaux de la ferme.|app
+9|Les élèves proposent / de faire un marché à l'école / et invitent les parents.|classe
+10|Après l'école, / les enfants font du vélo / dans la forêt.|classe
+10|Ils pédalent vite, / très vite même !|classe
+11|Ce matin, / nous préparons / un petit déjeuner surprise.|classe
+12|Tao et Lila ont besoin d'un potiron, / de carottes / et de poivre pour la soupe.|classe
+13|L'hiver, / les enfants marchent dehors / dans la neige.|app
+14|Dimanche, / Lila emporte un manteau / et une carte.|app
+15|Mercredi, / un garçon mange une glace / sur un banc du parc.|app
+16|La maitresse explique / comment écrire / une lettre.|app
+17|Le vétérinaire soigne / un pigeon blessé / dans le grenier.|app
+18|Avec un pinceau, / Lila dessine une main / en peinture.|app
+19|Le soleil brille / sur les feuilles / du vieil arbre.|app
+20|Bientôt, / Tao va acheter / un jouet pour son chiot.|app
+21|Pour la fête, / mon amie allume une bougie : / quelle joie !|app
+22|La boulangère est fière / de son métier.|app
+23|Dans une exposition, / Tao découvre un objet ancien / et un vieil appareil photo.|app
+24|Le gourmand partage / un gâteau moelleux / dans une assiette bleue.|app
+25|À la ferme, / il y a de nombreux animaux : / des chevaux et des oiseaux.|app
+26|Pour les vacances, / Lila range des chaussettes vertes / dans sa valise.|app
+27|Pendant son séjour, / Tao rédige un texte / extraordinaire.|app
+28|Chaque semaine, / le laitier livre le fromage / de la laiterie.|app
+29|Dans le ciel, / les enfants regardent / une étoile filante.|app
+30|Avant les vacances, / les enfants font une sortie / amusante.|app

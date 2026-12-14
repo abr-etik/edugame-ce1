@@ -1,0 +1,576 @@
+{
+ "source": "Graphémo CE1-CE2, Mon livret de mots, Thème 1 (MDI 2023)",
+ "note": "Orthographe rectifiée du livret conservée (maitresse, gouter). Listes 1 à 12 déjà apprises (décembre 2026).",
+ "listes": [
+  {
+   "numero": 1,
+   "theme": 1,
+   "titre": "L'alphabet",
+   "niveau1": [
+    "voici",
+    "deux",
+    "un élève",
+    "une année",
+    "l'école"
+   ],
+   "niveau2": [
+    "un tableau",
+    "la maitresse",
+    "noter",
+    "un mot",
+    "le français"
+   ]
+  },
+  {
+   "numero": 2,
+   "theme": 1,
+   "titre": "La combinaison des lettres",
+   "niveau1": [
+    "découvrir",
+    "la maitresse",
+    "nouvelle",
+    "la classe",
+    "arriver"
+   ],
+   "niveau2": [
+    "dans",
+    "un copain",
+    "retrouver",
+    "le car",
+    "la cour"
+   ]
+  },
+  {
+   "numero": 3,
+   "theme": 1,
+   "titre": "Les lettres finales muettes",
+   "niveau1": [
+    "petit",
+    "grand",
+    "un enfant",
+    "plus",
+    "il/elle est (être)"
+   ],
+   "niveau2": [
+    "toujours",
+    "beaucoup",
+    "content",
+    "maintenant",
+    "ils/elles sont (être)"
+   ]
+  },
+  {
+   "numero": 4,
+   "theme": 1,
+   "titre": "La lettre r",
+   "niveau1": [
+    "rose",
+    "gros",
+    "la terre",
+    "un ver",
+    "un matin"
+   ],
+   "niveau2": [
+    "monsieur",
+    "prêter",
+    "pour",
+    "une loupe",
+    "observer"
+   ]
+  },
+  {
+   "numero": 5,
+   "theme": 1,
+   "titre": "La lettre t",
+   "niveau1": [
+    "présenter",
+    "tout",
+    "le tri",
+    "un exposé",
+    "devant"
+   ],
+   "niveau2": [
+    "une partie",
+    "la pollution",
+    "le déchet",
+    "travailler",
+    "seulement"
+   ]
+  },
+  {
+   "numero": 6,
+   "theme": 1,
+   "titre": "La lettre d",
+   "niveau1": [
+    "le fond",
+    "drôle",
+    "regarder",
+    "donner",
+    "un cadeau"
+   ],
+   "niveau2": [
+    "demander",
+    "le livre",
+    "aujourd'hui",
+    "un dragon",
+    "madame"
+   ]
+  },
+  {
+   "numero": 7,
+   "theme": 1,
+   "titre": "La lettre p",
+   "niveau1": [
+    "apporter",
+    "une photo",
+    "plusieurs",
+    "la peur",
+    "un loup"
+   ],
+   "niveau2": [
+    "un éléphant",
+    "un chapeau",
+    "trop",
+    "ils/elles ont (avoir)",
+    "une peluche"
+   ]
+  },
+  {
+   "numero": 8,
+   "theme": 1,
+   "titre": "La lettre a",
+   "niveau1": [
+    "annoncer",
+    "à/au",
+    "un voyage",
+    "la fin",
+    "aimer"
+   ],
+   "niveau2": [
+    "ils/elles vont (aller)",
+    "la campagne",
+    "la ferme",
+    "un animal",
+    "s'occuper"
+   ]
+  },
+  {
+   "numero": 9,
+   "theme": 1,
+   "titre": "La lettre e",
+   "niveau1": [
+    "proposer",
+    "un marché",
+    "inviter",
+    "les parents",
+    "financer"
+   ],
+   "niveau2": [
+    "la vente",
+    "avoir lieu",
+    "novembre",
+    "une idée",
+    "content"
+   ]
+  },
+  {
+   "numero": 10,
+   "theme": 1,
+   "titre": "Les accents",
+   "niveau1": [
+    "après",
+    "un vélo",
+    "très",
+    "la forêt",
+    "un arrêt"
+   ],
+   "niveau2": [
+    "même",
+    "voilà",
+    "pédaler",
+    "à côté de",
+    "le château"
+   ]
+  },
+  {
+   "numero": 11,
+   "theme": 1,
+   "titre": "La lettre s",
+   "niveau1": [
+    "préparer",
+    "son/sa",
+    "le déjeuner",
+    "la cuisine",
+    "une surprise"
+   ],
+   "niveau2": [
+    "une tasse",
+    "du jus",
+    "le chocolat",
+    "du raisin",
+    "une biscotte"
+   ]
+  },
+  {
+   "numero": 12,
+   "theme": 1,
+   "titre": "La lettre o",
+   "niveau1": [
+    "la soupe",
+    "le poivre",
+    "une carotte",
+    "avoir besoin",
+    "un potiron"
+   ],
+   "niveau2": [
+    "souvent",
+    "une soirée",
+    "une sœur",
+    "organiser",
+    "la maison"
+   ]
+  },
+  {
+   "numero": 13,
+   "theme": 1,
+   "titre": "La lettre h",
+   "niveau1": [
+    "marcher",
+    "l'hiver",
+    "dehors",
+    "proche",
+    "les vacances"
+   ],
+   "niveau2": [
+    "une histoire",
+    "heureux",
+    "la neige",
+    "chaque",
+    "écouter"
+   ]
+  },
+  {
+   "numero": 14,
+   "theme": 1,
+   "titre": "La lettre m",
+   "niveau1": [
+    "un manteau",
+    "dimanche",
+    "commencer",
+    "emporter",
+    "comme"
+   ],
+   "niveau2": [
+    "compter",
+    "manquer",
+    "un vœu",
+    "écrire",
+    "une carte"
+   ]
+  },
+  {
+   "numero": 15,
+   "theme": 1,
+   "titre": "La lettre c",
+   "niveau1": [
+    "mercredi",
+    "un parc",
+    "une glace",
+    "jouer",
+    "manger"
+   ],
+   "niveau2": [
+    "la balançoire",
+    "un garçon",
+    "un banc",
+    "un chemin",
+    "la course"
+   ]
+  },
+  {
+   "numero": 16,
+   "theme": 1,
+   "titre": "Les consonnes doubles",
+   "niveau1": [
+    "comment",
+    "aussi",
+    "la grammaire",
+    "une lettre",
+    "travailler"
+   ],
+   "niveau2": [
+    "le dictionnaire",
+    "expliquer",
+    "une voyelle",
+    "une consonne",
+    "réciter"
+   ]
+  },
+  {
+   "numero": 17,
+   "theme": 1,
+   "titre": "La lettre g",
+   "niveau1": [
+    "un pigeon",
+    "le grenier",
+    "gentil",
+    "courageux",
+    "blessé"
+   ],
+   "niveau2": [
+    "une mangeoire",
+    "soigner",
+    "le vétérinaire",
+    "le sang",
+    "fabriquer"
+   ]
+  },
+  {
+   "numero": 18,
+   "theme": 1,
+   "titre": "La lettre i",
+   "niveau1": [
+    "installer",
+    "un pot",
+    "la peinture",
+    "vingt",
+    "un pinceau"
+   ],
+   "niveau2": [
+    "rincer",
+    "simple",
+    "une empreinte",
+    "dessiner",
+    "une main"
+   ]
+  },
+  {
+   "numero": 19,
+   "theme": 1,
+   "titre": "La lettre i (suite)",
+   "niveau1": [
+    "une feuille",
+    "une abeille",
+    "la citrouille",
+    "le soleil",
+    "briller"
+   ],
+   "niveau2": [
+    "le voisin",
+    "vieil",
+    "un épouvantail",
+    "tailler",
+    "un arbre"
+   ]
+  },
+  {
+   "numero": 20,
+   "theme": 1,
+   "titre": "Les graphies proches",
+   "niveau1": [
+    "un mois",
+    "un chiot",
+    "prochain",
+    "loin",
+    "méfiant"
+   ],
+   "niveau2": [
+    "bientôt",
+    "un panier",
+    "un jouet",
+    "acheter",
+    "plein"
+   ]
+  },
+  {
+   "numero": 21,
+   "theme": 1,
+   "titre": "Le e final dans les noms féminins",
+   "niveau1": [
+    "une amie",
+    "une bougie",
+    "la joie",
+    "fabriquer",
+    "une invitée"
+   ],
+   "niveau2": [
+    "la venue",
+    "une pâtisserie",
+    "une poupée",
+    "prêter",
+    "la journée"
+   ]
+  },
+  {
+   "numero": 22,
+   "theme": 1,
+   "titre": "Le féminin des mots en -er et en -ier",
+   "niveau1": [
+    "une infirmière",
+    "une boulangère",
+    "un métier",
+    "leur",
+    "la maman"
+   ],
+   "niveau2": [
+    "une boulangerie",
+    "visiter",
+    "déguster",
+    "une écolière",
+    "fière"
+   ]
+  },
+  {
+   "numero": 23,
+   "theme": 1,
+   "titre": "Le féminin des adjectifs",
+   "niveau1": [
+    "ancien",
+    "un objet",
+    "une exposition",
+    "beau",
+    "heureux"
+   ],
+   "niveau2": [
+    "vieil",
+    "un appareil photo",
+    "une bille",
+    "une affaire",
+    "énorme"
+   ]
+  },
+  {
+   "numero": 24,
+   "theme": 1,
+   "titre": "Le genre des noms et adjectifs",
+   "niveau1": [
+    "gourmand",
+    "une surprise",
+    "attraper",
+    "une assiette",
+    "bleu"
+   ],
+   "niveau2": [
+    "un gâteau",
+    "sec",
+    "bon",
+    "partager",
+    "moelleux"
+   ]
+  },
+  {
+   "numero": 25,
+   "theme": 1,
+   "titre": "Le nombre des noms",
+   "niveau1": [
+    "un animal",
+    "un cheval",
+    "bientôt",
+    "la ferme",
+    "le journal"
+   ],
+   "niveau2": [
+    "nombreux",
+    "un oiseau",
+    "raconter",
+    "à côté de",
+    "un article"
+   ]
+  },
+  {
+   "numero": 26,
+   "theme": 1,
+   "titre": "Le nombre des adjectifs",
+   "niveau1": [
+    "un sac",
+    "vert",
+    "ranger",
+    "une valise",
+    "impatient"
+   ],
+   "niveau2": [
+    "la météo",
+    "ensoleillé",
+    "frais",
+    "chaud",
+    "une chaussette"
+   ]
+  },
+  {
+   "numero": 27,
+   "theme": 1,
+   "titre": "La lettre x",
+   "niveau1": [
+    "deuxième",
+    "rédiger",
+    "un texte",
+    "extraordinaire",
+    "six"
+   ],
+   "niveau2": [
+    "excellent",
+    "un séjour",
+    "l'extérieur",
+    "un souvenir",
+    "curieux"
+   ]
+  },
+  {
+   "numero": 28,
+   "theme": 1,
+   "titre": "Les mots dérivés",
+   "niveau1": [
+    "la semaine",
+    "une laiterie",
+    "pendant",
+    "un fromage",
+    "gouter"
+   ],
+   "niveau2": [
+    "le laitier",
+    "une bouteille",
+    "livrer",
+    "autrefois",
+    "une vache"
+   ]
+  },
+  {
+   "numero": 29,
+   "theme": 1,
+   "titre": "Les accords dans le groupe nominal",
+   "niveau1": [
+    "une étoile",
+    "filant",
+    "le jardin",
+    "le ciel",
+    "un vœu"
+   ],
+   "niveau2": [
+    "espérer",
+    "l'espace",
+    "une passion",
+    "une planète",
+    "imaginer"
+   ]
+  },
+  {
+   "numero": 30,
+   "theme": 1,
+   "titre": "L'accord sujet-verbe",
+   "niveau1": [
+    "une activité",
+    "dernier",
+    "avant",
+    "les vacances",
+    "amusant"
+   ],
+   "niveau2": [
+    "un jeu",
+    "une sortie",
+    "réviser",
+    "ensemble",
+    "un pique-nique"
+   ]
+  }
+ ]
+}
