@@ -11,6 +11,7 @@ ressources/          Savoirs communs à tous les projets
   02-pedagogie-cognitive.md   Mémorisation, répétition espacée, gestion des erreurs
   03-game-design.md           Bonnes pratiques et recettes de game design pour enfants
   04-analyse-mathisse.md      Analyse du jeu de calcul Mathisse, modèle choisi par le parent
+  05-fautes-plausibles.md     Typologie des erreurs (Catach) et fabrication de fautes plausibles
   donnees/                    Données réutilisables (listes Graphémo, thème 1)
 
 projets/             Une application par dossier, chacune autonome
