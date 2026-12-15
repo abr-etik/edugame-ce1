@@ -88,7 +88,7 @@ D'après le parent, il sait déjà :
 | 29 | Les accords dans le groupe nominal |
 | 30 | L'accord sujet-verbe |
 
-Les mots de ces listes sont dans le fichier JSON. Leur analyse (difficultés, pièges) est dans `01-programme-ce1.md` §4.6. À partir de la liste 21, le livret passe des **graphies** aux **accords** (genre, nombre, sujet-verbe).
+Les mots de ces listes sont dans le fichier JSON. Leur analyse (difficultés, pièges) est dans `01-programme-ce1.md` §4.5. À partir de la liste 21, le livret passe des **graphies** aux **accords** (genre, nombre, sujet-verbe).
 
 ### Dictées de la classe
 
@@ -131,14 +131,19 @@ Mathisse n'a pas de licence. On peut s'inspirer de ses idées, mais pas reprendr
 
 Son analyse détaillée est dans `04-analyse-mathisse.md`, et les principes généraux de game design dans `03-game-design.md`.
 
-## Questions encore ouvertes (à poser au parent si un projet en a besoin)
+## Réponses et décisions du parent (décembre 2026)
 
-- **Niveaux de liste :** l'enfant apprend-il les deux niveaux (• et ••) de chaque liste, ou seulement l'un des deux ?
-- **Calendrier :** quel jour a lieu la dictée de la semaine ? Quand arrive la liste 13 ?
-- **Forme des dictées :** sont-elles préparées en classe (texte étudié avant) ? Combien de mots ou de phrases ?
-- **Temps de jeu :** combien de temps par jour, et à quel moment (devoirs, temps libre) ?
-- **Voix :** le parent est-il prêt à enregistrer les mots de la semaine ? Une voix est-elle indispensable ?
-- **Écriture :** les mots doivent-ils être affichés en cursive, comme à l'école, ou en script ?
-- **Installation :** l'installation par lien (web) reste-t-elle obligatoire, ou un fichier d'application Android (APK, comme Mathisse) est-il acceptable ?
-- **Style graphique :** animaux réalistes, stylisés ou mignons ? Rapaces au centre, ou autre univers ?
-- **Lien entre les jeux :** le jeu de français et le jeu de maths doivent-ils partager un univers, une monnaie ou une progression ?
+**Apprentissage des listes**
+- L'enfant doit apprendre **les deux niveaux (• et ••)** de chaque liste.
+- La dictée de la semaine a lieu **le lundi**.
+- La liste 13 a été faite cette semaine, ou le sera la semaine de la rentrée de janvier 2027.
+- Les mots sont étudiés avant la dictée. Le parent ne sait pas si le texte des dictées est préparé en classe.
+- À l'école, l'enfant écrit les mots **en cursive**.
+
+**Le jeu de français**
+- **Périmètre :** on commence par le **jeu de français seul**. Le jeu de maths viendra plus tard, comme une évolution.
+- **Durée :** des **parties courtes, de 1 à 3 minutes**. Le temps de jeu est limité, pour donner envie de rejouer et éviter la lassitude.
+- **Correction des erreurs :** le parent est ouvert à plusieurs façons de faire, mais la **priorité va au plaisir de jouer**, pour que l'enfant ait envie d'apprendre.
+- **Voix :** elle n'est **pas indispensable**. Si elle est utile, le parent peut **enregistrer sa propre voix** sur les mots, ou on peut utiliser une **voix générique plus ludique**.
+- **Installation :** une page web, comme Mathisse (https://cosmith.github.io/mathisse/). Ce mode est très pratique à l'usage et convient au parent.
+- **Style graphique :** le parent veut **voir des propositions** avant de choisir.
