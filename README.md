@@ -10,6 +10,7 @@ ressources/          Savoirs communs à tous les projets
   01-programme-ce1.md         Programme officiel et progressions (calcul, orthographe)
   02-pedagogie-cognitive.md   Mémorisation, répétition espacée, gestion des erreurs
   03-game-design.md           Bonnes pratiques et recettes de game design pour enfants
+  04-analyse-mathisse.md      Analyse du jeu de calcul Mathisse, modèle choisi par le parent
   donnees/                    Données réutilisables (listes Graphémo, thème 1)
 
 projets/             Une application par dossier, chacune autonome

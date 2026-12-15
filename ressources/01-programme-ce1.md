@@ -265,7 +265,7 @@ Le programme prévoit la **pratique de différentes formes de dictées** pour fa
 
 ---
 
-## 4. Analyse des 12 listes et des 7 dictées de l'enfant
+## 4. Analyse des listes et des dictées de l'enfant
 
 ### 4.1 Tableau d'analyse des listes (méthode Graphémo)
 
@@ -379,6 +379,37 @@ Légende des difficultés (à utiliser comme **étiquettes** dans les données) 
 - **Audio** : prévoir des **enregistrements** (par exemple la voix du parent, via un enregistreur intégré dans l'espace parent) **plutôt que la synthèse vocale seule**. La synthèse Android hors ligne (fr-FR) est un secours possible, mais elle prononce mal certains mots (*monsieur*, liaisons, *ils pédalent*). Pour les **homophones** (*ver*, *son*, *est*), toujours lire le mot **dans une phrase de contexte** puis seul : « un ver… un ver de terre… un ver ».
 - **Clavier** : clavier **intégré à l'app**, en AZERTY simplifié, sans prédiction ni correction automatique, avec une rangée d'accents (é è ê à â ô î ç œ) et l'apostrophe. Le clavier système proposerait des corrections et fausserait l'exercice.
 - **Hors ligne** : toutes les données (listes, phrases, audio) sont embarquées. L'espace parent permet d'**ajouter la liste de la semaine** : saisie des mots, enregistrement audio, étiquettes proposées automatiquement par des heuristiques (lettre finale muette si le mot finit par t, d, s, p, x ; accents détectés ; doubles consonnes détectées).
+
+### 4.6 Analyse des listes à venir (13 à 30)
+
+Ces listes seront étudiées une par semaine jusqu'à la fin de l'année. Les mêmes étiquettes de difficulté s'appliquent (§4.1). L'analyse ci-dessous a été faite à partir du livret ; aucune dictée de classe n'est encore connue pour ces listes.
+
+| # | Thème | Mots | Difficultés principales | Erreurs probables |
+|---|---|---|---|---|
+| 13 | La lettre h | marcher, l'hiver, dehors, proche, les vacances / une histoire, heureux, la neige, chaque, écouter | **h muet** en début de mot (*hiver*, *histoire*, *heureux*) et au milieu (*dehors*) ; *l'hiver* (élision) ; *vacances* (toujours au pluriel, c = [s]) ; *heureux* (eu, -eux) ; *neige* (ei, g = [ʒ]) ; *chaque* (qu) | « l'iver », « istoire », « eureux », « deor », « vacance », « nège », « chake » |
+| 14 | La lettre m | un manteau, dimanche, commencer, emporter, comme / compter, manquer, un vœu, écrire, une carte | **m devant p** (*emporter*, *compter*) ; mm (*commencer*, *comme*) ; *compter* (**p muet**) ; *vœu* (œu) ; *manteau* (eau) ; *manquer* (qu) | « anporter », « conter », « comencer », « come », « veu », « manto » |
+| 15 | La lettre c | mercredi, un parc, une glace, jouer, manger / la balançoire, un garçon, un banc, un chemin, la course | **c = [k] ou [s]** selon la voyelle ; **ç** devant a, o (*balançoire*, *garçon*) ; *banc* (**c muet**) ; *parc* (c prononcé) ; *manger* (ge) | « balancoire », « garson », « ban », « glasse », « merkredi » |
+| 16 | Les consonnes doubles | comment, aussi, la grammaire, une lettre, travailler / le dictionnaire, expliquer, une voyelle, une consonne, réciter | **Doubles consonnes** (mm, ss, tt, ll, nn) ; *comment* (ent prononcé [ɑ̃], t muet) ; *dictionnaire* (tion, nn, aire) ; *voyelle* (y, ll) ; *expliquer* (x, qu) ; *réciter* (c = [s]) | « coment », « ausi », « gramère », « létre », « dictionère », « voyèle », « consone » |
+| 17 | La lettre g | un pigeon, le grenier, gentil, courageux, blessé / une mangeoire, soigner, le vétérinaire, le sang, fabriquer | **g = [g] ou [ʒ]** ; **ge devant a, o, u** pour faire [ʒ] (*pigeon*, *courageux*, *mangeoire*) ; *gn* (*soigner*) ; *sang* (**g muet**) ; *gentil* (l muet) ; *grenier* (ier) | « pijon », « courajeux », « manjoire », « san », « genti », « vétérinère » |
+| 18 | La lettre i | installer, un pot, la peinture, vingt, un pinceau / rincer, simple, une empreinte, dessiner, une main | Son [ɛ̃] : **in, im, ein, ain** ; **im devant p** (*simple*, *empreinte* avec em) ; *vingt* (**gt muet**) ; *pot* (t muet) ; *pinceau, rincer* (c = [s]) | « vin », « vain », « painture », « sinple », « anprinte », « min », « po » |
+| 19 | La lettre i (suite) | une feuille, une abeille, la citrouille, le soleil, briller / le voisin, vieil, un épouvantail, tailler, un arbre | **ill / eil / euil / ouil / ail** : *-eil* (masculin) et *-eille* (féminin) ; *vieil* (devant une voyelle) ; *voisin* (s = [z]) | « feuye », « abeil », « soleille », « citrouie », « épouvantaille », « taier » |
+| 20 | Les graphies proches | un mois, un chiot, prochain, loin, méfiant / bientôt, un panier, un jouet, acheter, plein | **oi / oin / ain / ein / ien / ier / et** : graphies proches à l'écrit ; lettres muettes (*mois*, *chiot*, *bientôt*, *jouet*, *méfiant*) | « moi », « chio », « prochin », « louin », « biento », « panié », « jouè », « plin » |
+| 21 | Le e final des noms féminins | une amie, une bougie, la joie, fabriquer, une invitée / la venue, une pâtisserie, une poupée, prêter, la journée | **e muet final des noms féminins** après une voyelle : -ie, -oie, -ue, -ée (*amie*, *joie*, *venue*, *journée*) | « ami », « bougi », « joi », « venu », « poupé », « journé » |
+| 22 | Le féminin des mots en -er / -ier | une infirmière, une boulangère, un métier, leur, la maman / une boulangerie, visiter, déguster, une écolière, fière | **-er → -ère, -ier → -ière** (accent grave) ; *métier* (masculin en -ier) ; *leur* (invariable devant un nom singulier) | « infirmiére », « boulangére », « écolier » pour le féminin, « fiere », « leure » |
+| 23 | Le féminin des adjectifs | ancien, un objet, une exposition, beau, heureux / vieil, un appareil photo, une bille, une affaire, énorme | Féminins irréguliers : **ancien → ancienne**, **beau → belle**, **heureux → heureuse**, **vieil → vieille** ; *objet* (t muet) ; *exposition* (tion) ; *affaire* (ff) | « anciene », « heureuze », « vieile », « objé », « afaire » |
+| 24 | Le genre des noms et adjectifs | gourmand, une surprise, attraper, une assiette, bleu / un gâteau, sec, bon, partager, moelleux | Marque du féminin : **-e** (*gourmande*, *bleue*) ; doublement (**bon → bonne**) ; accent (**sec → sèche**) ; *assiette* (ss, tt) ; *moelleux* (oe, ll) | « gourmant », « bleux », « bone », « sèche » pour le masculin, « asiette », « moileux » |
+| 25 | Le nombre des noms | un animal, un cheval, bientôt, la ferme, le journal / nombreux, un oiseau, raconter, à côté de, un article | **Pluriel en -s, -x, -aux** : *animal → animaux*, *cheval → chevaux*, *journal → journaux*, *oiseau → oiseaux* ; *nombreux* (x final même au singulier) | « animals », « chevals », « journals », « oiseaus », « nombreu » |
+| 26 | Le nombre des adjectifs | un sac, vert, ranger, une valise, impatient / la météo, ensoleillé, frais, chaud, une chaussette | **Pluriel des adjectifs** (*verts*, *chauds*) ; *frais* (s au singulier, invariable au pluriel masculin) ; lettres muettes (*vert*, *chaud*, *impatient*) ; *ensoleillé* (eill) | « vers » pour « verts », « fraix », « chot », « inpatient », « chaussete » |
+| 27 | La lettre x | deuxième, rédiger, un texte, extraordinaire, six / excellent, un séjour, l'extérieur, un souvenir, curieux | **x = [ks], [gz], [z] ou [s]** (*texte*, *deuxième*, *six*) ; *excellent* (xc) ; *curieux* (-eux) | « deuzième », « tekste », « extraordinère », « exelent », « curieu » |
+| 28 | Les mots dérivés | la semaine, une laiterie, pendant, un fromage, gouter / le laitier, une bouteille, livrer, autrefois, une vache | **Famille de mots** pour trouver une lettre (*lait → laiterie, laitier*) ; *goûter / gouter* (deux orthographes acceptées) ; *pendant* (en, an) ; *autrefois* (s final) | « lèterie », « pandant », « boutèye », « autrefoi », « lètier » |
+| 29 | Les accords dans le groupe nominal | une étoile, filant, le jardin, le ciel, un vœu / espérer, l'espace, une passion, une planète, imaginer | **Accord déterminant, nom, adjectif** (*une étoile filante*, *des étoiles filantes*) ; *vœu → vœux* ; *passion* (ss) ; *planète* (è) | « une étoile filant », « des vœus », « pasion », « planéte » |
+| 30 | L'accord sujet-verbe | une activité, dernier, avant, les vacances, amusant / un jeu, une sortie, réviser, ensemble, un pique-nique | **Accord du verbe avec son sujet** (en phrase) ; *jeu → jeux* ; *dernier → dernière* ; *ensemble* (en, em devant b) ; *pique-nique* (trait d'union, qu) | « dernié », « jeus », « ansemble », « piquenique », « amusan » |
+
+**Constats :**
+1. **Listes 13 à 20 :** suite des graphies. Les pièges sont surtout les **valeurs d'une lettre selon le contexte** (c/ç, g/ge, x), les **sons à plusieurs graphies** ([ɛ̃] : in, im, ain, ein ; [j] : ill, eil, ail) et de nouvelles **lettres muettes** (*banc*, *sang*, *vingt*, *compter*).
+2. **Listes 21 à 30 :** le livret passe à l'**orthographe grammaticale** (genre, nombre, accords dans le GN, accord sujet-verbe). Ces notions se travaillent **en contexte** (groupes de mots, phrases), plus seulement sur des mots isolés.
+3. Plusieurs mots ont **deux orthographes admises** (*gouter / goûter*). Il faut les accepter toutes les deux.
+
 
 ---
 

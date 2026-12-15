@@ -1,23 +1,55 @@
-# Contexte : l'enfant et ses apprentissages (fourni par le parent)
+# Contexte : l'enfant, ses apprentissages et les attentes du parent
 
-- Garçon de 7 ans, en CE1 (France), année scolaire 2026-2027 (on est en décembre).
-- Passions : les animaux, surtout les oiseaux, et en premier lieu les rapaces. Il cite facilement plus de 20 rapaces et en reconnaît une partie. Il aime aussi les félins et les autres animaux.
-- Appareil : téléphone Android. Fonctionnement hors ligne, gratuit, sans abonnement.
+Informations fournies par le parent. C'est la source de vérité pour tout projet du dossier `projets/`.
+
+## L'enfant
+
+- Garçon de 7 ans, en CE1 (France), année scolaire 2026-2027. Ce document est à jour en décembre 2026, en période 2.
+- **Un seul joueur.**
+- **Passions :**
+  - les animaux, surtout les oiseaux, et en premier lieu les **rapaces** : il cite facilement plus de 20 rapaces par leur nom et en reconnaît une partie ;
+  - il aime aussi les félins et les autres animaux.
+  - C'est un **connaisseur** : il repère une représentation fausse ou approximative.
+- **Lecture :** il lit presque tous les sons et combinaisons de lettres. Sa fluence (mots lus par minute) n'est pas connue.
+- **Écriture :** à l'école, il écrit en **cursive**.
+
+## Contraintes générales
+
+- **Appareil :** un téléphone Android. Le modèle et la taille d'écran ne sont pas connus.
+- **Hors ligne :** l'application doit fonctionner sans Internet.
+- **Coût :** gratuit, sans abonnement ni achat.
+- **Installation :** le jeu de maths actuel est une application web installée depuis un lien (GitHub Pages, dépôt public `edugame-ce1`). Tout ce qui est dans le dépôt est donc visible publiquement, y compris les listes de mots.
+- **Plusieurs matières :** d'autres matières viendront ; chaque jeu est un projet à part dans `projets/`.
 
 ## Mathématiques (où il en est)
+
 - Additions de nombres à 2 chiffres, jusqu'à 1000, avec retenues.
 - Soustractions de nombres à 2 et 3 chiffres (centaines), avec retenues.
 - Ne connaît pas les nombres négatifs.
 - Prévoir des niveaux qui vont au-delà.
 
 ## Français (où il en est)
-- Une nouvelle liste de mots chaque semaine (méthode « Graphémo », MDI 2023).
-  Chaque liste a 2 niveaux : « • » (niveau 1) et « •• » (niveau 2).
-- Sait remettre les mots d'une phrase dans l'ordre, lire presque tous les sons et
-  combinaisons de lettres, mettre une phrase au pluriel avec les bons accords et
-  conjugaisons, relier infinitif et forme conjuguée, reconnaître les lettres accentuées.
 
-### Listes de mots apprises (12 listes)
+### Ce qu'il sait faire
+
+D'après le parent, il sait déjà :
+- remettre les mots d'une phrase dans l'ordre ;
+- lire presque tous les sons et les combinaisons de lettres ;
+- mettre une phrase au pluriel avec les bons accords et les bonnes conjugaisons ;
+- relier un infinitif et une forme conjuguée ;
+- reconnaître les lettres accentuées.
+
+### Le fonctionnement en classe (méthode Graphémo)
+
+- **Une nouvelle liste de mots chaque semaine**, tirée du livret *Graphémo CE1-CE2, Mon livret de mots, Thème 1* (MDI 2023).
+- Chaque liste est centrée sur **une lettre, un son ou une règle**, et a 2 niveaux : « • » (niveau 1) et « •• » (niveau 2), de 5 mots chacun.
+- **Une dictée de classe** réinvestit les mots de la liste, parfois sous forme de deux phrases (une par niveau).
+- Le livret suit l'**orthographe rectifiée** : « maitresse », « gouter », « fraiche ». L'enfant peut rencontrer les deux formes ; les deux doivent être acceptées.
+- Les 30 listes du livret sont dans `donnees/listes-graphemo-theme1.json`.
+- Les listes **1 à 12 sont apprises**. Les listes **13 à 30 viendront au rythme d'une par semaine** (hors vacances scolaires), donc jusqu'à la fin de l'année scolaire environ.
+
+### Listes déjà apprises (1 à 12)
+
 | # | Thème | Niveau • | Niveau •• |
 |---|---|---|---|
 | 1 | L'alphabet | voici, deux, un élève, une année, l'école | un tableau, la maîtresse, noter, un mot, le français |
@@ -33,24 +65,80 @@
 | 11 | La lettre s | préparer, son/sa, le déjeuner, la cuisine, une surprise | une tasse, du jus, le chocolat, du raisin, une biscotte |
 | 12 | La lettre o | la soupe, le poivre, une carotte, avoir besoin, un potiron | souvent, une soirée, une sœur, organiser, la maison |
 
-### Dernières dictées
-1. « Lila présente un exposé sur le tri devant toute la classe. »
-2. « Les élèves regardent le cadeau au fond de la classe. »
-3. « Ce matin, Tao apporte plusieurs photos en classe. »
-4. « Les élèves proposent de faire un marché à l'école et invitent les parents. »
-5. « Après l'école, les enfants font du vélo dans la forêt. » (niveau suivant : « Ils pédalent vite, très vite même ! »)
-6. « Ce matin, nous préparons un petit déjeuner surprise. »
-7. « Tao et Lila ont besoin d'un potiron, de carottes et de poivre pour la soupe. »
+### Listes à venir (13 à 30)
 
-## Premiers jeux voulus
-1. Un jeu de calcul (avec des niveaux).
-2. Un jeu de dictée (avec des niveaux).
-D'autres matières viendront plus tard : l'architecture doit permettre d'en ajouter.
-Exigence clé : la répétition, surtout après une erreur, pour créer des automatismes.
-Très ludique : niveaux, points, récompenses à débloquer, etc. Thème possible : animaux / rapaces.
+| # | Thème |
+|---|---|
+| 13 | La lettre h |
+| 14 | La lettre m |
+| 15 | La lettre c |
+| 16 | Les consonnes doubles |
+| 17 | La lettre g |
+| 18 | La lettre i |
+| 19 | La lettre i (suite) |
+| 20 | Les graphies proches |
+| 21 | Le e final dans les noms féminins |
+| 22 | Le féminin des mots en -er et en -ier |
+| 23 | Le féminin des adjectifs |
+| 24 | Le genre des noms et des adjectifs |
+| 25 | Le nombre des noms |
+| 26 | Le nombre des adjectifs |
+| 27 | La lettre x |
+| 28 | Les mots dérivés |
+| 29 | Les accords dans le groupe nominal |
+| 30 | L'accord sujet-verbe |
 
-## Mise à jour : listes 13 à 30
-Le livret complet du thème 1 (30 listes) est dans `data/listes-graphemo-theme1.json`.
-Les listes 1 à 12 sont apprises ; 13 à 30 suivront au rythme d'une par semaine.
-Le livret suit l'orthographe rectifiée (« maitresse », « gouter ») : l'application acceptera aussi
-« maîtresse » et « goûter ».
+Les mots de ces listes sont dans le fichier JSON. Leur analyse (difficultés, pièges) est dans `01-programme-ce1.md` §4.6. À partir de la liste 21, le livret passe des **graphies** aux **accords** (genre, nombre, sujet-verbe).
+
+### Dictées de la classe
+
+Ce sont les dictées réellement faites en classe. Chacune porte sur la liste du même numéro. Il n'y a pas de dictée de classe connue pour les listes 1 à 4 et 8.
+
+| Liste | Dictée |
+|---|---|
+| 5 | « Lila présente un exposé sur le tri devant toute la classe. » |
+| 6 | « Les élèves regardent le cadeau au fond de la classe. » |
+| 7 | « Ce matin, Tao apporte plusieurs photos en classe. » |
+| 9 | « Les élèves proposent de faire un marché à l'école et invitent les parents. » |
+| 10 | « Après l'école, les enfants font du vélo dans la forêt. » |
+| 10 (niveau ••) | « Ils pédalent vite, très vite même ! » |
+| 11 | « Ce matin, nous préparons un petit déjeuner surprise. » |
+| 12 | « Tao et Lila ont besoin d'un potiron, de carottes et de poivre pour la soupe. » |
+
+Lila et Tao sont les personnages récurrents des dictées de la classe.
+
+## Exigences du parent
+
+### Exigences de départ (pour tous les jeux)
+- **La répétition**, surtout après une erreur, pour créer des automatismes.
+- **Très ludique :** niveaux, points, récompenses à débloquer.
+- **Thème :** les animaux, les rapaces en premier, puis les félins.
+- Des niveaux qui permettent d'aller au-delà de ce qu'il sait.
+
+### Retour du parent sur la première version (décembre 2026)
+
+La première version (`projets/voyage-rapaces/`) fonctionne. Le parent la juge peut-être pertinente sur le plan éducatif, mais elle ne donne pas envie de jouer :
+- **« le gameplay est horrible » ;**
+- **la voix n'est pas agréable** : c'était la synthèse vocale du téléphone ;
+- **les images d'oiseaux ne sont pas attrayantes** et font « vraiment très jeu pour bébé » ;
+- **la lecture comme l'écriture sont très scolaires** et ne donnent pas envie de jouer ni d'apprendre.
+
+### Référence choisie par le parent
+
+Le jeu de calcul **Mathisse** (github.com/cosmith/mathisse) est jugé « beaucoup plus attrayant pour un enfant ». Le nouveau jeu de français doit être **un jeu à part, sur le modèle de Mathisse**, en transposant au français ce qui le rend attrayant.
+
+Mathisse n'a pas de licence. On peut s'inspirer de ses idées, mais pas reprendre son code, ses images ni ses sons.
+
+Son analyse détaillée est dans `04-analyse-mathisse.md`, et les principes généraux de game design dans `03-game-design.md`.
+
+## Questions encore ouvertes (à poser au parent si un projet en a besoin)
+
+- **Niveaux de liste :** l'enfant apprend-il les deux niveaux (• et ••) de chaque liste, ou seulement l'un des deux ?
+- **Calendrier :** quel jour a lieu la dictée de la semaine ? Quand arrive la liste 13 ?
+- **Forme des dictées :** sont-elles préparées en classe (texte étudié avant) ? Combien de mots ou de phrases ?
+- **Temps de jeu :** combien de temps par jour, et à quel moment (devoirs, temps libre) ?
+- **Voix :** le parent est-il prêt à enregistrer les mots de la semaine ? Une voix est-elle indispensable ?
+- **Écriture :** les mots doivent-ils être affichés en cursive, comme à l'école, ou en script ?
+- **Installation :** l'installation par lien (web) reste-t-elle obligatoire, ou un fichier d'application Android (APK, comme Mathisse) est-il acceptable ?
+- **Style graphique :** animaux réalistes, stylisés ou mignons ? Rapaces au centre, ou autre univers ?
+- **Lien entre les jeux :** le jeu de français et le jeu de maths doivent-ils partager un univers, une monnaie ou une progression ?

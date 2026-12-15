@@ -4,7 +4,7 @@ Ce document s'adresse à toute personne ou tout agent qui conçoit un jeu éduca
 
 Il s'appuie sur trois sources :
 - la recherche en game design et en psychologie de l'apprentissage (sources en fin de document) ;
-- l'analyse d'un jeu de calcul réussi, [Mathisse](https://github.com/cosmith/mathisse) ;
+- l'analyse d'un jeu de calcul réussi, Mathisse (`04-analyse-mathisse.md`) ;
 - l'échec de notre première version du « Voyage des Rapaces », jugée trop scolaire.
 
 **Mode d'emploi pour un agent :**
