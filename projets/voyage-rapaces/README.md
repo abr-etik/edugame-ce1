@@ -4,7 +4,7 @@ Jeu éducatif pour un enfant de CE1 : **calcul** (mental et posé) et **dictée*
 
 ## Installer sur un téléphone Android
 
-1. Ouvrir dans **Chrome** : https://abr-etik.github.io/edugame-voyage-rapaces/projets/voyage-rapaces/
+1. Ouvrir dans **Chrome** : https://abr-etik.github.io/edugame-ce1/projets/voyage-rapaces/
 2. Menu ⋮ › **Ajouter à l'écran d'accueil** (ou « Installer l'application »).
 3. Pour la voix hors connexion : Paramètres Android › Système › Langue et saisie › Synthèse vocale › moteur Google › ⚙️ › Installer les données vocales › **Français (France)**.
 

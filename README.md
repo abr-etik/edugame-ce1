@@ -22,7 +22,7 @@ Chaque projet a son propre `README.md` (installation, fonctionnement) et son dos
 
 | Projet | Matières | Lien |
 |---|---|---|
-| [Le Grand Voyage des Rapaces](projets/voyage-rapaces/) | Calcul, dictée | https://abr-etik.github.io/edugame-voyage-rapaces/projets/voyage-rapaces/ |
+| [Le Grand Voyage des Rapaces](projets/voyage-rapaces/) | Calcul, dictée | https://abr-etik.github.io/edugame-ce1/projets/voyage-rapaces/ |
 
 ## Ajouter un projet
 
