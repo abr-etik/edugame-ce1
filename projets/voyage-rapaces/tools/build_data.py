@@ -1,8 +1,8 @@
-"""Génère js/data/listes.js à partir du livret (data/) et des phrases (tools/).
-Usage : python3 tools/build_data.py  (depuis la racine du dépôt)"""
+"""Génère js/data/listes.js à partir du livret (ressources/donnees/) et des phrases (tools/).
+Usage : python3 tools/build_data.py  (depuis le dossier du projet)"""
 import json, os
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-listes = json.load(open(os.path.join(R, 'data/listes-graphemo-theme1.json')))['listes']
+listes = json.load(open(os.path.join(R, '..', '..', 'ressources', 'donnees', 'listes-graphemo-theme1.json')))['listes']
 ex = {}
 for line in open(os.path.join(R, 'tools/phrases_exemples.txt')):
     line = line.strip()
