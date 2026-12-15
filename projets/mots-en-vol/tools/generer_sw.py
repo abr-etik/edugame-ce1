@@ -4,7 +4,7 @@
 import hashlib, pathlib
 ICI = pathlib.Path(__file__).resolve().parent.parent
 fichiers = ["./", "index.html", "manifest.webmanifest"]
-for d in ["css", "js", "data", "fonts", "icons", "audio/voix"]:
+for d in ["css", "js", "data", "fonts", "icons", "img", "audio/voix"]:
     fichiers += sorted(str(p.relative_to(ICI)) for p in (ICI / d).rglob("*") if p.is_file())
 h = hashlib.sha1()
 for f in fichiers[1:]:

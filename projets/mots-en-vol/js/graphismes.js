@@ -1,4 +1,4 @@
-// Dessins vectoriels : décor, œuf, silhouettes de rapaces (proportions réelles).
+// Dessins vectoriels : œuf, plume, nid vu du dessus, silhouettes de secours, icônes.
 
 const P_FAUCON = "M30 14C33 6 47 5 52 13C56 20 56 28 54 34C62 48 66 70 64 92L70 132L62 134L56 108C50 112 40 112 36 104C28 90 26 60 32 40C30 36 28 32 28 28L22 27C23 23 25 21 28 21Z";
 const P_HIBOU = "M20 30L14 4L31 21C37 19 43 19 49 21L66 4L60 30C71 50 71 90 56 108C48 114 32 114 24 108C9 90 9 50 20 30Z";
@@ -25,34 +25,69 @@ export function silhouette(forme, couleur = "#2a1824") {
 
 export function iconeSon(on) {
   return on
-    ? `<svg width="28" height="28" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="#fff"/><path d="M15.5 8.5a5 5 0 010 7M18 6a8.5 8.5 0 010 12" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/></svg>`
-    : `<svg width="28" height="28" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="#fff"/><path d="M16 9l6 6M22 9l-6 6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>`;
+    ? `<svg width="28" height="28" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 010 7M18 6a8.5 8.5 0 010 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>`
+    : `<svg width="28" height="28" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><path d="M16 9l6 6M22 9l-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`;
 }
 export const ICONE_HP = `<svg width="34" height="34" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="#3a1d2c"/><path d="M15.5 8.5a5 5 0 010 7M18 6a8.5 8.5 0 010 12" stroke="#3a1d2c" stroke-width="2" fill="none" stroke-linecap="round"/></svg>`;
-export const ICONE_EFFACER = `<svg viewBox="0 0 24 24"><path d="M9 5h11a1 1 0 011 1v12a1 1 0 01-1 1H9l-6-7z" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M12 9l6 6M18 9l-6 6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>`;
-export const ICONE_ENGRENAGE = `<svg width="26" height="26" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2" fill="none" stroke="#fff" stroke-width="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>`;
+export const ICONE_ENGRENAGE = `<svg width="26" height="26" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`;
 export const ICONE_MOT = `<svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="none" stroke="#fff" stroke-width="3"/><path d="M12 22l6 6 11-13" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 export const ICONE_COMBO = `<svg viewBox="0 0 40 40"><path d="M22 3L8 23h10l-2 14 16-21H21z" fill="#ffd27a"/></svg>`;
 
-// --- Décor « Aube sur la falaise » ---
-export function decorAube() {
-  return `<svg viewBox="0 0 390 844" preserveAspectRatio="xMidYMax slice">
-<defs>
-<linearGradient id="d-ciel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#26315c"/><stop offset=".38" stop-color="#8c5a86"/><stop offset=".62" stop-color="#f08a5d"/><stop offset=".78" stop-color="#ffd19a"/></linearGradient>
-<radialGradient id="d-soleil" cx=".3" cy=".66" r=".45"><stop offset="0" stop-color="#fff3cf" stop-opacity=".95"/><stop offset=".2" stop-color="#ffd59a" stop-opacity=".5"/><stop offset="1" stop-color="#ffb070" stop-opacity="0"/></radialGradient>
-<linearGradient id="d-brume" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe2c0" stop-opacity="0"/><stop offset="1" stop-color="#ffe2c0" stop-opacity=".7"/></linearGradient>
-<linearGradient id="d-roche" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b2433"/><stop offset=".5" stop-color="#5a3440"/><stop offset="1" stop-color="#2a1824"/></linearGradient>
-</defs>
-<rect x="-400" y="-400" width="1190" height="1644" fill="#26315c"/>
-<rect width="390" height="844" fill="url(#d-ciel)"/><rect width="390" height="844" fill="url(#d-soleil)"/>
-<circle cx="117" cy="560" r="34" fill="#fff4d6" opacity=".9"/>
-<g class="planeur"><g transform="translate(40 210) scale(.2)" fill="#2b2140" opacity=".7"><path d="${P_PLANEUR}"/></g></g>
-<path d="M-200 560L40 520L80 548L130 500L175 540L220 505L270 545L320 510L600 548V1244H-200Z" fill="#b66a7d" opacity=".55"/>
-<path d="M-200 610L50 575L95 600L150 565L210 602L255 580L300 600L350 570L600 590V1244H-200Z" fill="#8a4a68" opacity=".7"/>
-<rect class="brume" x="-60" y="560" width="510" height="120" fill="url(#d-brume)"/>
-<path d="M-200 700L60 672L120 690L190 660L260 688L320 670L600 684V1244H-200Z" fill="#5b2f4d"/>
-<path d="M300 380L322 372L336 392L352 386L370 410L600 404V1244H262L270 760L258 700L276 640L266 580L284 520L276 460L292 420Z" fill="url(#d-roche)"/>
-<path d="M286 470h40M280 560h48M290 650h38" stroke="#7a4a52" stroke-width="2" opacity=".6"/>
-<g transform="translate(320 314) scale(.6)"><g class="respire" fill="#1d1220" stroke="#1d1220"><path d="${P_FAUCON}"/><path d="M40 108l-3 10h-5M48 109l1 10h-5" stroke-width="3" fill="none"/></g></g>
-</svg>`;
+export function plumeSVG() {
+  return `<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M31 4C14 6 7 18 8 31L5 37L9 35C24 34 33 22 31 4Z" fill="#6cb6ff" stroke="#2a6fc0" stroke-width="2.2" stroke-linejoin="round"/><path d="M29 8L8 34" stroke="#2a6fc0" stroke-width="2"/><path d="M22 14l-7 1M25 19l-8 2M20 25l-7 1" stroke="#2a6fc0" stroke-width="1.4" opacity=".6"/></svg>`;
+}
+
+// --- Nid vu du dessus ---
+// Le nid a une place par œuf nécessaire ; les places se remplissent du centre vers le bord.
+function hasard(graine) {
+  let x = graine;
+  return () => (x = (x * 9301 + 49297) % 233280) / 233280;
+}
+
+export function placesDuNid(n) {
+  for (let rx = 15; rx > 5; rx -= .5) {
+    const pas = rx * 2.4, rayonPas = rx * 2.9, pos = [];
+    for (let k = 0; pos.length < n; k++) {
+      const r = k * rayonPas;
+      if (r > 96) break;
+      const cap = k === 0 ? 1 : Math.floor(2 * Math.PI * r / pas);
+      const depart = k * .7;
+      for (let i = 0; i < cap; i++) {
+        const a = depart + i * 2 * Math.PI / cap;
+        pos.push({ x: Math.cos(a) * r, y: Math.sin(a) * r, a });
+      }
+    }
+    if (pos.length >= n) return { rx, pos: pos.slice(0, n) };
+  }
+  return { rx: 5, pos: [] };
+}
+
+export function nidSVG(n) {
+  const h = hasard(7);
+  let s = `<svg class="nid-svg" viewBox="-160 -160 320 320" aria-hidden="true"><defs>
+  <radialGradient id="nid-creux"><stop offset="0" stop-color="#5a3a1e"/><stop offset=".75" stop-color="#7a5230"/><stop offset="1" stop-color="#8a6038"/></radialGradient>
+  <radialGradient id="nid-coq" cx=".38" cy=".32"><stop offset="0" stop-color="#fffdf6"/><stop offset=".7" stop-color="#efe0c6"/><stop offset="1" stop-color="#d9c2a0"/></radialGradient>
+  <radialGradient id="nid-or" cx=".38" cy=".32"><stop offset="0" stop-color="#fffef8"/><stop offset=".65" stop-color="#fff0cc"/><stop offset="1" stop-color="#f2cf8a"/></radialGradient>
+  <filter id="nid-lueur" x="-1" y="-1" width="3" height="3"><feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#ffc94a"/></filter></defs>
+  <circle r="152" fill="#a87a4a"/>`;
+  const teintes = ["#8a5e36", "#b8885a", "#6e4a2a", "#c9a070", "#9a6a3e"];
+  for (let i = 0; i < 220; i++) {
+    const a = h() * 6.283, r = 108 + h() * 44, l = 30 + h() * 40, t = a + 1.57 + (h() - .5) * .9;
+    const x = Math.cos(a) * r, y = Math.sin(a) * r;
+    s += `<path d="M${(x - Math.cos(t) * l / 2).toFixed(1)},${(y - Math.sin(t) * l / 2).toFixed(1)} Q${(x + (h() - .5) * 10).toFixed(1)},${(y + (h() - .5) * 10).toFixed(1)} ${(x + Math.cos(t) * l / 2).toFixed(1)},${(y + Math.sin(t) * l / 2).toFixed(1)}" stroke="${teintes[i % 5]}" stroke-width="${(2 + h() * 3).toFixed(1)}" fill="none" stroke-linecap="round"/>`;
+  }
+  s += `<circle r="112" fill="url(#nid-creux)"/>`;
+  for (let i = 0; i < 60; i++) {
+    const a = h() * 6.283, r = h() * 104, t = h() * 6.28, l = 14 + h() * 20;
+    s += `<path d="M${(Math.cos(a) * r).toFixed(1)},${(Math.sin(a) * r).toFixed(1)} l${(Math.cos(t) * l).toFixed(1)},${(Math.sin(t) * l).toFixed(1)}" stroke="#9a7048" stroke-width="1.6" opacity=".5"/>`;
+  }
+  const { rx, pos } = placesDuNid(n), ry = rx * 1.3;
+  pos.forEach((p, i) => {
+    const rot = (p.a * 57.3 + 90 + (h() - .5) * 30).toFixed(0);
+    s += `<g class="place" data-i="${i}" transform="translate(${p.x.toFixed(1)},${p.y.toFixed(1)}) rotate(${rot})">
+<ellipse class="vide" rx="${rx}" ry="${ry}" fill="#ffffff18" stroke="#fff" stroke-width="2" stroke-dasharray="4 4" opacity=".7"/>
+<g class="oeuf"><ellipse rx="${rx}" ry="${ry}" fill="#00000030" transform="translate(3,4)"/><ellipse class="coq" rx="${rx}" ry="${ry}" fill="url(#nid-coq)" stroke="#c9a57a" stroke-width="1.2"/>
+<circle cx="${(-rx * .3).toFixed(1)}" cy="${(-ry * .2).toFixed(1)}" r="${(rx * .14).toFixed(1)}" fill="#b08860"/><circle cx="${(rx * .3).toFixed(1)}" cy="${(ry * .3).toFixed(1)}" r="${(rx * .17).toFixed(1)}" fill="#b08860"/><circle cx="${(-rx * .15).toFixed(1)}" cy="${(ry * .5).toFixed(1)}" r="${(rx * .1).toFixed(1)}" fill="#b08860"/></g></g>`;
+  });
+  return s + "</svg>";
 }

@@ -3,8 +3,9 @@
 
 Pour chaque mot de liste :
 - la partie à écrire (cible) et ce qui est déjà écrit autour (déterminant, pronom, contexte) ;
-- le découpage de la cible en morceaux (graphèmes, ou syllabes quand il n'y a pas de piège) ;
-- les pièges plausibles (ressources/05-fautes-plausibles.md §5) ;
+- un contexte quand le son seul ne dit pas comment écrire (« je vais marcher », « il est blessé ») ;
+- les étapes : syllabes écrites (va-can-ces), celles sans piège raccrochées à la suivante ;
+- pour chaque étape, 1 à 3 variantes plausibles (ressources/05-fautes-plausibles.md §5) ;
 - les formes acceptées (orthographe rectifiée et traditionnelle).
 
 Usage : python3 tools/generer_mots.py   (depuis projets/mots-en-vol/)
@@ -136,6 +137,8 @@ MANUEL = {
     "histoire": [("his", ["is"]), ("toi", []), ("re", ["r"])],
     "heureux": [("heu", ["eu"]), ("r", ["rr"]), ("eux", ["eu", "eus", "eut"])],
     "dehors": [("de", []), ("hors", ["ors", "hor", "hort"])],
+    "chaque": [("cha", []), ("que", ["k", "ke", "c"])],
+    "pique-nique": [("pi", []), ("que-", ["k-", "ke-"]), ("ni", []), ("que", ["k", "ke"])],
     "deuxième": [("deu", []), ("x", ["z", "s"]), ("i", []), ("è", ["é", "ai"]), ("me", ["m"])],
     "appareil photo": [("a", []), ("pp", ["p"]), ("areil", ["areille", "arail"]), (" photo", [" foto"])],
 }
@@ -168,6 +171,44 @@ ch ph gn qu gu ge ss tt rr pp nn mm ll cc ff er ez et ée""".split(), key=len, r
 
 def nfc(s):
     return unicodedata.normalize("NFC", s)
+
+
+# Contexte pour lever l'ambiguïté (mêmes sons, autres écritures) : (avant, après).
+CONTEXTE = {
+    "blessé": ("il est", ""), "ensoleillé": ("un jour", ""), "nouvelle": ("une", "maison"),
+    "fière": ("elle est", ""), "bleu": ("un ciel", ""), "beau": ("un", "jour"),
+    "gentil": ("il est", ""), "vert": ("un arbre", ""), "petit": ("un", "chat"),
+    "grand": ("un", "arbre"), "chaud": ("il fait", ""), "sec": ("un temps", ""),
+    "bon": ("un", "gâteau"), "ancien": ("un", "château"), "prochain": ("le", "bus"),
+    "dernier": ("le", "jour"), "content": ("il est", ""), "vingt": ("", "ans"),
+    "deux": ("", "chats"), "trop": ("", "grand"), "frais": ("un jus", ""),
+    "gros": ("un", "chien"), "drôle": ("un film", ""), "rose": ("une", ""),
+    "méfiant": ("il est", ""), "impatient": ("il est", ""), "amusant": ("un jeu", ""),
+    "filant": ("un", "nuage"), "excellent": ("un", "gâteau"), "heureux": ("il est", ""),
+    "curieux": ("il est", ""), "courageux": ("il est", ""), "moelleux": ("un gâteau", ""),
+    "nombreux": ("ils sont", ""), "vieil": ("un", "arbre"), "plein": ("un verre", ""),
+    "même": ("le", "jour"), "simple": ("un jeu", ""), "énorme": ("un", "rocher"),
+    "proche": ("tout", ""), "gourmand": ("un chat", ""), "six": ("", "ans"),
+    "s'occuper": ("il va", "du chat"), "deuxième": ("le", "jour"),
+    "extraordinaire": ("un voyage", ""), "dimanche": ("", "matin"), "mercredi": ("", "matin"),
+    "novembre": ("en", ""),
+}
+VERBES_SANS = {"dernier"}
+
+
+def avec_contexte(f):
+    """Ajoute un contexte aux mots seuls quand le son ne suffit pas pour savoir comment écrire."""
+    if f["pre"] or f["post"]:
+        return f
+    c = f["cible"]
+    if c in CONTEXTE:
+        pre, post = CONTEXTE[c]
+    elif c.endswith(("er", "ir", "re")) and c not in VERBES_SANS and " " not in c:
+        pre, post = "je vais", ""   # infinitif : « je vais marcher » (et pas marché)
+    else:
+        return f
+    dit = " ".join(x for x in (pre, c, post) if x).replace("' ", "'")
+    return dict(f, pre=pre, post=post, dit=dit)
 
 
 def normaliser(brut):
@@ -253,6 +294,11 @@ def alternatives(gs, k, mot):
         alts = ["s", "ss"]
     if g == "g" and suiv[:1] in tuple("eiéèy"):
         alts = ["j"]
+    # c dur devant a, o, u : « qu » est une erreur fréquente (vaquances)
+    if g == "c" and suiv[:1] in tuple("aou") and k > 0:
+        alts = ["qu"]
+    if g == "qu":
+        alts = ["c"] if suiv[:1] in tuple("aou") else []
     # x au milieu du mot (= [ks])
     if g == "x" and not fin:
         alts = ["cs"]
@@ -342,6 +388,119 @@ def morceaux_auto(mot):
     return out, alts
 
 
+NON_VOYELLES = {"ge", "gu", "qu", "ill", "gn", "d'"}
+INSEPARABLES_2 = set("lr")
+INSEPARABLES_1 = set("bcdfgptv")
+
+
+def est_voyelle(u):
+    u = u.strip(" -'").lower()
+    if u in NON_VOYELLES or not u:
+        return False
+    return any(c in VOY for c in u)
+
+
+def unites(mot):
+    """Graphèmes (ou morceaux manuels) et leurs pièges, fin muette fusionnée."""
+    if mot in MANUEL:
+        return [m for m, _ in MANUEL[mot]], [list(a) for _, a in MANUEL[mot]]
+    gs = DECOUPES[mot] if DECOUPES.get(mot) else graphemes(mot)
+    assert "".join(gs) == mot, (mot, gs)
+    alts = [alternatives(gs, k, mot) for k in range(len(gs))]
+    fm = fin_muette(gs, mot)
+    if fm is not None:
+        gs = gs[:-2] + [gs[-2] + gs[-1]]
+        alts = alts[:-2] + [[p for p in fm if p != gs[-1]]]
+    # séparateurs collés à l'unité d'avant
+    out, oa = [], []
+    for g, a in zip(gs, alts):
+        if g in (" ", "-", "'") and out:
+            out[-1] += g
+            continue
+        out.append(g)
+        oa.append(a)
+    return out, oa
+
+
+def syllabes(us):
+    """Découpe une suite d'unités en syllabes écrites (va-can-ces, ca-ro-tte, mar-cher).
+    Renvoie des listes d'indices d'unités."""
+    noyaux = [i for i, u in enumerate(us) if est_voyelle(u)]
+    if not noyaux:
+        return [list(range(len(us)))]
+    coupes = []
+    for a, b in zip(noyaux, noyaux[1:]):
+        cons = list(range(a + 1, b))
+        if us[a].endswith((" ", "-", "'")):
+            coupes.append(a + 1)
+            continue
+        if not cons:
+            coupes.append(b)
+        elif us[b][:1].lower() not in VOY:
+            coupes.append(b)   # « tio » commence déjà par sa consonne : dic-tio
+        elif len(cons) == 1:
+            coupes.append(cons[0])
+        else:
+            x, y = us[cons[-2]], us[cons[-1]]
+            if len(x) == 1 and x in INSEPARABLES_1 and y[:1] in INSEPARABLES_2 and len(y) == 1:
+                coupes.append(cons[-2])
+            else:
+                coupes.append(cons[-1])
+    bornes = [0] + coupes + [len(us)]
+    return [list(range(bornes[i], bornes[i + 1])) for i in range(len(bornes) - 1)]
+
+
+def leurres(us, alts, idx):
+    """Variantes plausibles d'une syllabe : un changement d'abord, puis deux."""
+    bon = "".join(us[i] for i in idx)
+    simples, doubles = [], []
+    porteurs = [i for i in idx if alts[i]]
+    for i in porteurs:
+        for a in alts[i]:
+            simples.append("".join(a if j == i else us[j] for j in idx))
+    for n, i in enumerate(porteurs):
+        for j in porteurs[n + 1:]:
+            for a in alts[i][:2]:
+                for b in alts[j][:2]:
+                    doubles.append("".join(a if k == i else b if k == j else us[k] for k in idx))
+    out = []
+    for v in simples + doubles:
+        if v != bon and v not in out:
+            out.append(v)
+    return out
+
+
+def etapes(mot):
+    us, alts = unites(mot)
+    groupes = syllabes(us)
+    # une syllabe qui finit par une consonne double (lett-re) reste avec la suivante
+    i = 0
+    while i < len(groupes) - 1:
+        der = us[groupes[i][-1]]
+        if len(der) == 2 and der[0] == der[1] and not est_voyelle(der):
+            groupes[i:i + 2] = [groupes[i] + groupes[i + 1]]
+        else:
+            i += 1
+    # une syllabe sans piège se raccroche à la suivante (ou à la précédente en fin de mot)
+    fus = []
+    for g in groupes:
+        if fus and not any(alts[i] for i in fus[-1]):
+            fus[-1] = fus[-1] + g
+        else:
+            fus.append(g)
+    if len(fus) > 1 and not any(alts[i] for i in fus[-1]):
+        fus[-2:] = [fus[-2] + fus[-1]]
+    # au plus 4 étapes
+    while len(fus) > 4:
+        k = min(range(len(fus) - 1), key=lambda j: len(fus[j]) + len(fus[j + 1]))
+        fus[k:k + 2] = [fus[k] + fus[k + 1]]
+    res = []
+    for g in fus:
+        res.append(dict(t="".join(us[i] for i in g), leurres=leurres(us, alts, g)))
+    assert "".join(e["t"] for e in res) == mot, (mot, res)
+    return res
+
+
 def variantes(cible):
     """Orthographe rectifiée et traditionnelle : les deux sont acceptées."""
     v = {cible}
@@ -370,19 +529,19 @@ def main():
         for niv in (1, 2):
             for brut in liste[f"niveau{niv}"]:
                 for f in normaliser(brut):
+                    f = avec_contexte(f)
                     cible = f["cible"]
-                    m, alts = morceaux(cible)
-                    pieges = []
-                    for i, a in enumerate(alts):
+                    acc = variantes(cible)
+                    et = etapes(cible)
+                    for k, e in enumerate(et):
                         garde = []
-                        for x in a:
-                            if m[i][-1:] in (" ", "-") and not x.endswith(m[i][-1]):
-                                x += m[i][-1]
-                            # un piège ne doit pas recréer le bon mot, ni être un vrai morceau
-                            essai = m[:i] + [x] + m[i + 1:]
-                            if "".join(essai) not in variantes(cible) and x not in m and x not in garde:
+                        for x in e["leurres"]:
+                            if e["t"][-1:] in (" ", "-") and not x.endswith(e["t"][-1]):
+                                x += e["t"][-1]
+                            mot_faux = "".join(x if j == k else o["t"] for j, o in enumerate(et))
+                            if mot_faux not in acc and x not in garde and x != e["t"]:
                                 garde.append(x)
-                        pieges.append(garde[:4])
+                        e["leurres"] = garde[:3]
                     base = ident(f["dit"])
                     i, mid = 2, base
                     while mid in vus:
@@ -390,7 +549,7 @@ def main():
                     vus.add(mid)
                     mots.append(dict(id=mid, liste=liste["numero"], niveau=niv, source=brut,
                                      pre=f["pre"], cible=cible, post=f["post"], dit=f["dit"],
-                                     morceaux=m, pieges=pieges, acceptes=variantes(cible)))
+                                     etapes=et, acceptes=acc))
     SORTIE.parent.mkdir(parents=True, exist_ok=True)
     titres = {l["numero"]: l["titre"] for l in src["listes"]}
     SORTIE.write_text(json.dumps(dict(source=src["source"], titres=titres, mots=mots), ensure_ascii=False, indent=1))

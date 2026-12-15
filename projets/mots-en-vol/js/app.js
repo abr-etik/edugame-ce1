@@ -1,19 +1,22 @@
-// Mots en vol : navigation, accueil, fin de partie, collection, espace parent.
+// Mots en vol : navigation, accueil, fin de partie (le nid), couvoir, carte des territoires, espace parent.
 import * as son from "./son.js";
 import * as memoire from "./memoire.js";
 import { lire, ecrire, effacer, toutesLesCles, jour } from "./stockage.js";
 import { Partie } from "./partie.js";
-import { RAPACES, oeufsPourEclosion } from "./rapaces.js";
-import { decorAube, oeufSVG, silhouette, iconeSon, ICONE_ENGRENAGE, ICONE_MOT, ICONE_COMBO } from "./graphismes.js";
+import { RAPACES, TERRITOIRES, RARETES, OFFERT, parId, prix, planche, vignette, territoire } from "./rapaces.js";
+import { oeufSVG, plumeSVG, nidSVG, silhouette, iconeSon, ICONE_ENGRENAGE } from "./graphismes.js";
 
 const $ = s => document.querySelector(s);
 const PARTIES_PAR_JOUR = 2;
 const LISTE_PAR_DEFAUT = 13;   // listes 1 à 12 apprises, la 13 en cours (décembre 2026)
 
 let donnees = null, partie = null;
-let profil = lire("profil", null) || {
-  liste: LISTE_PAR_DEFAUT, niveau: .2, nid: 6, eclos: 1, jours: {},
+let profil = lire("profil", null) || {};
+profil = {
+  liste: LISTE_PAR_DEFAUT, niveau: .2, oeufs: 0, plumes: 0, possedes: [OFFERT], compagnon: OFFERT,
+  cible: null, territoires: ["jardins"], prenom: "", jours: {}, ...profil,
 };
+if (profil.nid !== undefined) { profil.oeufs += profil.nid; delete profil.nid; delete profil.eclos; }  // profil de la V1
 const sauverProfil = () => ecrire("profil", profil);
 
 function partiesDuJour() {
@@ -22,6 +25,10 @@ function partiesDuJour() {
   return profil.jours[j];
 }
 const partiesRestantes = () => { const p = partiesDuJour(); return Math.max(0, PARTIES_PAR_JOUR + p.bonus - p.n); };
+const texteParties = n => n === 0 ? "c'était la dernière pour aujourd'hui" : n === 1 ? "encore 1 partie aujourd'hui" : `encore ${n} parties aujourd'hui`;
+const compteur = (svg, n) => `${svg}<span>${n}</span>`;
+const possede = id => profil.possedes.includes(id);
+const ouvert = t => profil.territoires.includes(t);
 
 // --- Écrans ---
 function montrer(id) {
@@ -31,30 +38,35 @@ function montrer(id) {
 
 function accueil() {
   montrer("accueil");
-  const besoin = oeufsPourEclosion(profil.eclos);
-  $("#nid-oeuf").innerHTML = oeufSVG("nid");
-  $("#nid-jauge").style.width = Math.min(100, profil.nid / besoin * 100) + "%";
-  $("#nid-texte").textContent = `${profil.nid} / ${besoin}`;
   $("#btn-son").innerHTML = iconeSon(son.sonActif());
   $("#btn-parent").innerHTML = ICONE_ENGRENAGE;
-  $("#nb-rapaces").textContent = `${profil.eclos} / ${RAPACES.length}`;
-  $(".ico-plume").innerHTML = silhouette("faucon", "#4a2330");
-  $(".ico-plume").style.cssText = "width:26px;height:36px";
-  const reprise = lire("partie", null);
-  const reste = partiesRestantes();
-  const b = $("#btn-jouer");
-  if (reprise) { $("#btn-jouer-txt").textContent = "Continuer"; b.disabled = false; }
-  else if (reste > 0) { $("#btn-jouer-txt").textContent = "Jouer"; b.disabled = false; }
-  else { $("#btn-jouer-txt").textContent = "À demain !"; b.disabled = true; }
-  const total = PARTIES_PAR_JOUR + partiesDuJour().bonus;
-  $("#pastilles").innerHTML = reprise ? "" : Array.from({ length: total }, (_, i) => `<i class="${i < reste ? "" : "vide"}"></i>`).join("");
+  $("#acc-oeufs").innerHTML = compteur(oeufSVG("a"), profil.oeufs);
+  $("#acc-plumes").innerHTML = compteur(plumeSVG(), profil.plumes);
+  $("#ico-couvoir").innerHTML = oeufSVG("t");
+  $("#salut-titre").textContent = profil.prenom ? `Salut ${profil.prenom} !` : "Salut !";
+  // Progrès de la liste en cours et mots à revoir aujourd'hui.
+  const etats = memoire.tousLesEtats(), auj = jour();
+  const liste = donnees.mots.filter(m => m.liste === profil.liste);
+  const vus = liste.filter(m => etats[m.id]?.vu > 0).length;
+  const maitrises = liste.filter(m => (etats[m.id]?.b || 0) >= memoire.BOITE_MAITRISE).length;
+  const dus = donnees.mots.filter(m => m.liste <= profil.liste && etats[m.id]?.vu > 0 && etats[m.id].du <= auj).length;
+  $("#salut-sous").innerHTML = `Liste ${profil.liste}${dus ? ` · <b>${dus} mot${dus > 1 ? "s" : ""}</b> à revoir` : ""}`;
+  $("#b-decouverts").style.width = (vus / Math.max(1, liste.length) * 100) + "%";
+  $("#b-maitrises").style.width = (maitrises / Math.max(1, liste.length) * 100) + "%";
+  $("#n-decouverts").textContent = `${vus}/${liste.length}`;
+  $("#n-maitrises").textContent = `${maitrises}/${liste.length}`;
+  $("#compagnon").src = planche(parId[profil.compagnon]);
+  const reprise = lire("partie", null), reste = partiesRestantes(), b = $("#btn-jouer");
+  if (reprise) { $("#btn-jouer-txt").textContent = "Continuer"; $("#btn-jouer-sous").textContent = "ta partie t'attend"; b.disabled = false; }
+  else if (reste > 0) { $("#btn-jouer-txt").textContent = "Jouer"; $("#btn-jouer-sous").textContent = texteParties(reste); b.disabled = false; }
+  else { $("#btn-jouer-txt").textContent = "À demain !"; $("#btn-jouer-sous").textContent = "tes rapaces se reposent"; b.disabled = true; }
 }
 
 function jouer() {
   son.deverrouiller();
   const reprise = lire("partie", null);
   if (!reprise) {
-    if (partiesRestantes() <= 0) return;
+    if (partiesRestantes() <= 0) return accueil();
     partiesDuJour().n++; sauverProfil();
   }
   montrer("jeu");
@@ -62,53 +74,174 @@ function jouer() {
   partie = new Partie(donnees.mots, {
     listeEnCours: profil.liste,
     niveau: Math.max(0, profil.niveau - .1),   // échauffement : un cran en dessous
+    compagnon: vignette(parId[profil.compagnon]),
     reprise, surFin: fin,
   });
 }
 
+// L'oiseau dont le nid se remplit : celui choisi au couvoir, sinon le moins cher disponible.
+function cibleCourante() {
+  if (profil.cible && !possede(profil.cible)) return parId[profil.cible];
+  return RAPACES.filter(r => !possede(r.id) && r.img && ouvert(r.t)).sort((a, b) => prix(a) - prix(b))[0] || null;
+}
+
+// --- Fin de partie : le nid se remplit, ploc, ploc, ploc ---
 function fin(r) {
   partie = null;
   son.musique(false);
-  if (r.abandon) { profil.niveau = r.niveau; sauverProfil(); return accueil(); }
   profil.niveau = r.niveau;
-  profil.nid += r.oeufs;
-  const eclosions = [];
-  while (profil.eclos < RAPACES.length && profil.nid >= oeufsPourEclosion(profil.eclos)) {
-    profil.nid -= oeufsPourEclosion(profil.eclos);
-    eclosions.push(RAPACES[profil.eclos]);
-    profil.eclos++;
-  }
+  if (r.abandon) { sauverProfil(); return accueil(); }
+  const plumes = Math.floor(r.reussis / 5) + 3 * r.maitrises.length;
+  const avant = profil.oeufs;
+  profil.oeufs += r.oeufs; profil.plumes += plumes;
   sauverProfil();
   montrer("fin");
-  $("#chiffres").innerHTML = [
-    [ICONE_MOT, r.reussis, "mots"], [oeufSVG("f"), r.oeufs, "œufs"], [ICONE_COMBO, r.comboMax, "combo"],
-  ].map(([ico, n, t]) => `<div class="chiffre"><span class="ico">${ico}</span>${n}<small>${t}</small></div>`).join("");
-  const besoin = oeufsPourEclosion(profil.eclos);
-  $("#ligne-forte").innerHTML = r.maitrises.length
-    ? `${r.maitrises.length === 1 ? "1 mot maîtrisé" : r.maitrises.length + " mots maîtrisés"} !`
-    : eclosions.length ? "" : `Prochain rapace : encore ${besoin - profil.nid} œufs`;
-  $("#eclosion").innerHTML = eclosions.length ? `<div class="oeuf-eclot">${oeufSVG("e")}</div>
-    <div class="rapace">${silhouette(eclosions[0].forme, "#fff4e6")}</div><div class="nom">${eclosions[0].nom} !</div>` : "";
-  if (eclosions.length) { setTimeout(son.craquement, 300); setTimeout(son.fanfare, 1300); }
-  $("#revoir").innerHTML = r.aRevoir.length
-    ? `<h3>À revoir, ils reviendront bientôt</h3>` + r.aRevoir.map(m =>
-      `<span class="puce">${m.pre ? `<small>${m.pre} </small>` : ""}${m.cible}${m.post ? `<small> ${m.post}</small>` : ""}</span>`).join("")
-    : "";
-  $("#btn-fin").textContent = "Accueil";
+  const cible = cibleCourante();
+  const P = cible ? prix(cible) : Math.max(10, r.oeufs);
+  const dejaLa = cible ? Math.min(avant, P) : 0;
+  const neufs = Math.min(dejaLa + r.oeufs, P) - dejaLa;
+  const plein = cible && profil.oeufs >= P;
+  $("#fin-titre").textContent = r.reussis ? (profil.prenom ? `Bravo ${profil.prenom} !` : "Bravo !") : "Bien essayé !";
+  $("#fin-sous").innerHTML = cible ? `Le nid de la couvée : <b>${cible.nom}</b>` : "Tes œufs de la partie";
+  $("#nid").innerHTML = nidSVG(P);
+  const places = [...$("#nid").querySelectorAll(".place")];
+  places.slice(0, dejaLa).forEach(p => p.classList.add("plein"));
+  $("#fin-etat").innerHTML = "";
+  neufs && places.slice(dejaLa, dejaLa + neufs).forEach((p, i) => setTimeout(() => {
+    p.classList.add("plein", "neuf", "ploc");
+    son.oeufArrive();
+    if (i === neufs - 1) etatDuNid();
+  }, 700 + i * Math.max(90, Math.min(220, 2400 / neufs))));
+  const etatDuNid = () => {
+    $("#fin-etat").innerHTML = !cible ? "" : plein ? "Le nid est plein ! 🎉" : `Plus que <b>${P - profil.oeufs}</b> œuf${P - profil.oeufs > 1 ? "s" : ""} !`;
+    if (plein) son.fanfare();
+  };
+  if (!neufs) etatDuNid();
+  $("#puces").innerHTML = [
+    `<span class="puce">✅ ${r.reussis} mot${r.reussis > 1 ? "s" : ""}</span>`,
+    `<span class="puce oeufs">${oeufSVG("p1")} +${r.oeufs}</span>`,
+    `<span class="puce plumes">${plumeSVG()} +${plumes}</span>`,
+    r.maitrises.length ? `<span class="puce">⭐ ${r.maitrises.length} maîtrisé${r.maitrises.length > 1 ? "s" : ""}</span>` : "",
+  ].join("");
+  const reste = partiesRestantes();
+  if (plein) {
+    $("#btn-fin-txt").textContent = "Faire éclore !"; $("#btn-fin-sous").textContent = cible.nom;
+    $("#btn-fin").onclick = () => couvoir(cible.id);
+  } else if (reste > 0) {
+    $("#btn-fin-txt").textContent = "Rejouer"; $("#btn-fin-sous").textContent = texteParties(reste);
+    $("#btn-fin").onclick = jouer;
+  } else {
+    $("#btn-fin-txt").textContent = "Accueil"; $("#btn-fin-sous").textContent = "à demain pour d'autres œufs";
+    $("#btn-fin").onclick = () => history.back();
+  }
+  $("#btn-fin-accueil").style.display = plein || reste > 0 ? "" : "none";
 }
 
-function collection() {
-  montrer("collection");
-  $("#grille").innerHTML = RAPACES.map((r, i) => i < profil.eclos
-    ? `<button class="case-rapace" data-i="${i}">${silhouette(r.forme, "#fff4e6")}<span>${r.nom}</span></button>`
-    : `<div class="case-rapace cache">${oeufSVG("g" + i)}<span>?</span></div>`).join("");
+// --- Couvoir : choisir un rapace, le faire éclore, le prendre comme compagnon ---
+let selection = null, onglet = null;
+
+function couvoir(id) {
+  montrer("couvoir");
+  selection = id || profil.cible || profil.compagnon;
+  onglet = parId[selection].t;
+  dessinerCouvoir();
 }
 
-function fiche(i) {
-  const r = RAPACES[i], f = $("#fiche");
-  f.innerHTML = `<div class="carte">${silhouette(r.forme, "#fff4e6")}<h3>${r.nom}</h3><p class="latin">${r.latin}</p><p>${r.fait}</p></div>`;
-  f.classList.add("actif");
-  f.onclick = () => f.classList.remove("actif");
+function vignetteHTML(r, ombre) {
+  return r.img && !ombre ? `<img src="${vignette(r)}" alt="">` : silhouette(r.forme, "#c9bfae");
+}
+
+function dessinerCouvoir() {
+  const r = parId[selection];
+  $("#couv-oeufs").innerHTML = compteur(oeufSVG("k"), profil.oeufs);
+  $("#podium-oiseau").innerHTML = r.img ? `<img class="planche" src="${planche(r)}" alt="${r.nom}">` : silhouette(r.forme, "#c9bfae");
+  $("#podium-nom").textContent = r.nom;
+  $("#podium-fait").textContent = r.img ? r.fait : "Sa planche arrive bientôt.";
+  $("#onglets").innerHTML = TERRITOIRES.map(t => `<button class="onglet ${t.id === onglet ? "actif" : ""} ${ouvert(t.id) ? "" : "ferme"}" data-t="${t.id}">${ouvert(t.id) ? t.ico : "🔒"} ${t.court}</button>`).join("");
+  $("#grille").innerHTML = RAPACES.filter(x => x.t === onglet).map(x => {
+    const badge = x.id === profil.compagnon ? "Compagnon" : possede(x.id) ? "À toi" : x.id === profil.cible ? "Au nid" : "";
+    return `<button class="fiche ${x.id === selection ? "choisie" : ""} ${x.img ? "" : "bientot"}" data-id="${x.id}">
+      <span class="gemme" style="background:${RARETES[x.r].couleur}"></span>${badge ? `<span class="badge">${badge}</span>` : ""}
+      <span class="vignette">${vignetteHTML(x)}</span><span class="nom">${x.nom}</span>
+      <span class="prix">${possede(x.id) ? "✔" : x.img ? oeufSVG("f" + x.id) + prix(x) : "bientôt"}</span></button>`;
+  }).join("");
+  // Bouton d'action
+  const b = $("#btn-couv-action"), P = prix(r);
+  b.disabled = false; b.className = "gros orange";
+  let txt, sous = "", action = null;
+  if (r.id === profil.compagnon) { txt = "Ton compagnon"; sous = "il joue avec toi"; b.disabled = true; }
+  else if (possede(r.id)) { txt = "Choisir comme compagnon"; action = () => { profil.compagnon = r.id; sauverProfil(); son.oeufArrive(); dessinerCouvoir(); }; b.className = "gros vert"; }
+  else if (!r.img) { txt = "Bientôt"; sous = "planche en préparation"; b.disabled = true; }
+  else if (!ouvert(r.t)) { txt = "Territoire à découvrir"; sous = `avec tes plumes, sur ta carte`; action = () => territoires(r.t); b.className = "gros bleue"; }
+  else if (profil.oeufs >= P) { txt = "Faire éclore"; sous = `${P} œufs`; action = () => eclore(r); }
+  else if (profil.cible === r.id) { txt = "Dans ton nid"; sous = `${profil.oeufs} / ${P} œufs`; b.disabled = true; }
+  else { txt = "Mettre au nid"; sous = `${profil.oeufs} / ${P} œufs`; action = () => { profil.cible = r.id; sauverProfil(); son.oeufArrive(); dessinerCouvoir(); }; }
+  $("#couv-action-txt").textContent = txt; $("#couv-action-sous").textContent = sous;
+  b.onclick = action;
+}
+
+function eclore(r) {
+  profil.oeufs -= prix(r);
+  profil.possedes.push(r.id);
+  if (profil.cible === r.id) profil.cible = null;
+  profil.compagnon = r.id;
+  sauverProfil();
+  const v = $("#eclosion");
+  v.innerHTML = `<div class="grand-oeuf craque">${oeufSVG("g")}</div>`;
+  v.classList.add("actif");
+  son.craquement();
+  setTimeout(() => {
+    v.innerHTML = `<img class="ne planche" src="${planche(r)}" alt=""><h2>Bienvenue,<br>${r.nom} !</h2><p style="text-align:center;max-width:320px">${r.fait}</p><button class="gros vert" id="btn-bienvenue">Super !</button>`;
+    son.fanfare();
+    $("#btn-bienvenue").onclick = () => { v.classList.remove("actif"); dessinerCouvoir(); };
+  }, 950);
+}
+
+// --- Carte des territoires : les plumes ouvrent de nouveaux milieux, et leurs rapaces ---
+const CONTOUR_FRANCE = "M150,12 L186,40 L236,54 L268,74 L258,118 L242,140 L258,176 L272,214 L232,240 L190,236 L160,250 L150,286 L110,272 L68,262 L84,202 L78,160 L46,128 L10,112 L28,94 L76,96 L88,76 L112,80 L126,56Z";
+let terrChoisi = null;
+
+const prochainTerritoire = () => TERRITOIRES.filter(t => !ouvert(t.id)).sort((a, b) => a.prix - b.prix)[0];
+
+function territoires(id) {
+  montrer("territoires");
+  terrChoisi = id || prochainTerritoire()?.id || "jardins";
+  dessinerTerritoires();
+}
+
+function dessinerTerritoires() {
+  $("#terr-plumes").innerHTML = compteur(plumeSVG(), profil.plumes);
+  const proch = prochainTerritoire();
+  const liens = TERRITOIRES.slice(1).map(t => `M150,70 L${t.x},${t.y}`).join(" ");
+  $("#france").innerHTML = `<svg viewBox="0 0 300 300">
+    <path d="${CONTOUR_FRANCE}" fill="#e3ead0" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M272,240 l8,-10 l6,14 l-4,22 l-8,-6Z" fill="#e3ead0" stroke="#fff" stroke-width="3"/>
+    <path d="${liens}" stroke="#fff" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round" fill="none"/>
+    ${TERRITOIRES.map(t => {
+      const o = ouvert(t.id), p = proch && t.id === proch.id;
+      return `<g class="zone ${t.id === terrChoisi ? "choisie" : ""}" data-t="${t.id}" transform="translate(${t.x},${t.y})">
+        <circle class="fond" r="24" fill="${o ? "#7ee36a" : p ? "#ffd27a" : "#cfd5dd"}" stroke="#fff" stroke-width="4"/>
+        ${p ? '<circle r="31" fill="none" stroke="#ffb43a" stroke-width="3" stroke-dasharray="6 5"/>' : ""}
+        <text y="8" text-anchor="middle" font-size="21" ${o || p ? "" : 'opacity=".55"'}>${o || p ? t.ico : "🔒"}</text>
+        <text y="41" text-anchor="middle" font-size="12" font-family="Fredoka" fill="#2c2a3a">${t.court}</text></g>`;
+    }).join("")}</svg>`;
+  const t = territoire(terrChoisi), o = ouvert(t.id);
+  const especes = RAPACES.filter(r => r.t === t.id);
+  let bas;
+  if (o) bas = `<button class="gros bleue" id="btn-terr">Voir ses rapaces<small>au couvoir</small></button>`;
+  else {
+    const ok = profil.plumes >= t.prix;
+    bas = `<div class="ligne-prix"><div class="barre"><i class="bleue" style="width:${Math.min(100, profil.plumes / t.prix * 100)}%"></i></div>${plumeSVG()} ${Math.min(profil.plumes, t.prix)} / ${t.prix}</div>
+      <button class="gros ${ok ? "vert" : "bleue"}" id="btn-terr" ${ok ? "" : "disabled"}>${ok ? "Découvrir !" : "Gagne des plumes"}<small>${ok ? `${t.prix} plumes` : "1 plume tous les 5 mots justes"}</small></button>`;
+  }
+  $("#terr-fiche").innerHTML = `<h3>${o ? t.ico : "🔒"} ${t.nom}</h3><p>${especes.map(r => r.nom).join(", ")}</p>
+    <div class="especes">${especes.map(r => vignetteHTML(r, !o)).join("")}</div>${bas}`;
+  $("#btn-terr").onclick = () => {
+    if (o) return couvoir(especes.find(r => r.img)?.id || especes[0].id);
+    profil.plumes -= t.prix; profil.territoires.push(t.id); sauverProfil();
+    son.fanfare();
+    dessinerTerritoires();
+  };
 }
 
 // --- Espace parent (derrière une barrière : appui long, puis une multiplication) ---
@@ -140,13 +273,16 @@ function espaceParent() {
     <p>Les mots de la liste choisie sont nouveaux : ils sont d'abord montrés, puis demandés. Les listes précédentes passent en révision.</p>
     <div class="ligne"><select id="p-liste">${options}</select><button class="btn-p" id="p-declencher">Déclencher</button></div>
     <p id="p-liste-msg"></p></div>
+  <div class="bloc"><h3>Prénom</h3>
+    <div class="ligne"><input type="text" id="p-prenom" value="${profil.prenom.replace(/"/g, "")}" maxlength="20" placeholder="(facultatif)"><button class="btn-p" id="p-prenom-ok">Enregistrer</button></div></div>
   <div class="bloc"><h3>Aujourd'hui</h3>
     <p>Parties jouées : ${p.n} sur ${PARTIES_PAR_JOUR + p.bonus}.</p>
     <div class="ligne"><button class="btn-p" id="p-bonus">Offrir une partie de plus</button></div></div>
   <div class="bloc"><h3>Progrès (listes 1 à ${profil.liste})</h3>
     <table><tr><td>Maîtrisés</td><td><b>${bil.maitrise}</b></td></tr><tr><td>Connus</td><td><b>${bil.connu}</b></td></tr>
     <tr><td>En cours</td><td><b>${bil.encours}</b></td></tr><tr><td>Pas encore vus</td><td><b>${bil.jamais}</b></td></tr></table>
-    <p>Rapaces éclos : ${profil.eclos} sur ${RAPACES.length}. Niveau de vitesse : ${Math.round(profil.niveau * 100)} %.</p></div>
+    <p>Rapaces : ${profil.possedes.length} sur ${RAPACES.length}. Territoires : ${profil.territoires.length} sur ${TERRITOIRES.length}.
+    Œufs : ${profil.oeufs}, plumes : ${profil.plumes}. Niveau : ${Math.round(profil.niveau * 100)} %.</p></div>
   <div class="bloc"><h3>Mots fragiles</h3>
     ${fragiles.length ? `<p>${fragiles.map(m => `<b>${m.cible}</b> (${etats[m.id].err} erreur${etats[m.id].err > 1 ? "s" : ""})`).join(", ")}</p>
     <p>Idée : lui faire écrire ces mots à la main, en cursive.</p>` : "<p>Aucun pour l'instant.</p>"}</div>
@@ -154,11 +290,13 @@ function espaceParent() {
     <p>${journal.length} réponses enregistrées. Le fichier contient la progression et le détail de chaque réponse.</p>
     <div class="ligne"><button class="btn-p" id="p-export">Exporter</button>
     <label class="btn-p" style="background:#fff;color:#2b2430;border:1px solid #c9bcc6">Restaurer<input type="file" id="p-import" accept=".json" hidden></label></div></div>
+  <div class="bloc"><h3>Images</h3><p>Planches de John Gould, <i>The Birds of Great Britain</i> (1862-1873), domaine public (Wikimedia Commons).</p></div>
   <div class="bloc"><h3>Tout effacer</h3><div class="ligne"><button class="btn-p" id="p-raz" style="background:#a33">Remettre à zéro</button></div></div>`;
   $("#p-declencher").onclick = () => {
     profil.liste = +$("#p-liste").value; sauverProfil();
     $("#p-liste-msg").textContent = `Liste ${profil.liste} déclenchée.`;
   };
+  $("#p-prenom-ok").onclick = () => { profil.prenom = $("#p-prenom").value.trim(); sauverProfil(); $("#p-prenom-ok").textContent = "Enregistré ✓"; };
   $("#p-bonus").onclick = () => { partiesDuJour().bonus++; sauverProfil(); espaceParent(); };
   $("#p-export").onclick = () => {
     const tout = Object.fromEntries(toutesLesCles().map(k => [k, lire(k)]));
@@ -183,15 +321,23 @@ function espaceParent() {
 
 // --- Démarrage ---
 async function demarrer() {
-  $("#decor").innerHTML = decorAube();
   donnees = await (await fetch("data/mots.json")).json();
+  if (!parId[profil.compagnon]?.img) profil.compagnon = OFFERT;
   $("#btn-jouer").onclick = jouer;
   $("#btn-son").onclick = () => { son.deverrouiller(); son.basculerSon(); $("#btn-son").innerHTML = iconeSon(son.sonActif()); };
-  $("#btn-collection").onclick = collection;
-  $("#grille").onclick = e => { const b = e.target.closest("[data-i]"); if (b) fiche(+b.dataset.i); };
-  $("#btn-retour-col").onclick = () => history.back();
+  $("#btn-couvoir").onclick = () => couvoir();
+  $("#btn-territoires").onclick = () => territoires();
+  $("#btn-fin-accueil").onclick = () => history.back();
+  $("#btn-retour-couv").onclick = () => history.back();
+  $("#btn-retour-terr").onclick = () => history.back();
   $("#btn-retour-par").onclick = () => history.back();
-  $("#btn-fin").onclick = () => history.back();
+  $("#onglets").onclick = e => {
+    const b = e.target.closest("[data-t]"); if (!b) return;
+    if (!ouvert(b.dataset.t)) return territoires(b.dataset.t);
+    onglet = b.dataset.t; selection = RAPACES.find(r => r.t === onglet).id; dessinerCouvoir();
+  };
+  $("#grille").onclick = e => { const b = e.target.closest("[data-id]"); if (b) { selection = b.dataset.id; dessinerCouvoir(); } };
+  $("#france").onclick = e => { const g = e.target.closest("[data-t]"); if (g) { terrChoisi = g.dataset.t; dessinerTerritoires(); } };
   $("#barriere-annuler").onclick = () => $("#barriere").classList.remove("actif");
   // Appui long (1,5 s) sur l'engrenage pour ouvrir l'espace parent.
   let appui;
@@ -200,7 +346,7 @@ async function demarrer() {
   // Le geste retour ne quitte jamais une partie : il la met en pause (03 §10).
   window.addEventListener("popstate", () => {
     if (partie && !partie.fini) { history.pushState({ ecran: "jeu" }, ""); partie.pause(); return; }
-    $("#fiche").classList.remove("actif");
+    if ($("#eclosion").classList.contains("actif")) { $("#eclosion").classList.remove("actif"); }
     accueil();
   });
   document.addEventListener("pointerdown", () => son.deverrouiller(), { once: true });

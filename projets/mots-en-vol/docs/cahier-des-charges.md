@@ -1,4 +1,4 @@
-# Mots en vol — cahier des charges (version 1, décembre 2026)
+# Mots en vol — cahier des charges (version 2, décembre 2026)
 
 Décisions prises avec le parent, et leur lien avec `ressources/`.
 
@@ -61,6 +61,14 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 | ★ Éthique (§14) | Oui |
 | Espace parent, journal exportable | Oui |
 | Journal de chaque action | Oui ; séance d'observation à prévoir |
+
+## Changements de la version 2 (retours du parent sur la V1)
+
+- **Ambiguïté** : un mot seul comme « marcher » ne dit pas s'il faut écrire er ou é. Chaque mot ambigu a un contexte dit et affiché (`CONTEXTE` dans `tools/generer_mots.py`) ; les infinitifs reçoivent « je vais ».
+- **Découpage** : syllabes écrites au lieu de graphèmes (va-can-ces, ca-ro-tte, mar-cher) ; pour chaque syllabe, des variantes plausibles en bulles (un changement d'abord, puis deux). Une syllabe sans piège se colle à la suivante ; une consonne double reste avec la syllabe suivante.
+- **Fin de partie** : nid vu du dessus avec une place par œuf nécessaire ; plus de chiffres sans explication ni phrase « il manque ».
+- **Univers (méthode Mathisse)** : accueil avec carte « Salut ! », compteurs, compagnon au centre, gros bouton Jouer et tuiles ; deux monnaies : œufs (boutique : Couvoir) et plumes (construction : carte des territoires).
+- **Images** : planches de Gould entières sur fond papier, à la place des silhouettes.
 
 ## Prochaines étapes
 

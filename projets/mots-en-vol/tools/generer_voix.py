@@ -28,4 +28,8 @@ for m in mots:
                         "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse",
                         "-ac", "1", "-ar", "22050", "-b:a", "40k", str(sortie)], check=True)
     n += 1
-print(n, "fichiers générés dans", dossier)
+ids = {m["id"] for m in mots}
+vieux = [f for f in dossier.glob("*.mp3") if f.stem not in ids]
+for f in vieux:
+    f.unlink()
+print(n, "fichiers générés,", len(vieux), "supprimés, dans", dossier)

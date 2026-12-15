@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
-<meta name="theme-color" content="#26315c">
+<meta name="theme-color" content="#f6efdf">
 <title>Mots en vol</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icone-192.png">
@@ -11,23 +11,28 @@
 <link rel="stylesheet" href="css/jeu.css">
 </head>
 <body>
-<div id="decor" aria-hidden="true"></div>
-
 <!-- Accueil -->
 <section id="accueil" class="ecran actif">
-  <div class="haut">
+  <div class="barre-haut">
     <button class="rond" id="btn-son" aria-label="Son"></button>
     <button class="rond discret" id="btn-parent" aria-label="Espace parent (appui long)"></button>
+    <span class="espace"></span>
+    <span class="compteur" id="acc-oeufs"></span>
+    <span class="compteur" id="acc-plumes"></span>
   </div>
-  <h1 class="titre">Mots en vol</h1>
-  <div class="nid" id="nid">
-    <div class="nid-oeuf" id="nid-oeuf"></div>
-    <div class="nid-jauge"><b id="nid-jauge"></b></div>
-    <div class="nid-texte" id="nid-texte"></div>
+  <div class="carte salut" id="salut">
+    <h1 id="salut-titre">Salut !</h1>
+    <p id="salut-sous"></p>
+    <div class="barre-ligne"><span>Découverts</span><div class="barre"><i id="b-decouverts" class="bleue"></i></div><b id="n-decouverts"></b></div>
+    <div class="barre-ligne"><span>Maîtrisés</span><div class="barre"><i id="b-maitrises" class="orange"></i></div><b id="n-maitrises"></b></div>
   </div>
+  <div class="scene"><img class="planche" id="compagnon" alt=""></div>
   <div class="bas">
-    <button class="gros" id="btn-jouer"><span id="btn-jouer-txt">Jouer</span><span class="pastilles" id="pastilles"></span></button>
-    <button class="moyen" id="btn-collection"><span class="ico-plume"></span><span id="nb-rapaces"></span></button>
+    <button class="gros vert" id="btn-jouer"><span id="btn-jouer-txt">Jouer</span><small id="btn-jouer-sous"></small></button>
+    <div class="tuiles">
+      <button class="tuile orange" id="btn-couvoir"><span class="ico" id="ico-couvoir"></span>Couvoir</button>
+      <button class="tuile bleue" id="btn-territoires"><span class="ico">🗺️</span>Ma carte</button>
+    </div>
   </div>
 </section>
 
@@ -36,41 +41,65 @@
   <div class="hud">
     <button class="rond" id="btn-pause" aria-label="Pause"><i class="ico-pause"></i></button>
     <div class="temps"><b id="temps"></b><span id="compte"></span></div>
-    <div class="compteur" id="compteur"><span class="oeuf-mini"></span><span id="nb-oeufs">0</span></div>
+    <span class="compteur flamme" id="combo"></span>
+    <span class="compteur" id="compteur"><span class="oeuf-mini" id="oeuf-mini"></span><span id="nb-oeufs">0</span></span>
   </div>
-  <div class="combo" id="combo"></div>
-  <div class="ciel" id="ciel"></div>
-  <button class="effacer" id="btn-effacer" aria-label="Effacer"></button>
-  <div class="clavier" id="clavier"></div>
+  <div class="carte consigne" id="consigne">
+    <div class="etiquette" id="etiquette"></div>
+    <button class="ecouter" id="btn-ecouter" aria-label="Réécouter"></button>
+    <div class="phrase" id="phrase"></div>
+  </div>
+  <div class="bulles" id="bulles"></div>
+  <div class="compagnon-jeu" id="compagnon-jeu"><img alt=""></div>
   <div class="voile" id="pause">
-    <button class="gros" id="btn-continuer">Continuer</button>
+    <button class="gros vert" id="btn-continuer">Continuer</button>
     <button class="moyen discret" id="btn-quitter">Quitter la partie</button>
   </div>
 </section>
 
 <!-- Fin de partie -->
 <section id="fin" class="ecran">
-  <div class="carte">
-    <div class="chiffres" id="chiffres"></div>
-    <div class="ligne-forte" id="ligne-forte"></div>
-    <div class="eclosion" id="eclosion"></div>
-    <div class="revoir" id="revoir"></div>
+  <div class="carte fin-carte">
+    <h2 id="fin-titre">Bravo !</h2>
+    <p class="fin-sous" id="fin-sous"></p>
+    <div class="nid" id="nid"></div>
+    <p class="fin-etat" id="fin-etat"></p>
+    <div class="puces" id="puces"></div>
   </div>
   <div class="bas">
-    <button class="gros" id="btn-fin">Accueil</button>
+    <button class="gros vert" id="btn-fin"><span id="btn-fin-txt">Accueil</span><small id="btn-fin-sous"></small></button>
+    <button class="moyen discret" id="btn-fin-accueil">Accueil</button>
   </div>
 </section>
 
-<!-- Collection -->
-<section id="collection" class="ecran">
-  <div class="haut"><button class="rond" id="btn-retour-col" aria-label="Retour"><i class="ico-retour"></i></button><h2>Mes rapaces</h2><span></span></div>
+<!-- Couvoir -->
+<section id="couvoir" class="ecran">
+  <div class="barre-haut">
+    <button class="rond" id="btn-retour-couv" aria-label="Retour"><i class="ico-retour"></i></button>
+    <h2>Couvoir</h2>
+    <span class="compteur" id="couv-oeufs"></span>
+  </div>
+  <div class="podium" id="podium-oiseau"></div>
+  <div class="podium-texte"><h3 id="podium-nom"></h3><p id="podium-fait"></p></div>
+  <div class="onglets" id="onglets"></div>
   <div class="grille" id="grille"></div>
-  <div class="fiche voile" id="fiche"></div>
+  <div class="bas"><button class="gros orange" id="btn-couv-action"><span id="couv-action-txt"></span><small id="couv-action-sous"></small></button></div>
+</section>
+
+<!-- Carte des territoires -->
+<section id="territoires" class="ecran">
+  <div class="barre-haut">
+    <button class="rond" id="btn-retour-terr" aria-label="Retour"><i class="ico-retour"></i></button>
+    <h2>Ma carte</h2>
+    <span class="compteur" id="terr-plumes"></span>
+  </div>
+  <div class="france" id="france"></div>
+  <div class="carte terr-fiche" id="terr-fiche"></div>
 </section>
 
 <!-- Espace parent -->
 <section id="parent" class="ecran">
-  <div class="haut"><button class="rond" id="btn-retour-par" aria-label="Retour"><i class="ico-retour"></i></button><h2>Espace parent</h2><span></span></div>
+  <div class="barre-haut"><button class="rond" id="btn-retour-par" aria-label="Retour"><i class="ico-retour"></i></button><h2>Espace parent</h2><span></span></div>
   <div class="parent-corps" id="parent-corps"></div>
 </section>
 
@@ -82,6 +111,8 @@
     <button class="moyen discret" id="barriere-annuler">Annuler</button>
   </div>
 </div>
+
+<div class="voile" id="eclosion"></div>
 
 <script type="module" src="js/app.js"></script>
 </body>
