@@ -1,0 +1,8969 @@
+{
+ "source": "Graphémo CE1-CE2, Mon livret de mots, Thème 1 (MDI 2023)",
+ "titres": {
+  "1": "L'alphabet",
+  "2": "La combinaison des lettres",
+  "3": "Les lettres finales muettes",
+  "4": "La lettre r",
+  "5": "La lettre t",
+  "6": "La lettre d",
+  "7": "La lettre p",
+  "8": "La lettre a",
+  "9": "La lettre e",
+  "10": "Les accents",
+  "11": "La lettre s",
+  "12": "La lettre o",
+  "13": "La lettre h",
+  "14": "La lettre m",
+  "15": "La lettre c",
+  "16": "Les consonnes doubles",
+  "17": "La lettre g",
+  "18": "La lettre i",
+  "19": "La lettre i (suite)",
+  "20": "Les graphies proches",
+  "21": "Le e final dans les noms féminins",
+  "22": "Le féminin des mots en -er et en -ier",
+  "23": "Le féminin des adjectifs",
+  "24": "Le genre des noms et adjectifs",
+  "25": "Le nombre des noms",
+  "26": "Le nombre des adjectifs",
+  "27": "La lettre x",
+  "28": "Les mots dérivés",
+  "29": "Les accords dans le groupe nominal",
+  "30": "L'accord sujet-verbe"
+ },
+ "mots": [
+  {
+   "id": "voici",
+   "liste": 1,
+   "niveau": 1,
+   "source": "voici",
+   "pre": "",
+   "cible": "voici",
+   "post": "",
+   "dit": "voici",
+   "morceaux": [
+    "voi",
+    "c",
+    "i"
+   ],
+   "pieges": [
+    [],
+    [
+     "s",
+     "ss"
+    ],
+    []
+   ],
+   "acceptes": [
+    "voici"
+   ]
+  },
+  {
+   "id": "deux",
+   "liste": 1,
+   "niveau": 1,
+   "source": "deux",
+   "pre": "",
+   "cible": "deux",
+   "post": "",
+   "dit": "deux",
+   "morceaux": [
+    "d",
+    "eux"
+   ],
+   "pieges": [
+    [],
+    [
+     "eu",
+     "eut",
+     "eud",
+     "eus"
+    ]
+   ],
+   "acceptes": [
+    "deux"
+   ]
+  },
+  {
+   "id": "un-eleve",
+   "liste": 1,
+   "niveau": 1,
+   "source": "un élève",
+   "pre": "un",
+   "cible": "élève",
+   "post": "",
+   "dit": "un élève",
+   "morceaux": [
+    "é",
+    "l",
+    "è",
+    "ve"
+   ],
+   "pieges": [
+    [
+     "e"
+    ],
+    [
+     "ll"
+    ],
+    [
+     "ai",
+     "e"
+    ],
+    [
+     "v"
+    ]
+   ],
+   "acceptes": [
+    "élève"
+   ]
+  },
+  {
+   "id": "une-annee",
+   "liste": 1,
+   "niveau": 1,
+   "source": "une année",
+   "pre": "une",
+   "cible": "année",
+   "post": "",
+   "dit": "une année",
+   "morceaux": [
+    "a",
+    "nn",
+    "ée"
+   ],
+   "pieges": [
+    [],
+    [
+     "n"
+    ],
+    [
+     "é",
+     "er"
+    ]
+   ],
+   "acceptes": [
+    "année"
+   ]
+  },
+  {
+   "id": "l-ecole",
+   "liste": 1,
+   "niveau": 1,
+   "source": "l'école",
+   "pre": "l'",
+   "cible": "école",
+   "post": "",
+   "dit": "l'école",
+   "morceaux": [
+    "é",
+    "c",
+    "o",
+    "le"
+   ],
+   "pieges": [
+    [
+     "è",
+     "e"
+    ],
+    [],
+    [
+     "au"
+    ],
+    [
+     "l"
+    ]
+   ],
+   "acceptes": [
+    "école"
+   ]
+  },
+  {
+   "id": "un-tableau",
+   "liste": 1,
+   "niveau": 2,
+   "source": "un tableau",
+   "pre": "un",
+   "cible": "tableau",
+   "post": "",
+   "dit": "un tableau",
+   "morceaux": [
+    "tabl",
+    "eau"
+   ],
+   "pieges": [
+    [],
+    [
+     "o",
+     "au"
+    ]
+   ],
+   "acceptes": [
+    "tableau"
+   ]
+  },
+  {
+   "id": "la-maitresse",
+   "liste": 1,
+   "niveau": 2,
+   "source": "la maitresse",
+   "pre": "la",
+   "cible": "maitresse",
+   "post": "",
+   "dit": "la maitresse",
+   "morceaux": [
+    "m",
+    "ai",
+    "tre",
+    "sse"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "é",
+     "ei"
+    ],
+    [],
+    [
+     "ss",
+     "s",
+     "se",
+     "c"
+    ]
+   ],
+   "acceptes": [
+    "maitresse",
+    "maîtresse"
+   ]
+  },
+  {
+   "id": "noter",
+   "liste": 1,
+   "niveau": 2,
+   "source": "noter",
+   "pre": "",
+   "cible": "noter",
+   "post": "",
+   "dit": "noter",
+   "morceaux": [
+    "n",
+    "o",
+    "t",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "au"
+    ],
+    [
+     "tt"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "noter"
+   ]
+  },
+  {
+   "id": "un-mot",
+   "liste": 1,
+   "niveau": 2,
+   "source": "un mot",
+   "pre": "un",
+   "cible": "mot",
+   "post": "",
+   "dit": "un mot",
+   "morceaux": [
+    "m",
+    "ot"
+   ],
+   "pieges": [
+    [],
+    [
+     "o",
+     "od",
+     "os",
+     "au"
+    ]
+   ],
+   "acceptes": [
+    "mot"
+   ]
+  },
+  {
+   "id": "le-francais",
+   "liste": 1,
+   "niveau": 2,
+   "source": "le français",
+   "pre": "le",
+   "cible": "français",
+   "post": "",
+   "dit": "le français",
+   "morceaux": [
+    "f",
+    "r",
+    "an",
+    "ç",
+    "ais"
+   ],
+   "pieges": [
+    [
+     "F"
+    ],
+    [],
+    [
+     "en"
+    ],
+    [
+     "c",
+     "s"
+    ],
+    [
+     "ai",
+     "ait",
+     "aid",
+     "è"
+    ]
+   ],
+   "acceptes": [
+    "français"
+   ]
+  },
+  {
+   "id": "decouvrir",
+   "liste": 2,
+   "niveau": 1,
+   "source": "découvrir",
+   "pre": "",
+   "cible": "découvrir",
+   "post": "",
+   "dit": "découvrir",
+   "morceaux": [
+    "d",
+    "é",
+    "couvri",
+    "r"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "e"
+    ],
+    [],
+    [
+     "re"
+    ]
+   ],
+   "acceptes": [
+    "découvrir"
+   ]
+  },
+  {
+   "id": "la-maitresse-2",
+   "liste": 2,
+   "niveau": 1,
+   "source": "la maitresse",
+   "pre": "la",
+   "cible": "maitresse",
+   "post": "",
+   "dit": "la maitresse",
+   "morceaux": [
+    "m",
+    "ai",
+    "tre",
+    "sse"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "é",
+     "ei"
+    ],
+    [],
+    [
+     "ss",
+     "s",
+     "se",
+     "c"
+    ]
+   ],
+   "acceptes": [
+    "maitresse",
+    "maîtresse"
+   ]
+  },
+  {
+   "id": "nouvelle",
+   "liste": 2,
+   "niveau": 1,
+   "source": "nouvelle",
+   "pre": "",
+   "cible": "nouvelle",
+   "post": "",
+   "dit": "nouvelle",
+   "morceaux": [
+    "nouve",
+    "lle"
+   ],
+   "pieges": [
+    [],
+    [
+     "ll",
+     "l",
+     "le"
+    ]
+   ],
+   "acceptes": [
+    "nouvelle"
+   ]
+  },
+  {
+   "id": "la-classe",
+   "liste": 2,
+   "niveau": 1,
+   "source": "la classe",
+   "pre": "la",
+   "cible": "classe",
+   "post": "",
+   "dit": "la classe",
+   "morceaux": [
+    "cla",
+    "sse"
+   ],
+   "pieges": [
+    [],
+    [
+     "ss",
+     "s",
+     "se",
+     "c"
+    ]
+   ],
+   "acceptes": [
+    "classe"
+   ]
+  },
+  {
+   "id": "arriver",
+   "liste": 2,
+   "niveau": 1,
+   "source": "arriver",
+   "pre": "",
+   "cible": "arriver",
+   "post": "",
+   "dit": "arriver",
+   "morceaux": [
+    "a",
+    "rr",
+    "iv",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "r"
+    ],
+    [],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "arriver"
+   ]
+  },
+  {
+   "id": "dans-la-classe",
+   "liste": 2,
+   "niveau": 2,
+   "source": "dans",
+   "pre": "",
+   "cible": "dans",
+   "post": "la classe",
+   "dit": "dans la classe",
+   "morceaux": [
+    "d",
+    "ans"
+   ],
+   "pieges": [
+    [],
+    [
+     "an",
+     "ant",
+     "and",
+     "en"
+    ]
+   ],
+   "acceptes": [
+    "dans"
+   ]
+  },
+  {
+   "id": "un-copain",
+   "liste": 2,
+   "niveau": 2,
+   "source": "un copain",
+   "pre": "un",
+   "cible": "copain",
+   "post": "",
+   "dit": "un copain",
+   "morceaux": [
+    "c",
+    "o",
+    "p",
+    "ain"
+   ],
+   "pieges": [
+    [],
+    [
+     "au"
+    ],
+    [
+     "pp"
+    ],
+    [
+     "in",
+     "ein"
+    ]
+   ],
+   "acceptes": [
+    "copain"
+   ]
+  },
+  {
+   "id": "retrouver",
+   "liste": 2,
+   "niveau": 2,
+   "source": "retrouver",
+   "pre": "",
+   "cible": "retrouver",
+   "post": "",
+   "dit": "retrouver",
+   "morceaux": [
+    "retrouv",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "retrouver"
+   ]
+  },
+  {
+   "id": "le-car",
+   "liste": 2,
+   "niveau": 2,
+   "source": "le car",
+   "pre": "le",
+   "cible": "car",
+   "post": "",
+   "dit": "le car",
+   "morceaux": [
+    "ca",
+    "r"
+   ],
+   "pieges": [
+    [],
+    [
+     "re"
+    ]
+   ],
+   "acceptes": [
+    "car"
+   ]
+  },
+  {
+   "id": "la-cour",
+   "liste": 2,
+   "niveau": 2,
+   "source": "la cour",
+   "pre": "la",
+   "cible": "cour",
+   "post": "",
+   "dit": "la cour",
+   "morceaux": [
+    "cou",
+    "r"
+   ],
+   "pieges": [
+    [],
+    [
+     "re"
+    ]
+   ],
+   "acceptes": [
+    "cour"
+   ]
+  },
+  {
+   "id": "petit",
+   "liste": 3,
+   "niveau": 1,
+   "source": "petit",
+   "pre": "",
+   "cible": "petit",
+   "post": "",
+   "dit": "petit",
+   "morceaux": [
+    "pe",
+    "t",
+    "it"
+   ],
+   "pieges": [
+    [],
+    [
+     "tt"
+    ],
+    [
+     "i",
+     "id",
+     "is"
+    ]
+   ],
+   "acceptes": [
+    "petit"
+   ]
+  },
+  {
+   "id": "grand",
+   "liste": 3,
+   "niveau": 1,
+   "source": "grand",
+   "pre": "",
+   "cible": "grand",
+   "post": "",
+   "dit": "grand",
+   "morceaux": [
+    "gr",
+    "and"
+   ],
+   "pieges": [
+    [],
+    [
+     "an",
+     "ant",
+     "ans",
+     "en"
+    ]
+   ],
+   "acceptes": [
+    "grand"
+   ]
+  },
+  {
+   "id": "un-enfant",
+   "liste": 3,
+   "niveau": 1,
+   "source": "un enfant",
+   "pre": "un",
+   "cible": "enfant",
+   "post": "",
+   "dit": "un enfant",
+   "morceaux": [
+    "en",
+    "f",
+    "ant"
+   ],
+   "pieges": [
+    [
+     "an"
+    ],
+    [],
+    [
+     "an",
+     "and",
+     "ans",
+     "ent"
+    ]
+   ],
+   "acceptes": [
+    "enfant"
+   ]
+  },
+  {
+   "id": "plus-grand",
+   "liste": 3,
+   "niveau": 1,
+   "source": "plus",
+   "pre": "",
+   "cible": "plus",
+   "post": "grand",
+   "dit": "plus grand",
+   "morceaux": [
+    "pl",
+    "us"
+   ],
+   "pieges": [
+    [],
+    [
+     "u",
+     "ut",
+     "ue"
+    ]
+   ],
+   "acceptes": [
+    "plus"
+   ]
+  },
+  {
+   "id": "il-est-content",
+   "liste": 3,
+   "niveau": 1,
+   "source": "il/elle est (être)",
+   "pre": "il",
+   "cible": "est",
+   "post": "content",
+   "dit": "il est content",
+   "morceaux": [
+    "est"
+   ],
+   "pieges": [
+    [
+     "et",
+     "es",
+     "ai",
+     "é"
+    ]
+   ],
+   "acceptes": [
+    "est"
+   ]
+  },
+  {
+   "id": "toujours",
+   "liste": 3,
+   "niveau": 2,
+   "source": "toujours",
+   "pre": "",
+   "cible": "toujours",
+   "post": "",
+   "dit": "toujours",
+   "morceaux": [
+    "toujou",
+    "rs"
+   ],
+   "pieges": [
+    [],
+    [
+     "r",
+     "rt",
+     "rd",
+     "re"
+    ]
+   ],
+   "acceptes": [
+    "toujours"
+   ]
+  },
+  {
+   "id": "beaucoup",
+   "liste": 3,
+   "niveau": 2,
+   "source": "beaucoup",
+   "pre": "",
+   "cible": "beaucoup",
+   "post": "",
+   "dit": "beaucoup",
+   "morceaux": [
+    "b",
+    "eau",
+    "c",
+    "oup"
+   ],
+   "pieges": [
+    [],
+    [
+     "o",
+     "au"
+    ],
+    [],
+    [
+     "ou",
+     "out",
+     "oud",
+     "ous"
+    ]
+   ],
+   "acceptes": [
+    "beaucoup"
+   ]
+  },
+  {
+   "id": "content",
+   "liste": 3,
+   "niveau": 2,
+   "source": "content",
+   "pre": "",
+   "cible": "content",
+   "post": "",
+   "dit": "content",
+   "morceaux": [
+    "cont",
+    "ent"
+   ],
+   "pieges": [
+    [],
+    [
+     "en",
+     "end",
+     "ens",
+     "an"
+    ]
+   ],
+   "acceptes": [
+    "content"
+   ]
+  },
+  {
+   "id": "maintenant",
+   "liste": 3,
+   "niveau": 2,
+   "source": "maintenant",
+   "pre": "",
+   "cible": "maintenant",
+   "post": "",
+   "dit": "maintenant",
+   "morceaux": [
+    "m",
+    "ain",
+    "te",
+    "n",
+    "ant"
+   ],
+   "pieges": [
+    [],
+    [
+     "in",
+     "ein"
+    ],
+    [],
+    [
+     "nn"
+    ],
+    [
+     "an",
+     "and",
+     "ans",
+     "en"
+    ]
+   ],
+   "acceptes": [
+    "maintenant"
+   ]
+  },
+  {
+   "id": "ils-sont-contents",
+   "liste": 3,
+   "niveau": 2,
+   "source": "ils/elles sont (être)",
+   "pre": "ils",
+   "cible": "sont",
+   "post": "contents",
+   "dit": "ils sont contents",
+   "morceaux": [
+    "sont"
+   ],
+   "pieges": [
+    [
+     "son",
+     "sons"
+    ]
+   ],
+   "acceptes": [
+    "sont"
+   ]
+  },
+  {
+   "id": "rose",
+   "liste": 4,
+   "niveau": 1,
+   "source": "rose",
+   "pre": "",
+   "cible": "rose",
+   "post": "",
+   "dit": "rose",
+   "morceaux": [
+    "r",
+    "o",
+    "se"
+   ],
+   "pieges": [
+    [],
+    [
+     "au"
+    ],
+    [
+     "s"
+    ]
+   ],
+   "acceptes": [
+    "rose"
+   ]
+  },
+  {
+   "id": "gros",
+   "liste": 4,
+   "niveau": 1,
+   "source": "gros",
+   "pre": "",
+   "cible": "gros",
+   "post": "",
+   "dit": "gros",
+   "morceaux": [
+    "gr",
+    "os"
+   ],
+   "pieges": [
+    [],
+    [
+     "o",
+     "ot",
+     "od",
+     "au"
+    ]
+   ],
+   "acceptes": [
+    "gros"
+   ]
+  },
+  {
+   "id": "la-terre",
+   "liste": 4,
+   "niveau": 1,
+   "source": "la terre",
+   "pre": "la",
+   "cible": "terre",
+   "post": "",
+   "dit": "la terre",
+   "morceaux": [
+    "te",
+    "rre"
+   ],
+   "pieges": [
+    [],
+    [
+     "rr",
+     "r",
+     "re"
+    ]
+   ],
+   "acceptes": [
+    "terre"
+   ]
+  },
+  {
+   "id": "un-ver-de-terre",
+   "liste": 4,
+   "niveau": 1,
+   "source": "un ver",
+   "pre": "un",
+   "cible": "ver",
+   "post": "de terre",
+   "dit": "un ver de terre",
+   "morceaux": [
+    "v",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "ert",
+     "ers",
+     "erre"
+    ]
+   ],
+   "acceptes": [
+    "ver"
+   ]
+  },
+  {
+   "id": "un-matin",
+   "liste": 4,
+   "niveau": 1,
+   "source": "un matin",
+   "pre": "un",
+   "cible": "matin",
+   "post": "",
+   "dit": "un matin",
+   "morceaux": [
+    "ma",
+    "t",
+    "in"
+   ],
+   "pieges": [
+    [],
+    [
+     "tt"
+    ],
+    [
+     "ain",
+     "ein"
+    ]
+   ],
+   "acceptes": [
+    "matin"
+   ]
+  },
+  {
+   "id": "monsieur",
+   "liste": 4,
+   "niveau": 2,
+   "source": "monsieur",
+   "pre": "",
+   "cible": "monsieur",
+   "post": "",
+   "dit": "monsieur",
+   "morceaux": [
+    "mon",
+    "sieur"
+   ],
+   "pieges": [
+    [
+     "me",
+     "mo"
+    ],
+    [
+     "sieu",
+     "sieure"
+    ]
+   ],
+   "acceptes": [
+    "monsieur"
+   ]
+  },
+  {
+   "id": "preter",
+   "liste": 4,
+   "niveau": 2,
+   "source": "prêter",
+   "pre": "",
+   "cible": "prêter",
+   "post": "",
+   "dit": "prêter",
+   "morceaux": [
+    "pr",
+    "ê",
+    "t",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "e",
+     "ai"
+    ],
+    [
+     "tt"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "prêter"
+   ]
+  },
+  {
+   "id": "pour-toi",
+   "liste": 4,
+   "niveau": 2,
+   "source": "pour",
+   "pre": "",
+   "cible": "pour",
+   "post": "toi",
+   "dit": "pour toi",
+   "morceaux": [
+    "pou",
+    "r"
+   ],
+   "pieges": [
+    [],
+    [
+     "re"
+    ]
+   ],
+   "acceptes": [
+    "pour"
+   ]
+  },
+  {
+   "id": "une-loupe",
+   "liste": 4,
+   "niveau": 2,
+   "source": "une loupe",
+   "pre": "une",
+   "cible": "loupe",
+   "post": "",
+   "dit": "une loupe",
+   "morceaux": [
+    "lou",
+    "pe"
+   ],
+   "pieges": [
+    [],
+    [
+     "p"
+    ]
+   ],
+   "acceptes": [
+    "loupe"
+   ]
+  },
+  {
+   "id": "observer",
+   "liste": 4,
+   "niveau": 2,
+   "source": "observer",
+   "pre": "",
+   "cible": "observer",
+   "post": "",
+   "dit": "observer",
+   "morceaux": [
+    "o",
+    "bserv",
+    "er"
+   ],
+   "pieges": [
+    [
+     "au"
+    ],
+    [],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "observer"
+   ]
+  },
+  {
+   "id": "presenter",
+   "liste": 5,
+   "niveau": 1,
+   "source": "présenter",
+   "pre": "",
+   "cible": "présenter",
+   "post": "",
+   "dit": "présenter",
+   "morceaux": [
+    "pr",
+    "é",
+    "s",
+    "en",
+    "t",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "e"
+    ],
+    [
+     "z",
+     "ss"
+    ],
+    [
+     "an"
+    ],
+    [],
+    [
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "présenter"
+   ]
+  },
+  {
+   "id": "tout-le-monde",
+   "liste": 5,
+   "niveau": 1,
+   "source": "tout",
+   "pre": "",
+   "cible": "tout",
+   "post": "le monde",
+   "dit": "tout le monde",
+   "morceaux": [
+    "t",
+    "out"
+   ],
+   "pieges": [
+    [],
+    [
+     "ou",
+     "oud",
+     "ous",
+     "oux"
+    ]
+   ],
+   "acceptes": [
+    "tout"
+   ]
+  },
+  {
+   "id": "le-tri",
+   "liste": 5,
+   "niveau": 1,
+   "source": "le tri",
+   "pre": "le",
+   "cible": "tri",
+   "post": "",
+   "dit": "le tri",
+   "morceaux": [
+    "tr",
+    "i"
+   ],
+   "pieges": [
+    [],
+    [
+     "ie",
+     "is",
+     "it"
+    ]
+   ],
+   "acceptes": [
+    "tri"
+   ]
+  },
+  {
+   "id": "un-expose",
+   "liste": 5,
+   "niveau": 1,
+   "source": "un exposé",
+   "pre": "un",
+   "cible": "exposé",
+   "post": "",
+   "dit": "un exposé",
+   "morceaux": [
+    "e",
+    "x",
+    "p",
+    "o",
+    "s",
+    "é"
+   ],
+   "pieges": [
+    [],
+    [
+     "cs"
+    ],
+    [],
+    [
+     "au"
+    ],
+    [
+     "z",
+     "ss"
+    ],
+    [
+     "er",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "exposé"
+   ]
+  },
+  {
+   "id": "devant",
+   "liste": 5,
+   "niveau": 1,
+   "source": "devant",
+   "pre": "",
+   "cible": "devant",
+   "post": "",
+   "dit": "devant",
+   "morceaux": [
+    "dev",
+    "ant"
+   ],
+   "pieges": [
+    [],
+    [
+     "an",
+     "and",
+     "ans",
+     "en"
+    ]
+   ],
+   "acceptes": [
+    "devant"
+   ]
+  },
+  {
+   "id": "une-partie",
+   "liste": 5,
+   "niveau": 2,
+   "source": "une partie",
+   "pre": "une",
+   "cible": "partie",
+   "post": "",
+   "dit": "une partie",
+   "morceaux": [
+    "part",
+    "ie"
+   ],
+   "pieges": [
+    [],
+    [
+     "i"
+    ]
+   ],
+   "acceptes": [
+    "partie"
+   ]
+  },
+  {
+   "id": "la-pollution",
+   "liste": 5,
+   "niveau": 2,
+   "source": "la pollution",
+   "pre": "la",
+   "cible": "pollution",
+   "post": "",
+   "dit": "la pollution",
+   "morceaux": [
+    "p",
+    "o",
+    "ll",
+    "u",
+    "tion"
+   ],
+   "pieges": [
+    [],
+    [
+     "au"
+    ],
+    [
+     "l"
+    ],
+    [],
+    [
+     "sion",
+     "ssion"
+    ]
+   ],
+   "acceptes": [
+    "pollution"
+   ]
+  },
+  {
+   "id": "le-dechet",
+   "liste": 5,
+   "niveau": 2,
+   "source": "le déchet",
+   "pre": "le",
+   "cible": "déchet",
+   "post": "",
+   "dit": "le déchet",
+   "morceaux": [
+    "d",
+    "é",
+    "ch",
+    "et"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "e"
+    ],
+    [],
+    [
+     "ai",
+     "è"
+    ]
+   ],
+   "acceptes": [
+    "déchet"
+   ]
+  },
+  {
+   "id": "travailler",
+   "liste": 5,
+   "niveau": 2,
+   "source": "travailler",
+   "pre": "",
+   "cible": "travailler",
+   "post": "",
+   "dit": "travailler",
+   "morceaux": [
+    "trava",
+    "ill",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "y",
+     "i"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "travailler"
+   ]
+  },
+  {
+   "id": "seulement",
+   "liste": 5,
+   "niveau": 2,
+   "source": "seulement",
+   "pre": "",
+   "cible": "seulement",
+   "post": "",
+   "dit": "seulement",
+   "morceaux": [
+    "seule",
+    "m",
+    "ent"
+   ],
+   "pieges": [
+    [],
+    [
+     "mm"
+    ],
+    [
+     "en",
+     "end",
+     "ens",
+     "an"
+    ]
+   ],
+   "acceptes": [
+    "seulement"
+   ]
+  },
+  {
+   "id": "le-fond",
+   "liste": 6,
+   "niveau": 1,
+   "source": "le fond",
+   "pre": "le",
+   "cible": "fond",
+   "post": "",
+   "dit": "le fond",
+   "morceaux": [
+    "f",
+    "ond"
+   ],
+   "pieges": [
+    [],
+    [
+     "on",
+     "ont",
+     "ons"
+    ]
+   ],
+   "acceptes": [
+    "fond"
+   ]
+  },
+  {
+   "id": "drole",
+   "liste": 6,
+   "niveau": 1,
+   "source": "drôle",
+   "pre": "",
+   "cible": "drôle",
+   "post": "",
+   "dit": "drôle",
+   "morceaux": [
+    "dr",
+    "ô",
+    "le"
+   ],
+   "pieges": [
+    [],
+    [
+     "o"
+    ],
+    [
+     "l"
+    ]
+   ],
+   "acceptes": [
+    "drôle"
+   ]
+  },
+  {
+   "id": "regarder",
+   "liste": 6,
+   "niveau": 1,
+   "source": "regarder",
+   "pre": "",
+   "cible": "regarder",
+   "post": "",
+   "dit": "regarder",
+   "morceaux": [
+    "regard",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "regarder"
+   ]
+  },
+  {
+   "id": "donner",
+   "liste": 6,
+   "niveau": 1,
+   "source": "donner",
+   "pre": "",
+   "cible": "donner",
+   "post": "",
+   "dit": "donner",
+   "morceaux": [
+    "d",
+    "o",
+    "nn",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "au"
+    ],
+    [
+     "n"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "donner"
+   ]
+  },
+  {
+   "id": "un-cadeau",
+   "liste": 6,
+   "niveau": 1,
+   "source": "un cadeau",
+   "pre": "un",
+   "cible": "cadeau",
+   "post": "",
+   "dit": "un cadeau",
+   "morceaux": [
+    "cad",
+    "eau"
+   ],
+   "pieges": [
+    [],
+    [
+     "o",
+     "au"
+    ]
+   ],
+   "acceptes": [
+    "cadeau"
+   ]
+  },
+  {
+   "id": "demander",
+   "liste": 6,
+   "niveau": 2,
+   "source": "demander",
+   "pre": "",
+   "cible": "demander",
+   "post": "",
+   "dit": "demander",
+   "morceaux": [
+    "de",
+    "m",
+    "an",
+    "d",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "mm"
+    ],
+    [
+     "en"
+    ],
+    [],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "demander"
+   ]
+  },
+  {
+   "id": "le-livre",
+   "liste": 6,
+   "niveau": 2,
+   "source": "le livre",
+   "pre": "le",
+   "cible": "livre",
+   "post": "",
+   "dit": "le livre",
+   "morceaux": [
+    "liv",
+    "re"
+   ],
+   "pieges": [
+    [],
+    [
+     "r"
+    ]
+   ],
+   "acceptes": [
+    "livre"
+   ]
+  },
+  {
+   "id": "aujourd-hui",
+   "liste": 6,
+   "niveau": 2,
+   "source": "aujourd'hui",
+   "pre": "",
+   "cible": "aujourd'hui",
+   "post": "",
+   "dit": "aujourd'hui",
+   "morceaux": [
+    "au",
+    "jour",
+    "d'",
+    "hui"
+   ],
+   "pieges": [
+    [
+     "o"
+    ],
+    [],
+    [
+     "d"
+    ],
+    [
+     "ui"
+    ]
+   ],
+   "acceptes": [
+    "aujourd'hui"
+   ]
+  },
+  {
+   "id": "un-dragon",
+   "liste": 6,
+   "niveau": 2,
+   "source": "un dragon",
+   "pre": "un",
+   "cible": "dragon",
+   "post": "",
+   "dit": "un dragon",
+   "morceaux": [
+    "dra",
+    "g",
+    "on"
+   ],
+   "pieges": [
+    [],
+    [
+     "gu"
+    ],
+    [
+     "ont",
+     "om"
+    ]
+   ],
+   "acceptes": [
+    "dragon"
+   ]
+  },
+  {
+   "id": "madame",
+   "liste": 6,
+   "niveau": 2,
+   "source": "madame",
+   "pre": "",
+   "cible": "madame",
+   "post": "",
+   "dit": "madame",
+   "morceaux": [
+    "mada",
+    "me"
+   ],
+   "pieges": [
+    [],
+    [
+     "m"
+    ]
+   ],
+   "acceptes": [
+    "madame"
+   ]
+  },
+  {
+   "id": "apporter",
+   "liste": 7,
+   "niveau": 1,
+   "source": "apporter",
+   "pre": "",
+   "cible": "apporter",
+   "post": "",
+   "dit": "apporter",
+   "morceaux": [
+    "a",
+    "pp",
+    "o",
+    "rt",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "p"
+    ],
+    [
+     "au"
+    ],
+    [],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "apporter"
+   ]
+  },
+  {
+   "id": "une-photo",
+   "liste": 7,
+   "niveau": 1,
+   "source": "une photo",
+   "pre": "une",
+   "cible": "photo",
+   "post": "",
+   "dit": "une photo",
+   "morceaux": [
+    "ph",
+    "o",
+    "t",
+    "o"
+   ],
+   "pieges": [
+    [
+     "f"
+    ],
+    [
+     "au"
+    ],
+    [
+     "tt"
+    ],
+    [
+     "au",
+     "eau"
+    ]
+   ],
+   "acceptes": [
+    "photo"
+   ]
+  },
+  {
+   "id": "plusieurs",
+   "liste": 7,
+   "niveau": 1,
+   "source": "plusieurs",
+   "pre": "",
+   "cible": "plusieurs",
+   "post": "",
+   "dit": "plusieurs",
+   "morceaux": [
+    "plu",
+    "s",
+    "ieu",
+    "rs"
+   ],
+   "pieges": [
+    [],
+    [
+     "z",
+     "ss"
+    ],
+    [],
+    [
+     "r",
+     "rt",
+     "rd",
+     "re"
+    ]
+   ],
+   "acceptes": [
+    "plusieurs"
+   ]
+  },
+  {
+   "id": "la-peur",
+   "liste": 7,
+   "niveau": 1,
+   "source": "la peur",
+   "pre": "la",
+   "cible": "peur",
+   "post": "",
+   "dit": "la peur",
+   "morceaux": [
+    "peu",
+    "r"
+   ],
+   "pieges": [
+    [],
+    [
+     "re"
+    ]
+   ],
+   "acceptes": [
+    "peur"
+   ]
+  },
+  {
+   "id": "un-loup",
+   "liste": 7,
+   "niveau": 1,
+   "source": "un loup",
+   "pre": "un",
+   "cible": "loup",
+   "post": "",
+   "dit": "un loup",
+   "morceaux": [
+    "l",
+    "oup"
+   ],
+   "pieges": [
+    [],
+    [
+     "ou",
+     "out",
+     "oud",
+     "ous"
+    ]
+   ],
+   "acceptes": [
+    "loup"
+   ]
+  },
+  {
+   "id": "un-elephant",
+   "liste": 7,
+   "niveau": 2,
+   "source": "un éléphant",
+   "pre": "un",
+   "cible": "éléphant",
+   "post": "",
+   "dit": "un éléphant",
+   "morceaux": [
+    "é",
+    "l",
+    "é",
+    "ph",
+    "ant"
+   ],
+   "pieges": [
+    [
+     "è",
+     "e"
+    ],
+    [
+     "ll"
+    ],
+    [
+     "è",
+     "e"
+    ],
+    [
+     "f"
+    ],
+    [
+     "an",
+     "and",
+     "ans",
+     "en"
+    ]
+   ],
+   "acceptes": [
+    "éléphant"
+   ]
+  },
+  {
+   "id": "un-chapeau",
+   "liste": 7,
+   "niveau": 2,
+   "source": "un chapeau",
+   "pre": "un",
+   "cible": "chapeau",
+   "post": "",
+   "dit": "un chapeau",
+   "morceaux": [
+    "cha",
+    "p",
+    "eau"
+   ],
+   "pieges": [
+    [],
+    [
+     "pp"
+    ],
+    [
+     "o",
+     "au"
+    ]
+   ],
+   "acceptes": [
+    "chapeau"
+   ]
+  },
+  {
+   "id": "trop",
+   "liste": 7,
+   "niveau": 2,
+   "source": "trop",
+   "pre": "",
+   "cible": "trop",
+   "post": "",
+   "dit": "trop",
+   "morceaux": [
+    "tr",
+    "op"
+   ],
+   "pieges": [
+    [],
+    [
+     "o",
+     "ot",
+     "od",
+     "os"
+    ]
+   ],
+   "acceptes": [
+    "trop"
+   ]
+  },
+  {
+   "id": "ils-ont-faim",
+   "liste": 7,
+   "niveau": 2,
+   "source": "ils/elles ont (avoir)",
+   "pre": "ils",
+   "cible": "ont",
+   "post": "faim",
+   "dit": "ils ont faim",
+   "morceaux": [
+    "ont"
+   ],
+   "pieges": [
+    [
+     "on",
+     "ons"
+    ]
+   ],
+   "acceptes": [
+    "ont"
+   ]
+  },
+  {
+   "id": "une-peluche",
+   "liste": 7,
+   "niveau": 2,
+   "source": "une peluche",
+   "pre": "une",
+   "cible": "peluche",
+   "post": "",
+   "dit": "une peluche",
+   "morceaux": [
+    "pe",
+    "l",
+    "u",
+    "che"
+   ],
+   "pieges": [
+    [],
+    [
+     "ll"
+    ],
+    [],
+    [
+     "ch"
+    ]
+   ],
+   "acceptes": [
+    "peluche"
+   ]
+  },
+  {
+   "id": "annoncer",
+   "liste": 8,
+   "niveau": 1,
+   "source": "annoncer",
+   "pre": "",
+   "cible": "annoncer",
+   "post": "",
+   "dit": "annoncer",
+   "morceaux": [
+    "a",
+    "nn",
+    "on",
+    "c",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "n"
+    ],
+    [],
+    [
+     "s",
+     "ss"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "annoncer"
+   ]
+  },
+  {
+   "id": "il-va-a-l-ecole",
+   "liste": 8,
+   "niveau": 1,
+   "source": "à/au",
+   "pre": "il va",
+   "cible": "à",
+   "post": "l'école",
+   "dit": "il va à l'école",
+   "morceaux": [
+    "à"
+   ],
+   "pieges": [
+    [
+     "a"
+    ]
+   ],
+   "acceptes": [
+    "à"
+   ]
+  },
+  {
+   "id": "il-va-au-parc",
+   "liste": 8,
+   "niveau": 1,
+   "source": "à/au",
+   "pre": "il va",
+   "cible": "au",
+   "post": "parc",
+   "dit": "il va au parc",
+   "morceaux": [
+    "au"
+   ],
+   "pieges": [
+    [
+     "o",
+     "aux",
+     "eau"
+    ]
+   ],
+   "acceptes": [
+    "au"
+   ]
+  },
+  {
+   "id": "un-voyage",
+   "liste": 8,
+   "niveau": 1,
+   "source": "un voyage",
+   "pre": "un",
+   "cible": "voyage",
+   "post": "",
+   "dit": "un voyage",
+   "morceaux": [
+    "v",
+    "oy",
+    "a",
+    "ge"
+   ],
+   "pieges": [
+    [],
+    [
+     "oi",
+     "oill"
+    ],
+    [],
+    [
+     "j"
+    ]
+   ],
+   "acceptes": [
+    "voyage"
+   ]
+  },
+  {
+   "id": "la-fin",
+   "liste": 8,
+   "niveau": 1,
+   "source": "la fin",
+   "pre": "la",
+   "cible": "fin",
+   "post": "",
+   "dit": "la fin",
+   "morceaux": [
+    "f",
+    "in"
+   ],
+   "pieges": [
+    [],
+    [
+     "ain",
+     "ein"
+    ]
+   ],
+   "acceptes": [
+    "fin"
+   ]
+  },
+  {
+   "id": "aimer",
+   "liste": 8,
+   "niveau": 1,
+   "source": "aimer",
+   "pre": "",
+   "cible": "aimer",
+   "post": "",
+   "dit": "aimer",
+   "morceaux": [
+    "ai",
+    "m",
+    "er"
+   ],
+   "pieges": [
+    [
+     "è",
+     "é",
+     "ei"
+    ],
+    [
+     "mm"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "aimer"
+   ]
+  },
+  {
+   "id": "ils-vont-a-l-ecole",
+   "liste": 8,
+   "niveau": 2,
+   "source": "ils/elles vont (aller)",
+   "pre": "ils",
+   "cible": "vont",
+   "post": "à l'école",
+   "dit": "ils vont à l'école",
+   "morceaux": [
+    "vont"
+   ],
+   "pieges": [
+    [
+     "von",
+     "vons"
+    ]
+   ],
+   "acceptes": [
+    "vont"
+   ]
+  },
+  {
+   "id": "la-campagne",
+   "liste": 8,
+   "niveau": 2,
+   "source": "la campagne",
+   "pre": "la",
+   "cible": "campagne",
+   "post": "",
+   "dit": "la campagne",
+   "morceaux": [
+    "c",
+    "am",
+    "pagne"
+   ],
+   "pieges": [
+    [],
+    [
+     "an",
+     "em"
+    ],
+    []
+   ],
+   "acceptes": [
+    "campagne"
+   ]
+  },
+  {
+   "id": "la-ferme",
+   "liste": 8,
+   "niveau": 2,
+   "source": "la ferme",
+   "pre": "la",
+   "cible": "ferme",
+   "post": "",
+   "dit": "la ferme",
+   "morceaux": [
+    "fer",
+    "me"
+   ],
+   "pieges": [
+    [],
+    [
+     "m"
+    ]
+   ],
+   "acceptes": [
+    "ferme"
+   ]
+  },
+  {
+   "id": "un-animal",
+   "liste": 8,
+   "niveau": 2,
+   "source": "un animal",
+   "pre": "un",
+   "cible": "animal",
+   "post": "",
+   "dit": "un animal",
+   "morceaux": [
+    "a",
+    "n",
+    "i",
+    "m",
+    "a",
+    "l"
+   ],
+   "pieges": [
+    [],
+    [
+     "nn"
+    ],
+    [],
+    [
+     "mm"
+    ],
+    [],
+    [
+     "le"
+    ]
+   ],
+   "acceptes": [
+    "animal"
+   ]
+  },
+  {
+   "id": "s-occuper",
+   "liste": 8,
+   "niveau": 2,
+   "source": "s'occuper",
+   "pre": "",
+   "cible": "s'occuper",
+   "post": "",
+   "dit": "s'occuper",
+   "morceaux": [
+    "s'o",
+    "ccu",
+    "p",
+    "er"
+   ],
+   "pieges": [
+    [
+     "au"
+    ],
+    [],
+    [
+     "pp"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "s'occuper"
+   ]
+  },
+  {
+   "id": "proposer",
+   "liste": 9,
+   "niveau": 1,
+   "source": "proposer",
+   "pre": "",
+   "cible": "proposer",
+   "post": "",
+   "dit": "proposer",
+   "morceaux": [
+    "pr",
+    "o",
+    "p",
+    "o",
+    "s",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "au"
+    ],
+    [
+     "pp"
+    ],
+    [
+     "au"
+    ],
+    [
+     "z",
+     "ss"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "proposer"
+   ]
+  },
+  {
+   "id": "un-marche",
+   "liste": 9,
+   "niveau": 1,
+   "source": "un marché",
+   "pre": "un",
+   "cible": "marché",
+   "post": "",
+   "dit": "un marché",
+   "morceaux": [
+    "march",
+    "é"
+   ],
+   "pieges": [
+    [],
+    [
+     "er",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "marché"
+   ]
+  },
+  {
+   "id": "inviter",
+   "liste": 9,
+   "niveau": 1,
+   "source": "inviter",
+   "pre": "",
+   "cible": "inviter",
+   "post": "",
+   "dit": "inviter",
+   "morceaux": [
+    "in",
+    "vi",
+    "t",
+    "er"
+   ],
+   "pieges": [
+    [
+     "ain",
+     "ein"
+    ],
+    [],
+    [
+     "tt"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "inviter"
+   ]
+  },
+  {
+   "id": "les-parents",
+   "liste": 9,
+   "niveau": 1,
+   "source": "les parents",
+   "pre": "les",
+   "cible": "parents",
+   "post": "",
+   "dit": "les parents",
+   "morceaux": [
+    "pa",
+    "r",
+    "ents"
+   ],
+   "pieges": [
+    [],
+    [
+     "rr"
+    ],
+    [
+     "en",
+     "ent",
+     "end",
+     "ens"
+    ]
+   ],
+   "acceptes": [
+    "parents"
+   ]
+  },
+  {
+   "id": "financer",
+   "liste": 9,
+   "niveau": 1,
+   "source": "financer",
+   "pre": "",
+   "cible": "financer",
+   "post": "",
+   "dit": "financer",
+   "morceaux": [
+    "fi",
+    "n",
+    "an",
+    "c",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "nn"
+    ],
+    [
+     "en"
+    ],
+    [
+     "s",
+     "ss"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "financer"
+   ]
+  },
+  {
+   "id": "la-vente",
+   "liste": 9,
+   "niveau": 2,
+   "source": "la vente",
+   "pre": "la",
+   "cible": "vente",
+   "post": "",
+   "dit": "la vente",
+   "morceaux": [
+    "v",
+    "en",
+    "te"
+   ],
+   "pieges": [
+    [],
+    [
+     "an"
+    ],
+    [
+     "t"
+    ]
+   ],
+   "acceptes": [
+    "vente"
+   ]
+  },
+  {
+   "id": "avoir-lieu",
+   "liste": 9,
+   "niveau": 2,
+   "source": "avoir lieu",
+   "pre": "avoir",
+   "cible": "lieu",
+   "post": "",
+   "dit": "avoir lieu",
+   "morceaux": [
+    "li",
+    "eu"
+   ],
+   "pieges": [
+    [],
+    [
+     "eux",
+     "eut",
+     "eus"
+    ]
+   ],
+   "acceptes": [
+    "lieu"
+   ]
+  },
+  {
+   "id": "novembre",
+   "liste": 9,
+   "niveau": 2,
+   "source": "novembre",
+   "pre": "",
+   "cible": "novembre",
+   "post": "",
+   "dit": "novembre",
+   "morceaux": [
+    "n",
+    "o",
+    "v",
+    "em",
+    "bre"
+   ],
+   "pieges": [
+    [
+     "N"
+    ],
+    [
+     "au"
+    ],
+    [],
+    [
+     "en",
+     "am"
+    ],
+    []
+   ],
+   "acceptes": [
+    "novembre"
+   ]
+  },
+  {
+   "id": "une-idee",
+   "liste": 9,
+   "niveau": 2,
+   "source": "une idée",
+   "pre": "une",
+   "cible": "idée",
+   "post": "",
+   "dit": "une idée",
+   "morceaux": [
+    "id",
+    "ée"
+   ],
+   "pieges": [
+    [],
+    [
+     "é",
+     "er"
+    ]
+   ],
+   "acceptes": [
+    "idée"
+   ]
+  },
+  {
+   "id": "content-2",
+   "liste": 9,
+   "niveau": 2,
+   "source": "content",
+   "pre": "",
+   "cible": "content",
+   "post": "",
+   "dit": "content",
+   "morceaux": [
+    "cont",
+    "ent"
+   ],
+   "pieges": [
+    [],
+    [
+     "en",
+     "end",
+     "ens",
+     "an"
+    ]
+   ],
+   "acceptes": [
+    "content"
+   ]
+  },
+  {
+   "id": "apres",
+   "liste": 10,
+   "niveau": 1,
+   "source": "après",
+   "pre": "",
+   "cible": "après",
+   "post": "",
+   "dit": "après",
+   "morceaux": [
+    "apr",
+    "ès"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "èt",
+     "èd",
+     "é"
+    ]
+   ],
+   "acceptes": [
+    "après"
+   ]
+  },
+  {
+   "id": "un-velo",
+   "liste": 10,
+   "niveau": 1,
+   "source": "un vélo",
+   "pre": "un",
+   "cible": "vélo",
+   "post": "",
+   "dit": "un vélo",
+   "morceaux": [
+    "v",
+    "é",
+    "l",
+    "o"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "e"
+    ],
+    [
+     "ll"
+    ],
+    [
+     "au",
+     "eau"
+    ]
+   ],
+   "acceptes": [
+    "vélo"
+   ]
+  },
+  {
+   "id": "tres",
+   "liste": 10,
+   "niveau": 1,
+   "source": "très",
+   "pre": "",
+   "cible": "très",
+   "post": "",
+   "dit": "très",
+   "morceaux": [
+    "tr",
+    "ès"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "èt",
+     "èd",
+     "é"
+    ]
+   ],
+   "acceptes": [
+    "très"
+   ]
+  },
+  {
+   "id": "la-foret",
+   "liste": 10,
+   "niveau": 1,
+   "source": "la forêt",
+   "pre": "la",
+   "cible": "forêt",
+   "post": "",
+   "dit": "la forêt",
+   "morceaux": [
+    "f",
+    "o",
+    "r",
+    "êt"
+   ],
+   "pieges": [
+    [],
+    [
+     "au"
+    ],
+    [
+     "rr"
+    ],
+    [
+     "ê",
+     "êd",
+     "ês",
+     "è"
+    ]
+   ],
+   "acceptes": [
+    "forêt"
+   ]
+  },
+  {
+   "id": "un-arret",
+   "liste": 10,
+   "niveau": 1,
+   "source": "un arrêt",
+   "pre": "un",
+   "cible": "arrêt",
+   "post": "",
+   "dit": "un arrêt",
+   "morceaux": [
+    "a",
+    "rr",
+    "êt"
+   ],
+   "pieges": [
+    [],
+    [
+     "r"
+    ],
+    [
+     "ê",
+     "êd",
+     "ês",
+     "è"
+    ]
+   ],
+   "acceptes": [
+    "arrêt"
+   ]
+  },
+  {
+   "id": "meme",
+   "liste": 10,
+   "niveau": 2,
+   "source": "même",
+   "pre": "",
+   "cible": "même",
+   "post": "",
+   "dit": "même",
+   "morceaux": [
+    "m",
+    "ê",
+    "me"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "e",
+     "ai"
+    ],
+    []
+   ],
+   "acceptes": [
+    "même"
+   ]
+  },
+  {
+   "id": "voila",
+   "liste": 10,
+   "niveau": 2,
+   "source": "voilà",
+   "pre": "",
+   "cible": "voilà",
+   "post": "",
+   "dit": "voilà",
+   "morceaux": [
+    "voi",
+    "l",
+    "à"
+   ],
+   "pieges": [
+    [],
+    [
+     "ll"
+    ],
+    [
+     "a"
+    ]
+   ],
+   "acceptes": [
+    "voilà"
+   ]
+  },
+  {
+   "id": "pedaler",
+   "liste": 10,
+   "niveau": 2,
+   "source": "pédaler",
+   "pre": "",
+   "cible": "pédaler",
+   "post": "",
+   "dit": "pédaler",
+   "morceaux": [
+    "p",
+    "é",
+    "da",
+    "l",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "e"
+    ],
+    [],
+    [
+     "ll"
+    ],
+    [
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "pédaler"
+   ]
+  },
+  {
+   "id": "a-cote-de",
+   "liste": 10,
+   "niveau": 2,
+   "source": "à côté de",
+   "pre": "",
+   "cible": "à côté",
+   "post": "de",
+   "dit": "à côté de",
+   "morceaux": [
+    "à ",
+    "c",
+    "ô",
+    "t",
+    "é"
+   ],
+   "pieges": [
+    [
+     "a "
+    ],
+    [],
+    [
+     "o"
+    ],
+    [
+     "tt"
+    ],
+    [
+     "er",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "à côté"
+   ]
+  },
+  {
+   "id": "le-chateau",
+   "liste": 10,
+   "niveau": 2,
+   "source": "le château",
+   "pre": "le",
+   "cible": "château",
+   "post": "",
+   "dit": "le château",
+   "morceaux": [
+    "ch",
+    "â",
+    "t",
+    "eau"
+   ],
+   "pieges": [
+    [],
+    [
+     "a"
+    ],
+    [
+     "tt"
+    ],
+    [
+     "o",
+     "au"
+    ]
+   ],
+   "acceptes": [
+    "château"
+   ]
+  },
+  {
+   "id": "preparer",
+   "liste": 11,
+   "niveau": 1,
+   "source": "préparer",
+   "pre": "",
+   "cible": "préparer",
+   "post": "",
+   "dit": "préparer",
+   "morceaux": [
+    "pr",
+    "é",
+    "p",
+    "a",
+    "r",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "e"
+    ],
+    [
+     "pp"
+    ],
+    [],
+    [
+     "rr"
+    ],
+    [
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "préparer"
+   ]
+  },
+  {
+   "id": "son-velo",
+   "liste": 11,
+   "niveau": 1,
+   "source": "son/sa",
+   "pre": "",
+   "cible": "son",
+   "post": "vélo",
+   "dit": "son vélo",
+   "morceaux": [
+    "son"
+   ],
+   "pieges": [
+    [
+     "sont"
+    ]
+   ],
+   "acceptes": [
+    "son"
+   ]
+  },
+  {
+   "id": "sa-maison",
+   "liste": 11,
+   "niveau": 1,
+   "source": "son/sa",
+   "pre": "",
+   "cible": "sa",
+   "post": "maison",
+   "dit": "sa maison",
+   "morceaux": [
+    "sa"
+   ],
+   "pieges": [
+    [
+     "ça"
+    ]
+   ],
+   "acceptes": [
+    "sa"
+   ]
+  },
+  {
+   "id": "le-dejeuner",
+   "liste": 11,
+   "niveau": 1,
+   "source": "le déjeuner",
+   "pre": "le",
+   "cible": "déjeuner",
+   "post": "",
+   "dit": "le déjeuner",
+   "morceaux": [
+    "d",
+    "é",
+    "jeu",
+    "n",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "e"
+    ],
+    [],
+    [
+     "nn"
+    ],
+    [
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "déjeuner"
+   ]
+  },
+  {
+   "id": "la-cuisine",
+   "liste": 11,
+   "niveau": 1,
+   "source": "la cuisine",
+   "pre": "la",
+   "cible": "cuisine",
+   "post": "",
+   "dit": "la cuisine",
+   "morceaux": [
+    "cui",
+    "s",
+    "i",
+    "ne"
+   ],
+   "pieges": [
+    [],
+    [
+     "z",
+     "ss"
+    ],
+    [],
+    [
+     "n"
+    ]
+   ],
+   "acceptes": [
+    "cuisine"
+   ]
+  },
+  {
+   "id": "une-surprise",
+   "liste": 11,
+   "niveau": 1,
+   "source": "une surprise",
+   "pre": "une",
+   "cible": "surprise",
+   "post": "",
+   "dit": "une surprise",
+   "morceaux": [
+    "surpri",
+    "se"
+   ],
+   "pieges": [
+    [],
+    [
+     "s"
+    ]
+   ],
+   "acceptes": [
+    "surprise"
+   ]
+  },
+  {
+   "id": "une-tasse",
+   "liste": 11,
+   "niveau": 2,
+   "source": "une tasse",
+   "pre": "une",
+   "cible": "tasse",
+   "post": "",
+   "dit": "une tasse",
+   "morceaux": [
+    "ta",
+    "sse"
+   ],
+   "pieges": [
+    [],
+    [
+     "ss",
+     "s",
+     "se",
+     "c"
+    ]
+   ],
+   "acceptes": [
+    "tasse"
+   ]
+  },
+  {
+   "id": "du-jus",
+   "liste": 11,
+   "niveau": 2,
+   "source": "du jus",
+   "pre": "du",
+   "cible": "jus",
+   "post": "",
+   "dit": "du jus",
+   "morceaux": [
+    "j",
+    "us"
+   ],
+   "pieges": [
+    [],
+    [
+     "u",
+     "ut",
+     "ud"
+    ]
+   ],
+   "acceptes": [
+    "jus"
+   ]
+  },
+  {
+   "id": "le-chocolat",
+   "liste": 11,
+   "niveau": 2,
+   "source": "le chocolat",
+   "pre": "le",
+   "cible": "chocolat",
+   "post": "",
+   "dit": "le chocolat",
+   "morceaux": [
+    "ch",
+    "o",
+    "c",
+    "o",
+    "l",
+    "at"
+   ],
+   "pieges": [
+    [],
+    [
+     "au"
+    ],
+    [],
+    [
+     "au"
+    ],
+    [
+     "ll"
+    ],
+    [
+     "a",
+     "ad",
+     "as"
+    ]
+   ],
+   "acceptes": [
+    "chocolat"
+   ]
+  },
+  {
+   "id": "du-raisin",
+   "liste": 11,
+   "niveau": 2,
+   "source": "du raisin",
+   "pre": "du",
+   "cible": "raisin",
+   "post": "",
+   "dit": "du raisin",
+   "morceaux": [
+    "r",
+    "ai",
+    "s",
+    "in"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "é",
+     "ei"
+    ],
+    [
+     "z",
+     "ss"
+    ],
+    [
+     "ain",
+     "ein"
+    ]
+   ],
+   "acceptes": [
+    "raisin"
+   ]
+  },
+  {
+   "id": "une-biscotte",
+   "liste": 11,
+   "niveau": 2,
+   "source": "une biscotte",
+   "pre": "une",
+   "cible": "biscotte",
+   "post": "",
+   "dit": "une biscotte",
+   "morceaux": [
+    "bisc",
+    "o",
+    "tte"
+   ],
+   "pieges": [
+    [],
+    [
+     "au"
+    ],
+    [
+     "tt",
+     "t",
+     "te"
+    ]
+   ],
+   "acceptes": [
+    "biscotte"
+   ]
+  },
+  {
+   "id": "la-soupe",
+   "liste": 12,
+   "niveau": 1,
+   "source": "la soupe",
+   "pre": "la",
+   "cible": "soupe",
+   "post": "",
+   "dit": "la soupe",
+   "morceaux": [
+    "sou",
+    "pe"
+   ],
+   "pieges": [
+    [],
+    [
+     "p"
+    ]
+   ],
+   "acceptes": [
+    "soupe"
+   ]
+  },
+  {
+   "id": "le-poivre",
+   "liste": 12,
+   "niveau": 1,
+   "source": "le poivre",
+   "pre": "le",
+   "cible": "poivre",
+   "post": "",
+   "dit": "le poivre",
+   "morceaux": [
+    "poiv",
+    "re"
+   ],
+   "pieges": [
+    [],
+    [
+     "r"
+    ]
+   ],
+   "acceptes": [
+    "poivre"
+   ]
+  },
+  {
+   "id": "une-carotte",
+   "liste": 12,
+   "niveau": 1,
+   "source": "une carotte",
+   "pre": "une",
+   "cible": "carotte",
+   "post": "",
+   "dit": "une carotte",
+   "morceaux": [
+    "ca",
+    "r",
+    "o",
+    "tte"
+   ],
+   "pieges": [
+    [],
+    [
+     "rr"
+    ],
+    [
+     "au"
+    ],
+    [
+     "tt",
+     "t",
+     "te"
+    ]
+   ],
+   "acceptes": [
+    "carotte"
+   ]
+  },
+  {
+   "id": "avoir-besoin",
+   "liste": 12,
+   "niveau": 1,
+   "source": "avoir besoin",
+   "pre": "avoir",
+   "cible": "besoin",
+   "post": "",
+   "dit": "avoir besoin",
+   "morceaux": [
+    "be",
+    "s",
+    "oin"
+   ],
+   "pieges": [
+    [],
+    [
+     "z",
+     "ss"
+    ],
+    []
+   ],
+   "acceptes": [
+    "besoin"
+   ]
+  },
+  {
+   "id": "un-potiron",
+   "liste": 12,
+   "niveau": 1,
+   "source": "un potiron",
+   "pre": "un",
+   "cible": "potiron",
+   "post": "",
+   "dit": "un potiron",
+   "morceaux": [
+    "p",
+    "o",
+    "t",
+    "i",
+    "r",
+    "on"
+   ],
+   "pieges": [
+    [],
+    [
+     "au"
+    ],
+    [
+     "tt"
+    ],
+    [],
+    [
+     "rr"
+    ],
+    []
+   ],
+   "acceptes": [
+    "potiron"
+   ]
+  },
+  {
+   "id": "souvent",
+   "liste": 12,
+   "niveau": 2,
+   "source": "souvent",
+   "pre": "",
+   "cible": "souvent",
+   "post": "",
+   "dit": "souvent",
+   "morceaux": [
+    "souv",
+    "ent"
+   ],
+   "pieges": [
+    [],
+    [
+     "en",
+     "end",
+     "ens",
+     "an"
+    ]
+   ],
+   "acceptes": [
+    "souvent"
+   ]
+  },
+  {
+   "id": "une-soiree",
+   "liste": 12,
+   "niveau": 2,
+   "source": "une soirée",
+   "pre": "une",
+   "cible": "soirée",
+   "post": "",
+   "dit": "une soirée",
+   "morceaux": [
+    "soi",
+    "r",
+    "ée"
+   ],
+   "pieges": [
+    [],
+    [
+     "rr"
+    ],
+    [
+     "é",
+     "er"
+    ]
+   ],
+   "acceptes": [
+    "soirée"
+   ]
+  },
+  {
+   "id": "une-soeur",
+   "liste": 12,
+   "niveau": 2,
+   "source": "une sœur",
+   "pre": "une",
+   "cible": "sœur",
+   "post": "",
+   "dit": "une sœur",
+   "morceaux": [
+    "s",
+    "œu",
+    "r"
+   ],
+   "pieges": [
+    [],
+    [
+     "eu"
+    ],
+    [
+     "re"
+    ]
+   ],
+   "acceptes": [
+    "soeur",
+    "sœur"
+   ]
+  },
+  {
+   "id": "organiser",
+   "liste": 12,
+   "niveau": 2,
+   "source": "organiser",
+   "pre": "",
+   "cible": "organiser",
+   "post": "",
+   "dit": "organiser",
+   "morceaux": [
+    "o",
+    "rga",
+    "n",
+    "i",
+    "s",
+    "er"
+   ],
+   "pieges": [
+    [
+     "au"
+    ],
+    [],
+    [
+     "nn"
+    ],
+    [],
+    [
+     "z",
+     "ss"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "organiser"
+   ]
+  },
+  {
+   "id": "la-maison",
+   "liste": 12,
+   "niveau": 2,
+   "source": "la maison",
+   "pre": "la",
+   "cible": "maison",
+   "post": "",
+   "dit": "la maison",
+   "morceaux": [
+    "m",
+    "ai",
+    "s",
+    "on"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "é",
+     "ei"
+    ],
+    [
+     "z",
+     "ss"
+    ],
+    []
+   ],
+   "acceptes": [
+    "maison"
+   ]
+  },
+  {
+   "id": "marcher",
+   "liste": 13,
+   "niveau": 1,
+   "source": "marcher",
+   "pre": "",
+   "cible": "marcher",
+   "post": "",
+   "dit": "marcher",
+   "morceaux": [
+    "march",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "marcher"
+   ]
+  },
+  {
+   "id": "l-hiver",
+   "liste": 13,
+   "niveau": 1,
+   "source": "l'hiver",
+   "pre": "l'",
+   "cible": "hiver",
+   "post": "",
+   "dit": "l'hiver",
+   "morceaux": [
+    "hi",
+    "ver"
+   ],
+   "pieges": [
+    [
+     "i"
+    ],
+    [
+     "vert",
+     "vère"
+    ]
+   ],
+   "acceptes": [
+    "hiver"
+   ]
+  },
+  {
+   "id": "dehors",
+   "liste": 13,
+   "niveau": 1,
+   "source": "dehors",
+   "pre": "",
+   "cible": "dehors",
+   "post": "",
+   "dit": "dehors",
+   "morceaux": [
+    "de",
+    "hors"
+   ],
+   "pieges": [
+    [],
+    [
+     "ors",
+     "hor",
+     "hort"
+    ]
+   ],
+   "acceptes": [
+    "dehors"
+   ]
+  },
+  {
+   "id": "proche",
+   "liste": 13,
+   "niveau": 1,
+   "source": "proche",
+   "pre": "",
+   "cible": "proche",
+   "post": "",
+   "dit": "proche",
+   "morceaux": [
+    "pr",
+    "o",
+    "che"
+   ],
+   "pieges": [
+    [],
+    [
+     "au"
+    ],
+    [
+     "ch"
+    ]
+   ],
+   "acceptes": [
+    "proche"
+   ]
+  },
+  {
+   "id": "les-vacances",
+   "liste": 13,
+   "niveau": 1,
+   "source": "les vacances",
+   "pre": "les",
+   "cible": "vacances",
+   "post": "",
+   "dit": "les vacances",
+   "morceaux": [
+    "vac",
+    "an",
+    "c",
+    "es"
+   ],
+   "pieges": [
+    [],
+    [
+     "en"
+    ],
+    [
+     "s",
+     "ss"
+    ],
+    [
+     "e"
+    ]
+   ],
+   "acceptes": [
+    "vacances"
+   ]
+  },
+  {
+   "id": "une-histoire",
+   "liste": 13,
+   "niveau": 2,
+   "source": "une histoire",
+   "pre": "une",
+   "cible": "histoire",
+   "post": "",
+   "dit": "une histoire",
+   "morceaux": [
+    "his",
+    "toi",
+    "re"
+   ],
+   "pieges": [
+    [
+     "is"
+    ],
+    [],
+    [
+     "r"
+    ]
+   ],
+   "acceptes": [
+    "histoire"
+   ]
+  },
+  {
+   "id": "heureux",
+   "liste": 13,
+   "niveau": 2,
+   "source": "heureux",
+   "pre": "",
+   "cible": "heureux",
+   "post": "",
+   "dit": "heureux",
+   "morceaux": [
+    "heu",
+    "r",
+    "eux"
+   ],
+   "pieges": [
+    [
+     "eu"
+    ],
+    [
+     "rr"
+    ],
+    [
+     "eu",
+     "eus",
+     "eut"
+    ]
+   ],
+   "acceptes": [
+    "heureux"
+   ]
+  },
+  {
+   "id": "la-neige",
+   "liste": 13,
+   "niveau": 2,
+   "source": "la neige",
+   "pre": "la",
+   "cible": "neige",
+   "post": "",
+   "dit": "la neige",
+   "morceaux": [
+    "n",
+    "ei",
+    "ge"
+   ],
+   "pieges": [
+    [],
+    [
+     "ai",
+     "è"
+    ],
+    [
+     "g"
+    ]
+   ],
+   "acceptes": [
+    "neige"
+   ]
+  },
+  {
+   "id": "chaque-jour",
+   "liste": 13,
+   "niveau": 2,
+   "source": "chaque",
+   "pre": "",
+   "cible": "chaque",
+   "post": "jour",
+   "dit": "chaque jour",
+   "morceaux": [
+    "cha",
+    "qu",
+    "e"
+   ],
+   "pieges": [
+    [],
+    [
+     "k"
+    ],
+    []
+   ],
+   "acceptes": [
+    "chaque"
+   ]
+  },
+  {
+   "id": "ecouter",
+   "liste": 13,
+   "niveau": 2,
+   "source": "écouter",
+   "pre": "",
+   "cible": "écouter",
+   "post": "",
+   "dit": "écouter",
+   "morceaux": [
+    "é",
+    "cou",
+    "t",
+    "er"
+   ],
+   "pieges": [
+    [
+     "è",
+     "e"
+    ],
+    [],
+    [
+     "tt"
+    ],
+    [
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "écouter"
+   ]
+  },
+  {
+   "id": "un-manteau",
+   "liste": 14,
+   "niveau": 1,
+   "source": "un manteau",
+   "pre": "un",
+   "cible": "manteau",
+   "post": "",
+   "dit": "un manteau",
+   "morceaux": [
+    "m",
+    "an",
+    "t",
+    "eau"
+   ],
+   "pieges": [
+    [],
+    [
+     "en"
+    ],
+    [],
+    [
+     "o",
+     "au"
+    ]
+   ],
+   "acceptes": [
+    "manteau"
+   ]
+  },
+  {
+   "id": "dimanche",
+   "liste": 14,
+   "niveau": 1,
+   "source": "dimanche",
+   "pre": "",
+   "cible": "dimanche",
+   "post": "",
+   "dit": "dimanche",
+   "morceaux": [
+    "di",
+    "m",
+    "an",
+    "che"
+   ],
+   "pieges": [
+    [],
+    [
+     "mm"
+    ],
+    [
+     "en"
+    ],
+    []
+   ],
+   "acceptes": [
+    "dimanche"
+   ]
+  },
+  {
+   "id": "commencer",
+   "liste": 14,
+   "niveau": 1,
+   "source": "commencer",
+   "pre": "",
+   "cible": "commencer",
+   "post": "",
+   "dit": "commencer",
+   "morceaux": [
+    "c",
+    "o",
+    "mm",
+    "en",
+    "c",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "au"
+    ],
+    [
+     "m"
+    ],
+    [
+     "an"
+    ],
+    [
+     "s",
+     "ss"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "commencer"
+   ]
+  },
+  {
+   "id": "emporter",
+   "liste": 14,
+   "niveau": 1,
+   "source": "emporter",
+   "pre": "",
+   "cible": "emporter",
+   "post": "",
+   "dit": "emporter",
+   "morceaux": [
+    "em",
+    "port",
+    "er"
+   ],
+   "pieges": [
+    [
+     "en",
+     "am"
+    ],
+    [],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "emporter"
+   ]
+  },
+  {
+   "id": "comme-toi",
+   "liste": 14,
+   "niveau": 1,
+   "source": "comme",
+   "pre": "",
+   "cible": "comme",
+   "post": "toi",
+   "dit": "comme toi",
+   "morceaux": [
+    "c",
+    "o",
+    "mme"
+   ],
+   "pieges": [
+    [],
+    [
+     "au"
+    ],
+    [
+     "mm",
+     "m",
+     "me"
+    ]
+   ],
+   "acceptes": [
+    "comme"
+   ]
+  },
+  {
+   "id": "compter",
+   "liste": 14,
+   "niveau": 2,
+   "source": "compter",
+   "pre": "",
+   "cible": "compter",
+   "post": "",
+   "dit": "compter",
+   "morceaux": [
+    "c",
+    "om",
+    "pt",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "on"
+    ],
+    [],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "compter"
+   ]
+  },
+  {
+   "id": "manquer",
+   "liste": 14,
+   "niveau": 2,
+   "source": "manquer",
+   "pre": "",
+   "cible": "manquer",
+   "post": "",
+   "dit": "manquer",
+   "morceaux": [
+    "m",
+    "an",
+    "qu",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "en"
+    ],
+    [
+     "k"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "manquer"
+   ]
+  },
+  {
+   "id": "un-voeu",
+   "liste": 14,
+   "niveau": 2,
+   "source": "un vœu",
+   "pre": "un",
+   "cible": "vœu",
+   "post": "",
+   "dit": "un vœu",
+   "morceaux": [
+    "v",
+    "œu"
+   ],
+   "pieges": [
+    [],
+    [
+     "eu"
+    ]
+   ],
+   "acceptes": [
+    "voeu",
+    "vœu"
+   ]
+  },
+  {
+   "id": "ecrire",
+   "liste": 14,
+   "niveau": 2,
+   "source": "écrire",
+   "pre": "",
+   "cible": "écrire",
+   "post": "",
+   "dit": "écrire",
+   "morceaux": [
+    "é",
+    "cri",
+    "re"
+   ],
+   "pieges": [
+    [
+     "è",
+     "e"
+    ],
+    [],
+    [
+     "r"
+    ]
+   ],
+   "acceptes": [
+    "écrire"
+   ]
+  },
+  {
+   "id": "une-carte",
+   "liste": 14,
+   "niveau": 2,
+   "source": "une carte",
+   "pre": "une",
+   "cible": "carte",
+   "post": "",
+   "dit": "une carte",
+   "morceaux": [
+    "car",
+    "te"
+   ],
+   "pieges": [
+    [],
+    [
+     "t"
+    ]
+   ],
+   "acceptes": [
+    "carte"
+   ]
+  },
+  {
+   "id": "mercredi",
+   "liste": 15,
+   "niveau": 1,
+   "source": "mercredi",
+   "pre": "",
+   "cible": "mercredi",
+   "post": "",
+   "dit": "mercredi",
+   "morceaux": [
+    "mer",
+    "cre",
+    "di"
+   ],
+   "pieges": [
+    [
+     "mair",
+     "mè"
+    ],
+    [],
+    [
+     "dit",
+     "die"
+    ]
+   ],
+   "acceptes": [
+    "mercredi"
+   ]
+  },
+  {
+   "id": "un-parc",
+   "liste": 15,
+   "niveau": 1,
+   "source": "un parc",
+   "pre": "un",
+   "cible": "parc",
+   "post": "",
+   "dit": "un parc",
+   "morceaux": [
+    "par",
+    "c"
+   ],
+   "pieges": [
+    [],
+    [
+     "que",
+     "k"
+    ]
+   ],
+   "acceptes": [
+    "parc"
+   ]
+  },
+  {
+   "id": "une-glace",
+   "liste": 15,
+   "niveau": 1,
+   "source": "une glace",
+   "pre": "une",
+   "cible": "glace",
+   "post": "",
+   "dit": "une glace",
+   "morceaux": [
+    "gla",
+    "ce"
+   ],
+   "pieges": [
+    [],
+    [
+     "c"
+    ]
+   ],
+   "acceptes": [
+    "glace"
+   ]
+  },
+  {
+   "id": "jouer",
+   "liste": 15,
+   "niveau": 1,
+   "source": "jouer",
+   "pre": "",
+   "cible": "jouer",
+   "post": "",
+   "dit": "jouer",
+   "morceaux": [
+    "jou",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "jouer"
+   ]
+  },
+  {
+   "id": "manger",
+   "liste": 15,
+   "niveau": 1,
+   "source": "manger",
+   "pre": "",
+   "cible": "manger",
+   "post": "",
+   "dit": "manger",
+   "morceaux": [
+    "m",
+    "an",
+    "g",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "en"
+    ],
+    [
+     "j"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "manger"
+   ]
+  },
+  {
+   "id": "la-balancoire",
+   "liste": 15,
+   "niveau": 2,
+   "source": "la balançoire",
+   "pre": "la",
+   "cible": "balançoire",
+   "post": "",
+   "dit": "la balançoire",
+   "morceaux": [
+    "ba",
+    "l",
+    "an",
+    "ç",
+    "oi",
+    "re"
+   ],
+   "pieges": [
+    [],
+    [
+     "ll"
+    ],
+    [
+     "en"
+    ],
+    [
+     "c",
+     "s"
+    ],
+    [],
+    [
+     "r"
+    ]
+   ],
+   "acceptes": [
+    "balançoire"
+   ]
+  },
+  {
+   "id": "un-garcon",
+   "liste": 15,
+   "niveau": 2,
+   "source": "un garçon",
+   "pre": "un",
+   "cible": "garçon",
+   "post": "",
+   "dit": "un garçon",
+   "morceaux": [
+    "gar",
+    "ç",
+    "on"
+   ],
+   "pieges": [
+    [],
+    [
+     "c",
+     "s"
+    ],
+    []
+   ],
+   "acceptes": [
+    "garçon"
+   ]
+  },
+  {
+   "id": "un-banc",
+   "liste": 15,
+   "niveau": 2,
+   "source": "un banc",
+   "pre": "un",
+   "cible": "banc",
+   "post": "",
+   "dit": "un banc",
+   "morceaux": [
+    "b",
+    "anc"
+   ],
+   "pieges": [
+    [],
+    [
+     "an",
+     "ant",
+     "and",
+     "ans"
+    ]
+   ],
+   "acceptes": [
+    "banc"
+   ]
+  },
+  {
+   "id": "un-chemin",
+   "liste": 15,
+   "niveau": 2,
+   "source": "un chemin",
+   "pre": "un",
+   "cible": "chemin",
+   "post": "",
+   "dit": "un chemin",
+   "morceaux": [
+    "che",
+    "m",
+    "in"
+   ],
+   "pieges": [
+    [],
+    [
+     "mm"
+    ],
+    [
+     "ain",
+     "ein"
+    ]
+   ],
+   "acceptes": [
+    "chemin"
+   ]
+  },
+  {
+   "id": "la-course",
+   "liste": 15,
+   "niveau": 2,
+   "source": "la course",
+   "pre": "la",
+   "cible": "course",
+   "post": "",
+   "dit": "la course",
+   "morceaux": [
+    "cour",
+    "se"
+   ],
+   "pieges": [
+    [],
+    [
+     "s"
+    ]
+   ],
+   "acceptes": [
+    "course"
+   ]
+  },
+  {
+   "id": "comment",
+   "liste": 16,
+   "niveau": 1,
+   "source": "comment",
+   "pre": "",
+   "cible": "comment",
+   "post": "",
+   "dit": "comment",
+   "morceaux": [
+    "c",
+    "o",
+    "mm",
+    "ent"
+   ],
+   "pieges": [
+    [],
+    [
+     "au"
+    ],
+    [
+     "m"
+    ],
+    [
+     "en",
+     "end",
+     "ens",
+     "an"
+    ]
+   ],
+   "acceptes": [
+    "comment"
+   ]
+  },
+  {
+   "id": "aussi",
+   "liste": 16,
+   "niveau": 1,
+   "source": "aussi",
+   "pre": "",
+   "cible": "aussi",
+   "post": "",
+   "dit": "aussi",
+   "morceaux": [
+    "au",
+    "ss",
+    "i"
+   ],
+   "pieges": [
+    [
+     "o"
+    ],
+    [
+     "s",
+     "c"
+    ],
+    []
+   ],
+   "acceptes": [
+    "aussi"
+   ]
+  },
+  {
+   "id": "la-grammaire",
+   "liste": 16,
+   "niveau": 1,
+   "source": "la grammaire",
+   "pre": "la",
+   "cible": "grammaire",
+   "post": "",
+   "dit": "la grammaire",
+   "morceaux": [
+    "gra",
+    "mm",
+    "ai",
+    "re"
+   ],
+   "pieges": [
+    [],
+    [
+     "m"
+    ],
+    [
+     "è",
+     "é",
+     "ei"
+    ],
+    [
+     "r"
+    ]
+   ],
+   "acceptes": [
+    "grammaire"
+   ]
+  },
+  {
+   "id": "une-lettre",
+   "liste": 16,
+   "niveau": 1,
+   "source": "une lettre",
+   "pre": "une",
+   "cible": "lettre",
+   "post": "",
+   "dit": "une lettre",
+   "morceaux": [
+    "le",
+    "tt",
+    "re"
+   ],
+   "pieges": [
+    [],
+    [
+     "t"
+    ],
+    [
+     "r"
+    ]
+   ],
+   "acceptes": [
+    "lettre"
+   ]
+  },
+  {
+   "id": "travailler-2",
+   "liste": 16,
+   "niveau": 1,
+   "source": "travailler",
+   "pre": "",
+   "cible": "travailler",
+   "post": "",
+   "dit": "travailler",
+   "morceaux": [
+    "trava",
+    "ill",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "y",
+     "i"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "travailler"
+   ]
+  },
+  {
+   "id": "le-dictionnaire",
+   "liste": 16,
+   "niveau": 2,
+   "source": "le dictionnaire",
+   "pre": "le",
+   "cible": "dictionnaire",
+   "post": "",
+   "dit": "le dictionnaire",
+   "morceaux": [
+    "dictio",
+    "nn",
+    "ai",
+    "re"
+   ],
+   "pieges": [
+    [],
+    [
+     "n"
+    ],
+    [
+     "è",
+     "é",
+     "ei"
+    ],
+    []
+   ],
+   "acceptes": [
+    "dictionnaire"
+   ]
+  },
+  {
+   "id": "expliquer",
+   "liste": 16,
+   "niveau": 2,
+   "source": "expliquer",
+   "pre": "",
+   "cible": "expliquer",
+   "post": "",
+   "dit": "expliquer",
+   "morceaux": [
+    "e",
+    "x",
+    "pli",
+    "qu",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "cs"
+    ],
+    [],
+    [
+     "k"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "expliquer"
+   ]
+  },
+  {
+   "id": "une-voyelle",
+   "liste": 16,
+   "niveau": 2,
+   "source": "une voyelle",
+   "pre": "une",
+   "cible": "voyelle",
+   "post": "",
+   "dit": "une voyelle",
+   "morceaux": [
+    "v",
+    "oy",
+    "elle"
+   ],
+   "pieges": [
+    [],
+    [
+     "oi",
+     "oill"
+    ],
+    []
+   ],
+   "acceptes": [
+    "voyelle"
+   ]
+  },
+  {
+   "id": "une-consonne",
+   "liste": 16,
+   "niveau": 2,
+   "source": "une consonne",
+   "pre": "une",
+   "cible": "consonne",
+   "post": "",
+   "dit": "une consonne",
+   "morceaux": [
+    "cons",
+    "o",
+    "nne"
+   ],
+   "pieges": [
+    [],
+    [
+     "au"
+    ],
+    [
+     "nn",
+     "n",
+     "ne"
+    ]
+   ],
+   "acceptes": [
+    "consonne"
+   ]
+  },
+  {
+   "id": "reciter",
+   "liste": 16,
+   "niveau": 2,
+   "source": "réciter",
+   "pre": "",
+   "cible": "réciter",
+   "post": "",
+   "dit": "réciter",
+   "morceaux": [
+    "r",
+    "é",
+    "c",
+    "i",
+    "t",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "e"
+    ],
+    [
+     "s",
+     "ss"
+    ],
+    [],
+    [
+     "tt"
+    ],
+    [
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "réciter"
+   ]
+  },
+  {
+   "id": "un-pigeon",
+   "liste": 17,
+   "niveau": 1,
+   "source": "un pigeon",
+   "pre": "un",
+   "cible": "pigeon",
+   "post": "",
+   "dit": "un pigeon",
+   "morceaux": [
+    "pi",
+    "ge",
+    "on"
+   ],
+   "pieges": [
+    [],
+    [
+     "j"
+    ],
+    []
+   ],
+   "acceptes": [
+    "pigeon"
+   ]
+  },
+  {
+   "id": "le-grenier",
+   "liste": 17,
+   "niveau": 1,
+   "source": "le grenier",
+   "pre": "le",
+   "cible": "grenier",
+   "post": "",
+   "dit": "le grenier",
+   "morceaux": [
+    "gre",
+    "n",
+    "i",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "nn"
+    ],
+    [],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "grenier"
+   ]
+  },
+  {
+   "id": "gentil",
+   "liste": 17,
+   "niveau": 1,
+   "source": "gentil",
+   "pre": "",
+   "cible": "gentil",
+   "post": "",
+   "dit": "gentil",
+   "morceaux": [
+    "g",
+    "en",
+    "til"
+   ],
+   "pieges": [
+    [
+     "j"
+    ],
+    [
+     "an"
+    ],
+    [
+     "ti",
+     "tile",
+     "tis"
+    ]
+   ],
+   "acceptes": [
+    "gentil"
+   ]
+  },
+  {
+   "id": "courageux",
+   "liste": 17,
+   "niveau": 1,
+   "source": "courageux",
+   "pre": "",
+   "cible": "courageux",
+   "post": "",
+   "dit": "courageux",
+   "morceaux": [
+    "cou",
+    "ra",
+    "ge",
+    "ux"
+   ],
+   "pieges": [
+    [],
+    [],
+    [
+     "j",
+     "g"
+    ],
+    [
+     "u",
+     "us",
+     "ut"
+    ]
+   ],
+   "acceptes": [
+    "courageux"
+   ]
+  },
+  {
+   "id": "blesse",
+   "liste": 17,
+   "niveau": 1,
+   "source": "blessé",
+   "pre": "",
+   "cible": "blessé",
+   "post": "",
+   "dit": "blessé",
+   "morceaux": [
+    "ble",
+    "ss",
+    "é"
+   ],
+   "pieges": [
+    [],
+    [
+     "s",
+     "c"
+    ],
+    [
+     "er",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "blessé"
+   ]
+  },
+  {
+   "id": "une-mangeoire",
+   "liste": 17,
+   "niveau": 2,
+   "source": "une mangeoire",
+   "pre": "une",
+   "cible": "mangeoire",
+   "post": "",
+   "dit": "une mangeoire",
+   "morceaux": [
+    "m",
+    "an",
+    "ge",
+    "oire"
+   ],
+   "pieges": [
+    [],
+    [
+     "en"
+    ],
+    [
+     "j"
+    ],
+    []
+   ],
+   "acceptes": [
+    "mangeoire"
+   ]
+  },
+  {
+   "id": "soigner",
+   "liste": 17,
+   "niveau": 2,
+   "source": "soigner",
+   "pre": "",
+   "cible": "soigner",
+   "post": "",
+   "dit": "soigner",
+   "morceaux": [
+    "soi",
+    "gn",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "ni"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "soigner"
+   ]
+  },
+  {
+   "id": "le-veterinaire",
+   "liste": 17,
+   "niveau": 2,
+   "source": "le vétérinaire",
+   "pre": "le",
+   "cible": "vétérinaire",
+   "post": "",
+   "dit": "le vétérinaire",
+   "morceaux": [
+    "vé",
+    "t",
+    "é",
+    "ri",
+    "n",
+    "ai",
+    "re"
+   ],
+   "pieges": [
+    [],
+    [
+     "tt"
+    ],
+    [
+     "è",
+     "e"
+    ],
+    [],
+    [
+     "nn"
+    ],
+    [
+     "è",
+     "ei"
+    ],
+    [
+     "r"
+    ]
+   ],
+   "acceptes": [
+    "vétérinaire"
+   ]
+  },
+  {
+   "id": "le-sang",
+   "liste": 17,
+   "niveau": 2,
+   "source": "le sang",
+   "pre": "le",
+   "cible": "sang",
+   "post": "",
+   "dit": "le sang",
+   "morceaux": [
+    "s",
+    "ang"
+   ],
+   "pieges": [
+    [],
+    [
+     "an",
+     "ant",
+     "and",
+     "ans"
+    ]
+   ],
+   "acceptes": [
+    "sang"
+   ]
+  },
+  {
+   "id": "fabriquer",
+   "liste": 17,
+   "niveau": 2,
+   "source": "fabriquer",
+   "pre": "",
+   "cible": "fabriquer",
+   "post": "",
+   "dit": "fabriquer",
+   "morceaux": [
+    "fabri",
+    "qu",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "k"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "fabriquer"
+   ]
+  },
+  {
+   "id": "installer",
+   "liste": 18,
+   "niveau": 1,
+   "source": "installer",
+   "pre": "",
+   "cible": "installer",
+   "post": "",
+   "dit": "installer",
+   "morceaux": [
+    "in",
+    "sta",
+    "ll",
+    "er"
+   ],
+   "pieges": [
+    [
+     "ain",
+     "ein"
+    ],
+    [],
+    [
+     "l"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "installer"
+   ]
+  },
+  {
+   "id": "un-pot",
+   "liste": 18,
+   "niveau": 1,
+   "source": "un pot",
+   "pre": "un",
+   "cible": "pot",
+   "post": "",
+   "dit": "un pot",
+   "morceaux": [
+    "p",
+    "ot"
+   ],
+   "pieges": [
+    [],
+    [
+     "o",
+     "od",
+     "os",
+     "au"
+    ]
+   ],
+   "acceptes": [
+    "pot"
+   ]
+  },
+  {
+   "id": "la-peinture",
+   "liste": 18,
+   "niveau": 1,
+   "source": "la peinture",
+   "pre": "la",
+   "cible": "peinture",
+   "post": "",
+   "dit": "la peinture",
+   "morceaux": [
+    "p",
+    "ein",
+    "tu",
+    "re"
+   ],
+   "pieges": [
+    [],
+    [
+     "ain",
+     "in"
+    ],
+    [],
+    [
+     "r"
+    ]
+   ],
+   "acceptes": [
+    "peinture"
+   ]
+  },
+  {
+   "id": "vingt",
+   "liste": 18,
+   "niveau": 1,
+   "source": "vingt",
+   "pre": "",
+   "cible": "vingt",
+   "post": "",
+   "dit": "vingt",
+   "morceaux": [
+    "v",
+    "ingt"
+   ],
+   "pieges": [
+    [],
+    [
+     "in",
+     "int",
+     "ind",
+     "ins"
+    ]
+   ],
+   "acceptes": [
+    "vingt"
+   ]
+  },
+  {
+   "id": "un-pinceau",
+   "liste": 18,
+   "niveau": 1,
+   "source": "un pinceau",
+   "pre": "un",
+   "cible": "pinceau",
+   "post": "",
+   "dit": "un pinceau",
+   "morceaux": [
+    "p",
+    "in",
+    "c",
+    "eau"
+   ],
+   "pieges": [
+    [],
+    [
+     "ain",
+     "ein"
+    ],
+    [
+     "s",
+     "ss"
+    ],
+    [
+     "o",
+     "au"
+    ]
+   ],
+   "acceptes": [
+    "pinceau"
+   ]
+  },
+  {
+   "id": "rincer",
+   "liste": 18,
+   "niveau": 2,
+   "source": "rincer",
+   "pre": "",
+   "cible": "rincer",
+   "post": "",
+   "dit": "rincer",
+   "morceaux": [
+    "r",
+    "in",
+    "c",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "ain",
+     "ein"
+    ],
+    [
+     "s",
+     "ss"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "rincer"
+   ]
+  },
+  {
+   "id": "simple",
+   "liste": 18,
+   "niveau": 2,
+   "source": "simple",
+   "pre": "",
+   "cible": "simple",
+   "post": "",
+   "dit": "simple",
+   "morceaux": [
+    "s",
+    "im",
+    "ple"
+   ],
+   "pieges": [
+    [],
+    [
+     "in",
+     "ein"
+    ],
+    []
+   ],
+   "acceptes": [
+    "simple"
+   ]
+  },
+  {
+   "id": "une-empreinte",
+   "liste": 18,
+   "niveau": 2,
+   "source": "une empreinte",
+   "pre": "une",
+   "cible": "empreinte",
+   "post": "",
+   "dit": "une empreinte",
+   "morceaux": [
+    "em",
+    "pr",
+    "ein",
+    "te"
+   ],
+   "pieges": [
+    [
+     "en",
+     "am"
+    ],
+    [],
+    [
+     "ain",
+     "in"
+    ],
+    []
+   ],
+   "acceptes": [
+    "empreinte"
+   ]
+  },
+  {
+   "id": "dessiner",
+   "liste": 18,
+   "niveau": 2,
+   "source": "dessiner",
+   "pre": "",
+   "cible": "dessiner",
+   "post": "",
+   "dit": "dessiner",
+   "morceaux": [
+    "de",
+    "ss",
+    "i",
+    "n",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "s",
+     "c"
+    ],
+    [],
+    [
+     "nn"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "dessiner"
+   ]
+  },
+  {
+   "id": "une-main",
+   "liste": 18,
+   "niveau": 2,
+   "source": "une main",
+   "pre": "une",
+   "cible": "main",
+   "post": "",
+   "dit": "une main",
+   "morceaux": [
+    "m",
+    "ain"
+   ],
+   "pieges": [
+    [],
+    [
+     "in",
+     "ein"
+    ]
+   ],
+   "acceptes": [
+    "main"
+   ]
+  },
+  {
+   "id": "une-feuille",
+   "liste": 19,
+   "niveau": 1,
+   "source": "une feuille",
+   "pre": "une",
+   "cible": "feuille",
+   "post": "",
+   "dit": "une feuille",
+   "morceaux": [
+    "feu",
+    "ille"
+   ],
+   "pieges": [
+    [],
+    [
+     "ill",
+     "y",
+     "ye",
+     "i"
+    ]
+   ],
+   "acceptes": [
+    "feuille"
+   ]
+  },
+  {
+   "id": "une-abeille",
+   "liste": 19,
+   "niveau": 1,
+   "source": "une abeille",
+   "pre": "une",
+   "cible": "abeille",
+   "post": "",
+   "dit": "une abeille",
+   "morceaux": [
+    "abe",
+    "ille"
+   ],
+   "pieges": [
+    [],
+    [
+     "ill",
+     "y",
+     "ye",
+     "i"
+    ]
+   ],
+   "acceptes": [
+    "abeille"
+   ]
+  },
+  {
+   "id": "la-citrouille",
+   "liste": 19,
+   "niveau": 1,
+   "source": "la citrouille",
+   "pre": "la",
+   "cible": "citrouille",
+   "post": "",
+   "dit": "la citrouille",
+   "morceaux": [
+    "c",
+    "itrou",
+    "ille"
+   ],
+   "pieges": [
+    [
+     "s",
+     "ss"
+    ],
+    [],
+    [
+     "ill",
+     "y",
+     "ye",
+     "i"
+    ]
+   ],
+   "acceptes": [
+    "citrouille"
+   ]
+  },
+  {
+   "id": "le-soleil",
+   "liste": 19,
+   "niveau": 1,
+   "source": "le soleil",
+   "pre": "le",
+   "cible": "soleil",
+   "post": "",
+   "dit": "le soleil",
+   "morceaux": [
+    "s",
+    "o",
+    "l",
+    "eil"
+   ],
+   "pieges": [
+    [],
+    [
+     "au"
+    ],
+    [
+     "ll"
+    ],
+    [
+     "eille",
+     "ail"
+    ]
+   ],
+   "acceptes": [
+    "soleil"
+   ]
+  },
+  {
+   "id": "briller",
+   "liste": 19,
+   "niveau": 1,
+   "source": "briller",
+   "pre": "",
+   "cible": "briller",
+   "post": "",
+   "dit": "briller",
+   "morceaux": [
+    "bri",
+    "ll",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "l"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "briller"
+   ]
+  },
+  {
+   "id": "le-voisin",
+   "liste": 19,
+   "niveau": 2,
+   "source": "le voisin",
+   "pre": "le",
+   "cible": "voisin",
+   "post": "",
+   "dit": "le voisin",
+   "morceaux": [
+    "voi",
+    "s",
+    "in"
+   ],
+   "pieges": [
+    [],
+    [
+     "z",
+     "ss"
+    ],
+    [
+     "ain",
+     "ein"
+    ]
+   ],
+   "acceptes": [
+    "voisin"
+   ]
+  },
+  {
+   "id": "vieil",
+   "liste": 19,
+   "niveau": 2,
+   "source": "vieil",
+   "pre": "",
+   "cible": "vieil",
+   "post": "",
+   "dit": "vieil",
+   "morceaux": [
+    "vi",
+    "eil"
+   ],
+   "pieges": [
+    [],
+    [
+     "eille",
+     "ail"
+    ]
+   ],
+   "acceptes": [
+    "vieil"
+   ]
+  },
+  {
+   "id": "un-epouvantail",
+   "liste": 19,
+   "niveau": 2,
+   "source": "un épouvantail",
+   "pre": "un",
+   "cible": "épouvantail",
+   "post": "",
+   "dit": "un épouvantail",
+   "morceaux": [
+    "é",
+    "p",
+    "ouv",
+    "an",
+    "t",
+    "ail"
+   ],
+   "pieges": [
+    [
+     "è",
+     "e"
+    ],
+    [
+     "pp"
+    ],
+    [],
+    [
+     "en"
+    ],
+    [],
+    [
+     "aille",
+     "aye"
+    ]
+   ],
+   "acceptes": [
+    "épouvantail"
+   ]
+  },
+  {
+   "id": "tailler",
+   "liste": 19,
+   "niveau": 2,
+   "source": "tailler",
+   "pre": "",
+   "cible": "tailler",
+   "post": "",
+   "dit": "tailler",
+   "morceaux": [
+    "ta",
+    "ill",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "y",
+     "i"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "tailler"
+   ]
+  },
+  {
+   "id": "un-arbre",
+   "liste": 19,
+   "niveau": 2,
+   "source": "un arbre",
+   "pre": "un",
+   "cible": "arbre",
+   "post": "",
+   "dit": "un arbre",
+   "morceaux": [
+    "arb",
+    "re"
+   ],
+   "pieges": [
+    [],
+    [
+     "r"
+    ]
+   ],
+   "acceptes": [
+    "arbre"
+   ]
+  },
+  {
+   "id": "un-mois",
+   "liste": 20,
+   "niveau": 1,
+   "source": "un mois",
+   "pre": "un",
+   "cible": "mois",
+   "post": "",
+   "dit": "un mois",
+   "morceaux": [
+    "m",
+    "ois"
+   ],
+   "pieges": [
+    [],
+    [
+     "oi",
+     "oit",
+     "oid"
+    ]
+   ],
+   "acceptes": [
+    "mois"
+   ]
+  },
+  {
+   "id": "un-chiot",
+   "liste": 20,
+   "niveau": 1,
+   "source": "un chiot",
+   "pre": "un",
+   "cible": "chiot",
+   "post": "",
+   "dit": "un chiot",
+   "morceaux": [
+    "chi",
+    "ot"
+   ],
+   "pieges": [
+    [],
+    [
+     "o",
+     "od",
+     "os",
+     "au"
+    ]
+   ],
+   "acceptes": [
+    "chiot"
+   ]
+  },
+  {
+   "id": "prochain",
+   "liste": 20,
+   "niveau": 1,
+   "source": "prochain",
+   "pre": "",
+   "cible": "prochain",
+   "post": "",
+   "dit": "prochain",
+   "morceaux": [
+    "pr",
+    "o",
+    "ch",
+    "ain"
+   ],
+   "pieges": [
+    [],
+    [
+     "au"
+    ],
+    [],
+    [
+     "in",
+     "ein"
+    ]
+   ],
+   "acceptes": [
+    "prochain"
+   ]
+  },
+  {
+   "id": "loin",
+   "liste": 20,
+   "niveau": 1,
+   "source": "loin",
+   "pre": "",
+   "cible": "loin",
+   "post": "",
+   "dit": "loin",
+   "morceaux": [
+    "l",
+    "oin"
+   ],
+   "pieges": [
+    [],
+    [
+     "oi",
+     "ouin",
+     "oint"
+    ]
+   ],
+   "acceptes": [
+    "loin"
+   ]
+  },
+  {
+   "id": "mefiant",
+   "liste": 20,
+   "niveau": 1,
+   "source": "méfiant",
+   "pre": "",
+   "cible": "méfiant",
+   "post": "",
+   "dit": "méfiant",
+   "morceaux": [
+    "m",
+    "é",
+    "f",
+    "i",
+    "ant"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "e"
+    ],
+    [
+     "ff"
+    ],
+    [],
+    [
+     "an",
+     "and",
+     "ans",
+     "en"
+    ]
+   ],
+   "acceptes": [
+    "méfiant"
+   ]
+  },
+  {
+   "id": "bientot",
+   "liste": 20,
+   "niveau": 2,
+   "source": "bientôt",
+   "pre": "",
+   "cible": "bientôt",
+   "post": "",
+   "dit": "bientôt",
+   "morceaux": [
+    "bi",
+    "en",
+    "t",
+    "ôt"
+   ],
+   "pieges": [
+    [],
+    [
+     "an"
+    ],
+    [],
+    [
+     "ô",
+     "ôd",
+     "ôs",
+     "o"
+    ]
+   ],
+   "acceptes": [
+    "bientôt"
+   ]
+  },
+  {
+   "id": "un-panier",
+   "liste": 20,
+   "niveau": 2,
+   "source": "un panier",
+   "pre": "un",
+   "cible": "panier",
+   "post": "",
+   "dit": "un panier",
+   "morceaux": [
+    "pa",
+    "n",
+    "i",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "nn"
+    ],
+    [],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "panier"
+   ]
+  },
+  {
+   "id": "un-jouet",
+   "liste": 20,
+   "niveau": 2,
+   "source": "un jouet",
+   "pre": "un",
+   "cible": "jouet",
+   "post": "",
+   "dit": "un jouet",
+   "morceaux": [
+    "jou",
+    "et"
+   ],
+   "pieges": [
+    [],
+    [
+     "é",
+     "ai",
+     "è"
+    ]
+   ],
+   "acceptes": [
+    "jouet"
+   ]
+  },
+  {
+   "id": "acheter",
+   "liste": 20,
+   "niveau": 2,
+   "source": "acheter",
+   "pre": "",
+   "cible": "acheter",
+   "post": "",
+   "dit": "acheter",
+   "morceaux": [
+    "ache",
+    "t",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "tt"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "acheter"
+   ]
+  },
+  {
+   "id": "plein",
+   "liste": 20,
+   "niveau": 2,
+   "source": "plein",
+   "pre": "",
+   "cible": "plein",
+   "post": "",
+   "dit": "plein",
+   "morceaux": [
+    "pl",
+    "ein"
+   ],
+   "pieges": [
+    [],
+    [
+     "ain",
+     "in"
+    ]
+   ],
+   "acceptes": [
+    "plein"
+   ]
+  },
+  {
+   "id": "une-amie",
+   "liste": 21,
+   "niveau": 1,
+   "source": "une amie",
+   "pre": "une",
+   "cible": "amie",
+   "post": "",
+   "dit": "une amie",
+   "morceaux": [
+    "a",
+    "m",
+    "ie"
+   ],
+   "pieges": [
+    [],
+    [
+     "mm"
+    ],
+    [
+     "i"
+    ]
+   ],
+   "acceptes": [
+    "amie"
+   ]
+  },
+  {
+   "id": "une-bougie",
+   "liste": 21,
+   "niveau": 1,
+   "source": "une bougie",
+   "pre": "une",
+   "cible": "bougie",
+   "post": "",
+   "dit": "une bougie",
+   "morceaux": [
+    "bou",
+    "g",
+    "ie"
+   ],
+   "pieges": [
+    [],
+    [
+     "j"
+    ],
+    [
+     "i"
+    ]
+   ],
+   "acceptes": [
+    "bougie"
+   ]
+  },
+  {
+   "id": "la-joie",
+   "liste": 21,
+   "niveau": 1,
+   "source": "la joie",
+   "pre": "la",
+   "cible": "joie",
+   "post": "",
+   "dit": "la joie",
+   "morceaux": [
+    "j",
+    "oie"
+   ],
+   "pieges": [
+    [],
+    [
+     "oi"
+    ]
+   ],
+   "acceptes": [
+    "joie"
+   ]
+  },
+  {
+   "id": "fabriquer-2",
+   "liste": 21,
+   "niveau": 1,
+   "source": "fabriquer",
+   "pre": "",
+   "cible": "fabriquer",
+   "post": "",
+   "dit": "fabriquer",
+   "morceaux": [
+    "fabri",
+    "qu",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "k"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "fabriquer"
+   ]
+  },
+  {
+   "id": "une-invitee",
+   "liste": 21,
+   "niveau": 1,
+   "source": "une invitée",
+   "pre": "une",
+   "cible": "invitée",
+   "post": "",
+   "dit": "une invitée",
+   "morceaux": [
+    "in",
+    "vi",
+    "t",
+    "ée"
+   ],
+   "pieges": [
+    [
+     "ain",
+     "ein"
+    ],
+    [],
+    [
+     "tt"
+    ],
+    [
+     "é",
+     "er"
+    ]
+   ],
+   "acceptes": [
+    "invitée"
+   ]
+  },
+  {
+   "id": "la-venue",
+   "liste": 21,
+   "niveau": 2,
+   "source": "la venue",
+   "pre": "la",
+   "cible": "venue",
+   "post": "",
+   "dit": "la venue",
+   "morceaux": [
+    "ve",
+    "n",
+    "ue"
+   ],
+   "pieges": [
+    [],
+    [
+     "nn"
+    ],
+    [
+     "u"
+    ]
+   ],
+   "acceptes": [
+    "venue"
+   ]
+  },
+  {
+   "id": "une-patisserie",
+   "liste": 21,
+   "niveau": 2,
+   "source": "une pâtisserie",
+   "pre": "une",
+   "cible": "pâtisserie",
+   "post": "",
+   "dit": "une pâtisserie",
+   "morceaux": [
+    "pâ",
+    "t",
+    "i",
+    "ss",
+    "e",
+    "r",
+    "ie"
+   ],
+   "pieges": [
+    [],
+    [
+     "tt"
+    ],
+    [],
+    [
+     "s",
+     "c"
+    ],
+    [],
+    [
+     "rr"
+    ],
+    []
+   ],
+   "acceptes": [
+    "pâtisserie"
+   ]
+  },
+  {
+   "id": "une-poupee",
+   "liste": 21,
+   "niveau": 2,
+   "source": "une poupée",
+   "pre": "une",
+   "cible": "poupée",
+   "post": "",
+   "dit": "une poupée",
+   "morceaux": [
+    "pou",
+    "p",
+    "ée"
+   ],
+   "pieges": [
+    [],
+    [
+     "pp"
+    ],
+    [
+     "é",
+     "er"
+    ]
+   ],
+   "acceptes": [
+    "poupée"
+   ]
+  },
+  {
+   "id": "preter-2",
+   "liste": 21,
+   "niveau": 2,
+   "source": "prêter",
+   "pre": "",
+   "cible": "prêter",
+   "post": "",
+   "dit": "prêter",
+   "morceaux": [
+    "pr",
+    "ê",
+    "t",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "e",
+     "ai"
+    ],
+    [
+     "tt"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "prêter"
+   ]
+  },
+  {
+   "id": "la-journee",
+   "liste": 21,
+   "niveau": 2,
+   "source": "la journée",
+   "pre": "la",
+   "cible": "journée",
+   "post": "",
+   "dit": "la journée",
+   "morceaux": [
+    "journ",
+    "ée"
+   ],
+   "pieges": [
+    [],
+    [
+     "é",
+     "er"
+    ]
+   ],
+   "acceptes": [
+    "journée"
+   ]
+  },
+  {
+   "id": "une-infirmiere",
+   "liste": 22,
+   "niveau": 1,
+   "source": "une infirmière",
+   "pre": "une",
+   "cible": "infirmière",
+   "post": "",
+   "dit": "une infirmière",
+   "morceaux": [
+    "in",
+    "firmi",
+    "è",
+    "re"
+   ],
+   "pieges": [
+    [
+     "ain",
+     "ein"
+    ],
+    [],
+    [
+     "é",
+     "ai",
+     "e"
+    ],
+    [
+     "r"
+    ]
+   ],
+   "acceptes": [
+    "infirmière"
+   ]
+  },
+  {
+   "id": "une-boulangere",
+   "liste": 22,
+   "niveau": 1,
+   "source": "une boulangère",
+   "pre": "une",
+   "cible": "boulangère",
+   "post": "",
+   "dit": "une boulangère",
+   "morceaux": [
+    "bou",
+    "l",
+    "an",
+    "g",
+    "è",
+    "re"
+   ],
+   "pieges": [
+    [],
+    [
+     "ll"
+    ],
+    [
+     "en"
+    ],
+    [
+     "j"
+    ],
+    [
+     "é",
+     "ai",
+     "e"
+    ],
+    [
+     "r"
+    ]
+   ],
+   "acceptes": [
+    "boulangère"
+   ]
+  },
+  {
+   "id": "un-metier",
+   "liste": 22,
+   "niveau": 1,
+   "source": "un métier",
+   "pre": "un",
+   "cible": "métier",
+   "post": "",
+   "dit": "un métier",
+   "morceaux": [
+    "m",
+    "é",
+    "t",
+    "i",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "e"
+    ],
+    [
+     "tt"
+    ],
+    [],
+    [
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "métier"
+   ]
+  },
+  {
+   "id": "leur-maison",
+   "liste": 22,
+   "niveau": 1,
+   "source": "leur",
+   "pre": "",
+   "cible": "leur",
+   "post": "maison",
+   "dit": "leur maison",
+   "morceaux": [
+    "leu",
+    "r"
+   ],
+   "pieges": [
+    [],
+    [
+     "re"
+    ]
+   ],
+   "acceptes": [
+    "leur"
+   ]
+  },
+  {
+   "id": "la-maman",
+   "liste": 22,
+   "niveau": 1,
+   "source": "la maman",
+   "pre": "la",
+   "cible": "maman",
+   "post": "",
+   "dit": "la maman",
+   "morceaux": [
+    "ma",
+    "m",
+    "an"
+   ],
+   "pieges": [
+    [],
+    [
+     "mm"
+    ],
+    [
+     "en"
+    ]
+   ],
+   "acceptes": [
+    "maman"
+   ]
+  },
+  {
+   "id": "une-boulangerie",
+   "liste": 22,
+   "niveau": 2,
+   "source": "une boulangerie",
+   "pre": "une",
+   "cible": "boulangerie",
+   "post": "",
+   "dit": "une boulangerie",
+   "morceaux": [
+    "bou",
+    "l",
+    "an",
+    "g",
+    "e",
+    "r",
+    "ie"
+   ],
+   "pieges": [
+    [],
+    [
+     "ll"
+    ],
+    [
+     "en"
+    ],
+    [
+     "j"
+    ],
+    [],
+    [
+     "rr"
+    ],
+    [
+     "i"
+    ]
+   ],
+   "acceptes": [
+    "boulangerie"
+   ]
+  },
+  {
+   "id": "visiter",
+   "liste": 22,
+   "niveau": 2,
+   "source": "visiter",
+   "pre": "",
+   "cible": "visiter",
+   "post": "",
+   "dit": "visiter",
+   "morceaux": [
+    "vi",
+    "s",
+    "i",
+    "t",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "z",
+     "ss"
+    ],
+    [],
+    [
+     "tt"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "visiter"
+   ]
+  },
+  {
+   "id": "deguster",
+   "liste": 22,
+   "niveau": 2,
+   "source": "déguster",
+   "pre": "",
+   "cible": "déguster",
+   "post": "",
+   "dit": "déguster",
+   "morceaux": [
+    "d",
+    "é",
+    "gust",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "e"
+    ],
+    [],
+    [
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "déguster"
+   ]
+  },
+  {
+   "id": "une-ecoliere",
+   "liste": 22,
+   "niveau": 2,
+   "source": "une écolière",
+   "pre": "une",
+   "cible": "écolière",
+   "post": "",
+   "dit": "une écolière",
+   "morceaux": [
+    "é",
+    "c",
+    "o",
+    "l",
+    "i",
+    "è",
+    "re"
+   ],
+   "pieges": [
+    [
+     "e"
+    ],
+    [],
+    [
+     "au"
+    ],
+    [
+     "ll"
+    ],
+    [],
+    [
+     "ai",
+     "e"
+    ],
+    [
+     "r"
+    ]
+   ],
+   "acceptes": [
+    "écolière"
+   ]
+  },
+  {
+   "id": "fiere",
+   "liste": 22,
+   "niveau": 2,
+   "source": "fière",
+   "pre": "",
+   "cible": "fière",
+   "post": "",
+   "dit": "fière",
+   "morceaux": [
+    "fi",
+    "è",
+    "re"
+   ],
+   "pieges": [
+    [],
+    [
+     "é",
+     "ai",
+     "e"
+    ],
+    [
+     "r"
+    ]
+   ],
+   "acceptes": [
+    "fière"
+   ]
+  },
+  {
+   "id": "ancien",
+   "liste": 23,
+   "niveau": 1,
+   "source": "ancien",
+   "pre": "",
+   "cible": "ancien",
+   "post": "",
+   "dit": "ancien",
+   "morceaux": [
+    "an",
+    "c",
+    "i",
+    "en"
+   ],
+   "pieges": [
+    [],
+    [
+     "s",
+     "ss"
+    ],
+    [],
+    []
+   ],
+   "acceptes": [
+    "ancien"
+   ]
+  },
+  {
+   "id": "un-objet",
+   "liste": 23,
+   "niveau": 1,
+   "source": "un objet",
+   "pre": "un",
+   "cible": "objet",
+   "post": "",
+   "dit": "un objet",
+   "morceaux": [
+    "o",
+    "bj",
+    "et"
+   ],
+   "pieges": [
+    [
+     "au"
+    ],
+    [],
+    [
+     "é",
+     "ai",
+     "è"
+    ]
+   ],
+   "acceptes": [
+    "objet"
+   ]
+  },
+  {
+   "id": "une-exposition",
+   "liste": 23,
+   "niveau": 1,
+   "source": "une exposition",
+   "pre": "une",
+   "cible": "exposition",
+   "post": "",
+   "dit": "une exposition",
+   "morceaux": [
+    "e",
+    "x",
+    "p",
+    "o",
+    "s",
+    "i",
+    "tion"
+   ],
+   "pieges": [
+    [],
+    [
+     "cs"
+    ],
+    [],
+    [
+     "au"
+    ],
+    [
+     "z",
+     "ss"
+    ],
+    [],
+    [
+     "sion",
+     "ssion"
+    ]
+   ],
+   "acceptes": [
+    "exposition"
+   ]
+  },
+  {
+   "id": "beau",
+   "liste": 23,
+   "niveau": 1,
+   "source": "beau",
+   "pre": "",
+   "cible": "beau",
+   "post": "",
+   "dit": "beau",
+   "morceaux": [
+    "b",
+    "eau"
+   ],
+   "pieges": [
+    [],
+    [
+     "o",
+     "au"
+    ]
+   ],
+   "acceptes": [
+    "beau"
+   ]
+  },
+  {
+   "id": "heureux-2",
+   "liste": 23,
+   "niveau": 1,
+   "source": "heureux",
+   "pre": "",
+   "cible": "heureux",
+   "post": "",
+   "dit": "heureux",
+   "morceaux": [
+    "heu",
+    "r",
+    "eux"
+   ],
+   "pieges": [
+    [
+     "eu"
+    ],
+    [
+     "rr"
+    ],
+    [
+     "eu",
+     "eus",
+     "eut"
+    ]
+   ],
+   "acceptes": [
+    "heureux"
+   ]
+  },
+  {
+   "id": "vieil-2",
+   "liste": 23,
+   "niveau": 2,
+   "source": "vieil",
+   "pre": "",
+   "cible": "vieil",
+   "post": "",
+   "dit": "vieil",
+   "morceaux": [
+    "vi",
+    "eil"
+   ],
+   "pieges": [
+    [],
+    [
+     "eille",
+     "ail"
+    ]
+   ],
+   "acceptes": [
+    "vieil"
+   ]
+  },
+  {
+   "id": "un-appareil-photo",
+   "liste": 23,
+   "niveau": 2,
+   "source": "un appareil photo",
+   "pre": "un",
+   "cible": "appareil photo",
+   "post": "",
+   "dit": "un appareil photo",
+   "morceaux": [
+    "a",
+    "pp",
+    "areil",
+    " photo"
+   ],
+   "pieges": [
+    [],
+    [
+     "p"
+    ],
+    [
+     "areille",
+     "arail"
+    ],
+    [
+     " foto"
+    ]
+   ],
+   "acceptes": [
+    "appareil photo"
+   ]
+  },
+  {
+   "id": "une-bille",
+   "liste": 23,
+   "niveau": 2,
+   "source": "une bille",
+   "pre": "une",
+   "cible": "bille",
+   "post": "",
+   "dit": "une bille",
+   "morceaux": [
+    "bi",
+    "lle"
+   ],
+   "pieges": [
+    [],
+    [
+     "ll",
+     "l",
+     "le"
+    ]
+   ],
+   "acceptes": [
+    "bille"
+   ]
+  },
+  {
+   "id": "une-affaire",
+   "liste": 23,
+   "niveau": 2,
+   "source": "une affaire",
+   "pre": "une",
+   "cible": "affaire",
+   "post": "",
+   "dit": "une affaire",
+   "morceaux": [
+    "a",
+    "ff",
+    "ai",
+    "re"
+   ],
+   "pieges": [
+    [],
+    [
+     "f"
+    ],
+    [
+     "è",
+     "é",
+     "ei"
+    ],
+    [
+     "r"
+    ]
+   ],
+   "acceptes": [
+    "affaire"
+   ]
+  },
+  {
+   "id": "enorme",
+   "liste": 23,
+   "niveau": 2,
+   "source": "énorme",
+   "pre": "",
+   "cible": "énorme",
+   "post": "",
+   "dit": "énorme",
+   "morceaux": [
+    "é",
+    "n",
+    "o",
+    "r",
+    "me"
+   ],
+   "pieges": [
+    [
+     "è",
+     "e"
+    ],
+    [
+     "nn"
+    ],
+    [
+     "au"
+    ],
+    [],
+    [
+     "m"
+    ]
+   ],
+   "acceptes": [
+    "énorme"
+   ]
+  },
+  {
+   "id": "gourmand",
+   "liste": 24,
+   "niveau": 1,
+   "source": "gourmand",
+   "pre": "",
+   "cible": "gourmand",
+   "post": "",
+   "dit": "gourmand",
+   "morceaux": [
+    "gourm",
+    "and"
+   ],
+   "pieges": [
+    [],
+    [
+     "an",
+     "ant",
+     "ans",
+     "en"
+    ]
+   ],
+   "acceptes": [
+    "gourmand"
+   ]
+  },
+  {
+   "id": "une-surprise-2",
+   "liste": 24,
+   "niveau": 1,
+   "source": "une surprise",
+   "pre": "une",
+   "cible": "surprise",
+   "post": "",
+   "dit": "une surprise",
+   "morceaux": [
+    "surpri",
+    "se"
+   ],
+   "pieges": [
+    [],
+    [
+     "s"
+    ]
+   ],
+   "acceptes": [
+    "surprise"
+   ]
+  },
+  {
+   "id": "attraper",
+   "liste": 24,
+   "niveau": 1,
+   "source": "attraper",
+   "pre": "",
+   "cible": "attraper",
+   "post": "",
+   "dit": "attraper",
+   "morceaux": [
+    "a",
+    "tt",
+    "ra",
+    "p",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "t"
+    ],
+    [],
+    [
+     "pp"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "attraper"
+   ]
+  },
+  {
+   "id": "une-assiette",
+   "liste": 24,
+   "niveau": 1,
+   "source": "une assiette",
+   "pre": "une",
+   "cible": "assiette",
+   "post": "",
+   "dit": "une assiette",
+   "morceaux": [
+    "a",
+    "ss",
+    "ie",
+    "tte"
+   ],
+   "pieges": [
+    [],
+    [
+     "s",
+     "c"
+    ],
+    [],
+    [
+     "tt",
+     "t",
+     "te"
+    ]
+   ],
+   "acceptes": [
+    "assiette"
+   ]
+  },
+  {
+   "id": "bleu",
+   "liste": 24,
+   "niveau": 1,
+   "source": "bleu",
+   "pre": "",
+   "cible": "bleu",
+   "post": "",
+   "dit": "bleu",
+   "morceaux": [
+    "bl",
+    "eu"
+   ],
+   "pieges": [
+    [],
+    [
+     "eux",
+     "eue",
+     "eut"
+    ]
+   ],
+   "acceptes": [
+    "bleu"
+   ]
+  },
+  {
+   "id": "un-gateau",
+   "liste": 24,
+   "niveau": 2,
+   "source": "un gâteau",
+   "pre": "un",
+   "cible": "gâteau",
+   "post": "",
+   "dit": "un gâteau",
+   "morceaux": [
+    "g",
+    "â",
+    "t",
+    "eau"
+   ],
+   "pieges": [
+    [],
+    [
+     "a"
+    ],
+    [
+     "tt"
+    ],
+    [
+     "o",
+     "au"
+    ]
+   ],
+   "acceptes": [
+    "gâteau"
+   ]
+  },
+  {
+   "id": "sec",
+   "liste": 24,
+   "niveau": 2,
+   "source": "sec",
+   "pre": "",
+   "cible": "sec",
+   "post": "",
+   "dit": "sec",
+   "morceaux": [
+    "s",
+    "e",
+    "c"
+   ],
+   "pieges": [
+    [],
+    [
+     "è"
+    ],
+    [
+     "que",
+     "k"
+    ]
+   ],
+   "acceptes": [
+    "sec"
+   ]
+  },
+  {
+   "id": "bon",
+   "liste": 24,
+   "niveau": 2,
+   "source": "bon",
+   "pre": "",
+   "cible": "bon",
+   "post": "",
+   "dit": "bon",
+   "morceaux": [
+    "b",
+    "on"
+   ],
+   "pieges": [
+    [],
+    [
+     "om",
+     "ont",
+     "onne"
+    ]
+   ],
+   "acceptes": [
+    "bon"
+   ]
+  },
+  {
+   "id": "partager",
+   "liste": 24,
+   "niveau": 2,
+   "source": "partager",
+   "pre": "",
+   "cible": "partager",
+   "post": "",
+   "dit": "partager",
+   "morceaux": [
+    "parta",
+    "g",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "j"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "partager"
+   ]
+  },
+  {
+   "id": "moelleux",
+   "liste": 24,
+   "niveau": 2,
+   "source": "moelleux",
+   "pre": "",
+   "cible": "moelleux",
+   "post": "",
+   "dit": "moelleux",
+   "morceaux": [
+    "moe",
+    "ll",
+    "eux"
+   ],
+   "pieges": [
+    [],
+    [
+     "l"
+    ],
+    [
+     "eu",
+     "eut",
+     "eud",
+     "eus"
+    ]
+   ],
+   "acceptes": [
+    "moelleux"
+   ]
+  },
+  {
+   "id": "un-animal-2",
+   "liste": 25,
+   "niveau": 1,
+   "source": "un animal",
+   "pre": "un",
+   "cible": "animal",
+   "post": "",
+   "dit": "un animal",
+   "morceaux": [
+    "a",
+    "n",
+    "i",
+    "m",
+    "a",
+    "l"
+   ],
+   "pieges": [
+    [],
+    [
+     "nn"
+    ],
+    [],
+    [
+     "mm"
+    ],
+    [],
+    [
+     "le"
+    ]
+   ],
+   "acceptes": [
+    "animal"
+   ]
+  },
+  {
+   "id": "un-cheval",
+   "liste": 25,
+   "niveau": 1,
+   "source": "un cheval",
+   "pre": "un",
+   "cible": "cheval",
+   "post": "",
+   "dit": "un cheval",
+   "morceaux": [
+    "cheva",
+    "l"
+   ],
+   "pieges": [
+    [],
+    [
+     "le"
+    ]
+   ],
+   "acceptes": [
+    "cheval"
+   ]
+  },
+  {
+   "id": "bientot-2",
+   "liste": 25,
+   "niveau": 1,
+   "source": "bientôt",
+   "pre": "",
+   "cible": "bientôt",
+   "post": "",
+   "dit": "bientôt",
+   "morceaux": [
+    "bi",
+    "en",
+    "t",
+    "ôt"
+   ],
+   "pieges": [
+    [],
+    [
+     "an"
+    ],
+    [],
+    [
+     "ô",
+     "ôd",
+     "ôs",
+     "o"
+    ]
+   ],
+   "acceptes": [
+    "bientôt"
+   ]
+  },
+  {
+   "id": "la-ferme-2",
+   "liste": 25,
+   "niveau": 1,
+   "source": "la ferme",
+   "pre": "la",
+   "cible": "ferme",
+   "post": "",
+   "dit": "la ferme",
+   "morceaux": [
+    "fer",
+    "me"
+   ],
+   "pieges": [
+    [],
+    [
+     "m"
+    ]
+   ],
+   "acceptes": [
+    "ferme"
+   ]
+  },
+  {
+   "id": "le-journal",
+   "liste": 25,
+   "niveau": 1,
+   "source": "le journal",
+   "pre": "le",
+   "cible": "journal",
+   "post": "",
+   "dit": "le journal",
+   "morceaux": [
+    "journa",
+    "l"
+   ],
+   "pieges": [
+    [],
+    [
+     "le"
+    ]
+   ],
+   "acceptes": [
+    "journal"
+   ]
+  },
+  {
+   "id": "nombreux",
+   "liste": 25,
+   "niveau": 2,
+   "source": "nombreux",
+   "pre": "",
+   "cible": "nombreux",
+   "post": "",
+   "dit": "nombreux",
+   "morceaux": [
+    "n",
+    "om",
+    "br",
+    "eux"
+   ],
+   "pieges": [
+    [],
+    [
+     "on"
+    ],
+    [],
+    [
+     "eu",
+     "eut",
+     "eud",
+     "eus"
+    ]
+   ],
+   "acceptes": [
+    "nombreux"
+   ]
+  },
+  {
+   "id": "un-oiseau",
+   "liste": 25,
+   "niveau": 2,
+   "source": "un oiseau",
+   "pre": "un",
+   "cible": "oiseau",
+   "post": "",
+   "dit": "un oiseau",
+   "morceaux": [
+    "oi",
+    "s",
+    "eau"
+   ],
+   "pieges": [
+    [],
+    [
+     "z",
+     "ss"
+    ],
+    [
+     "o",
+     "au"
+    ]
+   ],
+   "acceptes": [
+    "oiseau"
+   ]
+  },
+  {
+   "id": "raconter",
+   "liste": 25,
+   "niveau": 2,
+   "source": "raconter",
+   "pre": "",
+   "cible": "raconter",
+   "post": "",
+   "dit": "raconter",
+   "morceaux": [
+    "racont",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "raconter"
+   ]
+  },
+  {
+   "id": "a-cote-de-2",
+   "liste": 25,
+   "niveau": 2,
+   "source": "à côté de",
+   "pre": "",
+   "cible": "à côté",
+   "post": "de",
+   "dit": "à côté de",
+   "morceaux": [
+    "à ",
+    "c",
+    "ô",
+    "t",
+    "é"
+   ],
+   "pieges": [
+    [
+     "a "
+    ],
+    [],
+    [
+     "o"
+    ],
+    [
+     "tt"
+    ],
+    [
+     "er",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "à côté"
+   ]
+  },
+  {
+   "id": "un-article",
+   "liste": 25,
+   "niveau": 2,
+   "source": "un article",
+   "pre": "un",
+   "cible": "article",
+   "post": "",
+   "dit": "un article",
+   "morceaux": [
+    "artic",
+    "le"
+   ],
+   "pieges": [
+    [],
+    [
+     "l"
+    ]
+   ],
+   "acceptes": [
+    "article"
+   ]
+  },
+  {
+   "id": "un-sac",
+   "liste": 26,
+   "niveau": 1,
+   "source": "un sac",
+   "pre": "un",
+   "cible": "sac",
+   "post": "",
+   "dit": "un sac",
+   "morceaux": [
+    "sa",
+    "c"
+   ],
+   "pieges": [
+    [],
+    [
+     "que",
+     "k"
+    ]
+   ],
+   "acceptes": [
+    "sac"
+   ]
+  },
+  {
+   "id": "vert",
+   "liste": 26,
+   "niveau": 1,
+   "source": "vert",
+   "pre": "",
+   "cible": "vert",
+   "post": "",
+   "dit": "vert",
+   "morceaux": [
+    "ve",
+    "rt"
+   ],
+   "pieges": [
+    [],
+    [
+     "r",
+     "rd",
+     "rs",
+     "re"
+    ]
+   ],
+   "acceptes": [
+    "vert"
+   ]
+  },
+  {
+   "id": "ranger",
+   "liste": 26,
+   "niveau": 1,
+   "source": "ranger",
+   "pre": "",
+   "cible": "ranger",
+   "post": "",
+   "dit": "ranger",
+   "morceaux": [
+    "r",
+    "an",
+    "g",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "en"
+    ],
+    [
+     "j"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "ranger"
+   ]
+  },
+  {
+   "id": "une-valise",
+   "liste": 26,
+   "niveau": 1,
+   "source": "une valise",
+   "pre": "une",
+   "cible": "valise",
+   "post": "",
+   "dit": "une valise",
+   "morceaux": [
+    "va",
+    "l",
+    "i",
+    "se"
+   ],
+   "pieges": [
+    [],
+    [
+     "ll"
+    ],
+    [],
+    [
+     "s"
+    ]
+   ],
+   "acceptes": [
+    "valise"
+   ]
+  },
+  {
+   "id": "impatient",
+   "liste": 26,
+   "niveau": 1,
+   "source": "impatient",
+   "pre": "",
+   "cible": "impatient",
+   "post": "",
+   "dit": "impatient",
+   "morceaux": [
+    "im",
+    "pati",
+    "ent"
+   ],
+   "pieges": [
+    [
+     "in",
+     "ein"
+    ],
+    [],
+    [
+     "en",
+     "end",
+     "ens",
+     "an"
+    ]
+   ],
+   "acceptes": [
+    "impatient"
+   ]
+  },
+  {
+   "id": "la-meteo",
+   "liste": 26,
+   "niveau": 2,
+   "source": "la météo",
+   "pre": "la",
+   "cible": "météo",
+   "post": "",
+   "dit": "la météo",
+   "morceaux": [
+    "m",
+    "é",
+    "t",
+    "é",
+    "o"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "e"
+    ],
+    [
+     "tt"
+    ],
+    [
+     "è",
+     "e"
+    ],
+    [
+     "au",
+     "eau"
+    ]
+   ],
+   "acceptes": [
+    "météo"
+   ]
+  },
+  {
+   "id": "ensoleille",
+   "liste": 26,
+   "niveau": 2,
+   "source": "ensoleillé",
+   "pre": "",
+   "cible": "ensoleillé",
+   "post": "",
+   "dit": "ensoleillé",
+   "morceaux": [
+    "en",
+    "s",
+    "o",
+    "l",
+    "e",
+    "ill",
+    "é"
+   ],
+   "pieges": [
+    [
+     "an"
+    ],
+    [],
+    [
+     "au"
+    ],
+    [
+     "ll"
+    ],
+    [],
+    [
+     "y",
+     "i"
+    ],
+    [
+     "er",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "ensoleillé"
+   ]
+  },
+  {
+   "id": "frais",
+   "liste": 26,
+   "niveau": 2,
+   "source": "frais",
+   "pre": "",
+   "cible": "frais",
+   "post": "",
+   "dit": "frais",
+   "morceaux": [
+    "fr",
+    "ais"
+   ],
+   "pieges": [
+    [],
+    [
+     "ai",
+     "ait",
+     "aid",
+     "è"
+    ]
+   ],
+   "acceptes": [
+    "frais"
+   ]
+  },
+  {
+   "id": "chaud",
+   "liste": 26,
+   "niveau": 2,
+   "source": "chaud",
+   "pre": "",
+   "cible": "chaud",
+   "post": "",
+   "dit": "chaud",
+   "morceaux": [
+    "ch",
+    "aud"
+   ],
+   "pieges": [
+    [],
+    [
+     "au",
+     "aut",
+     "aus",
+     "aux"
+    ]
+   ],
+   "acceptes": [
+    "chaud"
+   ]
+  },
+  {
+   "id": "une-chaussette",
+   "liste": 26,
+   "niveau": 2,
+   "source": "une chaussette",
+   "pre": "une",
+   "cible": "chaussette",
+   "post": "",
+   "dit": "une chaussette",
+   "morceaux": [
+    "ch",
+    "au",
+    "ss",
+    "e",
+    "tte"
+   ],
+   "pieges": [
+    [],
+    [
+     "o"
+    ],
+    [
+     "s",
+     "c"
+    ],
+    [],
+    [
+     "tt",
+     "t",
+     "te"
+    ]
+   ],
+   "acceptes": [
+    "chaussette"
+   ]
+  },
+  {
+   "id": "deuxieme",
+   "liste": 27,
+   "niveau": 1,
+   "source": "deuxième",
+   "pre": "",
+   "cible": "deuxième",
+   "post": "",
+   "dit": "deuxième",
+   "morceaux": [
+    "deu",
+    "x",
+    "i",
+    "è",
+    "me"
+   ],
+   "pieges": [
+    [],
+    [
+     "z",
+     "s"
+    ],
+    [],
+    [
+     "é",
+     "ai"
+    ],
+    [
+     "m"
+    ]
+   ],
+   "acceptes": [
+    "deuxième"
+   ]
+  },
+  {
+   "id": "rediger",
+   "liste": 27,
+   "niveau": 1,
+   "source": "rédiger",
+   "pre": "",
+   "cible": "rédiger",
+   "post": "",
+   "dit": "rédiger",
+   "morceaux": [
+    "r",
+    "é",
+    "di",
+    "g",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "e"
+    ],
+    [],
+    [
+     "j"
+    ],
+    [
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "rédiger"
+   ]
+  },
+  {
+   "id": "un-texte",
+   "liste": 27,
+   "niveau": 1,
+   "source": "un texte",
+   "pre": "un",
+   "cible": "texte",
+   "post": "",
+   "dit": "un texte",
+   "morceaux": [
+    "te",
+    "x",
+    "te"
+   ],
+   "pieges": [
+    [],
+    [
+     "cs"
+    ],
+    [
+     "t"
+    ]
+   ],
+   "acceptes": [
+    "texte"
+   ]
+  },
+  {
+   "id": "extraordinaire",
+   "liste": 27,
+   "niveau": 1,
+   "source": "extraordinaire",
+   "pre": "",
+   "cible": "extraordinaire",
+   "post": "",
+   "dit": "extraordinaire",
+   "morceaux": [
+    "e",
+    "x",
+    "traordi",
+    "n",
+    "ai",
+    "re"
+   ],
+   "pieges": [
+    [],
+    [
+     "cs"
+    ],
+    [],
+    [
+     "nn"
+    ],
+    [
+     "è",
+     "é",
+     "ei"
+    ],
+    []
+   ],
+   "acceptes": [
+    "extraordinaire"
+   ]
+  },
+  {
+   "id": "six",
+   "liste": 27,
+   "niveau": 1,
+   "source": "six",
+   "pre": "",
+   "cible": "six",
+   "post": "",
+   "dit": "six",
+   "morceaux": [
+    "si",
+    "x"
+   ],
+   "pieges": [
+    [],
+    [
+     "s",
+     "sse"
+    ]
+   ],
+   "acceptes": [
+    "six"
+   ]
+  },
+  {
+   "id": "excellent",
+   "liste": 27,
+   "niveau": 2,
+   "source": "excellent",
+   "pre": "",
+   "cible": "excellent",
+   "post": "",
+   "dit": "excellent",
+   "morceaux": [
+    "e",
+    "xc",
+    "e",
+    "ll",
+    "ent"
+   ],
+   "pieges": [
+    [],
+    [
+     "x",
+     "ss"
+    ],
+    [],
+    [
+     "l"
+    ],
+    [
+     "en",
+     "end",
+     "ens",
+     "an"
+    ]
+   ],
+   "acceptes": [
+    "excellent"
+   ]
+  },
+  {
+   "id": "un-sejour",
+   "liste": 27,
+   "niveau": 2,
+   "source": "un séjour",
+   "pre": "un",
+   "cible": "séjour",
+   "post": "",
+   "dit": "un séjour",
+   "morceaux": [
+    "s",
+    "é",
+    "jou",
+    "r"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "e"
+    ],
+    [],
+    [
+     "re"
+    ]
+   ],
+   "acceptes": [
+    "séjour"
+   ]
+  },
+  {
+   "id": "l-exterieur",
+   "liste": 27,
+   "niveau": 2,
+   "source": "l'extérieur",
+   "pre": "l'",
+   "cible": "extérieur",
+   "post": "",
+   "dit": "l'extérieur",
+   "morceaux": [
+    "e",
+    "x",
+    "t",
+    "é",
+    "r",
+    "ieu",
+    "r"
+   ],
+   "pieges": [
+    [],
+    [
+     "cs"
+    ],
+    [],
+    [
+     "è"
+    ],
+    [
+     "rr"
+    ],
+    [],
+    [
+     "re"
+    ]
+   ],
+   "acceptes": [
+    "extérieur"
+   ]
+  },
+  {
+   "id": "un-souvenir",
+   "liste": 27,
+   "niveau": 2,
+   "source": "un souvenir",
+   "pre": "un",
+   "cible": "souvenir",
+   "post": "",
+   "dit": "un souvenir",
+   "morceaux": [
+    "souve",
+    "n",
+    "i",
+    "r"
+   ],
+   "pieges": [
+    [],
+    [
+     "nn"
+    ],
+    [],
+    [
+     "re"
+    ]
+   ],
+   "acceptes": [
+    "souvenir"
+   ]
+  },
+  {
+   "id": "curieux",
+   "liste": 27,
+   "niveau": 2,
+   "source": "curieux",
+   "pre": "",
+   "cible": "curieux",
+   "post": "",
+   "dit": "curieux",
+   "morceaux": [
+    "cu",
+    "r",
+    "i",
+    "eux"
+   ],
+   "pieges": [
+    [],
+    [
+     "rr"
+    ],
+    [],
+    [
+     "eu",
+     "eut",
+     "eud",
+     "eus"
+    ]
+   ],
+   "acceptes": [
+    "curieux"
+   ]
+  },
+  {
+   "id": "la-semaine",
+   "liste": 28,
+   "niveau": 1,
+   "source": "la semaine",
+   "pre": "la",
+   "cible": "semaine",
+   "post": "",
+   "dit": "la semaine",
+   "morceaux": [
+    "se",
+    "m",
+    "ai",
+    "ne"
+   ],
+   "pieges": [
+    [],
+    [
+     "mm"
+    ],
+    [
+     "è",
+     "é",
+     "ei"
+    ],
+    [
+     "n"
+    ]
+   ],
+   "acceptes": [
+    "semaine"
+   ]
+  },
+  {
+   "id": "une-laiterie",
+   "liste": 28,
+   "niveau": 1,
+   "source": "une laiterie",
+   "pre": "une",
+   "cible": "laiterie",
+   "post": "",
+   "dit": "une laiterie",
+   "morceaux": [
+    "l",
+    "ai",
+    "t",
+    "e",
+    "r",
+    "ie"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "é",
+     "ei"
+    ],
+    [
+     "tt"
+    ],
+    [],
+    [
+     "rr"
+    ],
+    [
+     "i"
+    ]
+   ],
+   "acceptes": [
+    "laiterie"
+   ]
+  },
+  {
+   "id": "pendant",
+   "liste": 28,
+   "niveau": 1,
+   "source": "pendant",
+   "pre": "",
+   "cible": "pendant",
+   "post": "",
+   "dit": "pendant",
+   "morceaux": [
+    "p",
+    "en",
+    "d",
+    "ant"
+   ],
+   "pieges": [
+    [],
+    [
+     "an"
+    ],
+    [],
+    [
+     "an",
+     "and",
+     "ans",
+     "ent"
+    ]
+   ],
+   "acceptes": [
+    "pendant"
+   ]
+  },
+  {
+   "id": "un-fromage",
+   "liste": 28,
+   "niveau": 1,
+   "source": "un fromage",
+   "pre": "un",
+   "cible": "fromage",
+   "post": "",
+   "dit": "un fromage",
+   "morceaux": [
+    "fr",
+    "o",
+    "m",
+    "a",
+    "ge"
+   ],
+   "pieges": [
+    [],
+    [
+     "au"
+    ],
+    [
+     "mm"
+    ],
+    [],
+    [
+     "g"
+    ]
+   ],
+   "acceptes": [
+    "fromage"
+   ]
+  },
+  {
+   "id": "gouter",
+   "liste": 28,
+   "niveau": 1,
+   "source": "gouter",
+   "pre": "",
+   "cible": "gouter",
+   "post": "",
+   "dit": "gouter",
+   "morceaux": [
+    "gou",
+    "t",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "tt"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "gouter",
+    "goûter"
+   ]
+  },
+  {
+   "id": "le-laitier",
+   "liste": 28,
+   "niveau": 2,
+   "source": "le laitier",
+   "pre": "le",
+   "cible": "laitier",
+   "post": "",
+   "dit": "le laitier",
+   "morceaux": [
+    "l",
+    "ai",
+    "t",
+    "i",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "é",
+     "ei"
+    ],
+    [
+     "tt"
+    ],
+    [],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "laitier"
+   ]
+  },
+  {
+   "id": "une-bouteille",
+   "liste": 28,
+   "niveau": 2,
+   "source": "une bouteille",
+   "pre": "une",
+   "cible": "bouteille",
+   "post": "",
+   "dit": "une bouteille",
+   "morceaux": [
+    "bou",
+    "t",
+    "e",
+    "ille"
+   ],
+   "pieges": [
+    [],
+    [
+     "tt"
+    ],
+    [],
+    [
+     "ill",
+     "y",
+     "ye",
+     "i"
+    ]
+   ],
+   "acceptes": [
+    "bouteille"
+   ]
+  },
+  {
+   "id": "livrer",
+   "liste": 28,
+   "niveau": 2,
+   "source": "livrer",
+   "pre": "",
+   "cible": "livrer",
+   "post": "",
+   "dit": "livrer",
+   "morceaux": [
+    "livr",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "livrer"
+   ]
+  },
+  {
+   "id": "autrefois",
+   "liste": 28,
+   "niveau": 2,
+   "source": "autrefois",
+   "pre": "",
+   "cible": "autrefois",
+   "post": "",
+   "dit": "autrefois",
+   "morceaux": [
+    "au",
+    "tre",
+    "f",
+    "ois"
+   ],
+   "pieges": [
+    [
+     "o"
+    ],
+    [],
+    [
+     "ff"
+    ],
+    [
+     "oi",
+     "oit",
+     "oid"
+    ]
+   ],
+   "acceptes": [
+    "autrefois"
+   ]
+  },
+  {
+   "id": "une-vache",
+   "liste": 28,
+   "niveau": 2,
+   "source": "une vache",
+   "pre": "une",
+   "cible": "vache",
+   "post": "",
+   "dit": "une vache",
+   "morceaux": [
+    "va",
+    "che"
+   ],
+   "pieges": [
+    [],
+    [
+     "ch"
+    ]
+   ],
+   "acceptes": [
+    "vache"
+   ]
+  },
+  {
+   "id": "une-etoile",
+   "liste": 29,
+   "niveau": 1,
+   "source": "une étoile",
+   "pre": "une",
+   "cible": "étoile",
+   "post": "",
+   "dit": "une étoile",
+   "morceaux": [
+    "é",
+    "t",
+    "oi",
+    "le"
+   ],
+   "pieges": [
+    [
+     "è",
+     "e"
+    ],
+    [
+     "tt"
+    ],
+    [],
+    [
+     "l"
+    ]
+   ],
+   "acceptes": [
+    "étoile"
+   ]
+  },
+  {
+   "id": "filant",
+   "liste": 29,
+   "niveau": 1,
+   "source": "filant",
+   "pre": "",
+   "cible": "filant",
+   "post": "",
+   "dit": "filant",
+   "morceaux": [
+    "fi",
+    "l",
+    "ant"
+   ],
+   "pieges": [
+    [],
+    [
+     "ll"
+    ],
+    [
+     "an",
+     "and",
+     "ans",
+     "en"
+    ]
+   ],
+   "acceptes": [
+    "filant"
+   ]
+  },
+  {
+   "id": "le-jardin",
+   "liste": 29,
+   "niveau": 1,
+   "source": "le jardin",
+   "pre": "le",
+   "cible": "jardin",
+   "post": "",
+   "dit": "le jardin",
+   "morceaux": [
+    "jard",
+    "in"
+   ],
+   "pieges": [
+    [],
+    [
+     "ain",
+     "ein"
+    ]
+   ],
+   "acceptes": [
+    "jardin"
+   ]
+  },
+  {
+   "id": "le-ciel",
+   "liste": 29,
+   "niveau": 1,
+   "source": "le ciel",
+   "pre": "le",
+   "cible": "ciel",
+   "post": "",
+   "dit": "le ciel",
+   "morceaux": [
+    "c",
+    "ie",
+    "l"
+   ],
+   "pieges": [
+    [
+     "s",
+     "ss"
+    ],
+    [],
+    [
+     "le"
+    ]
+   ],
+   "acceptes": [
+    "ciel"
+   ]
+  },
+  {
+   "id": "un-voeu-2",
+   "liste": 29,
+   "niveau": 1,
+   "source": "un vœu",
+   "pre": "un",
+   "cible": "vœu",
+   "post": "",
+   "dit": "un vœu",
+   "morceaux": [
+    "v",
+    "œu"
+   ],
+   "pieges": [
+    [],
+    [
+     "eu"
+    ]
+   ],
+   "acceptes": [
+    "voeu",
+    "vœu"
+   ]
+  },
+  {
+   "id": "esperer",
+   "liste": 29,
+   "niveau": 2,
+   "source": "espérer",
+   "pre": "",
+   "cible": "espérer",
+   "post": "",
+   "dit": "espérer",
+   "morceaux": [
+    "esp",
+    "é",
+    "r",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "e"
+    ],
+    [
+     "rr"
+    ],
+    [
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "espérer"
+   ]
+  },
+  {
+   "id": "l-espace",
+   "liste": 29,
+   "niveau": 2,
+   "source": "l'espace",
+   "pre": "l'",
+   "cible": "espace",
+   "post": "",
+   "dit": "l'espace",
+   "morceaux": [
+    "espa",
+    "ce"
+   ],
+   "pieges": [
+    [],
+    [
+     "c"
+    ]
+   ],
+   "acceptes": [
+    "espace"
+   ]
+  },
+  {
+   "id": "une-passion",
+   "liste": 29,
+   "niveau": 2,
+   "source": "une passion",
+   "pre": "une",
+   "cible": "passion",
+   "post": "",
+   "dit": "une passion",
+   "morceaux": [
+    "pa",
+    "ss",
+    "ion"
+   ],
+   "pieges": [
+    [],
+    [
+     "s",
+     "c"
+    ],
+    []
+   ],
+   "acceptes": [
+    "passion"
+   ]
+  },
+  {
+   "id": "une-planete",
+   "liste": 29,
+   "niveau": 2,
+   "source": "une planète",
+   "pre": "une",
+   "cible": "planète",
+   "post": "",
+   "dit": "une planète",
+   "morceaux": [
+    "pla",
+    "n",
+    "è",
+    "te"
+   ],
+   "pieges": [
+    [],
+    [
+     "nn"
+    ],
+    [
+     "é",
+     "ai",
+     "e"
+    ],
+    [
+     "t"
+    ]
+   ],
+   "acceptes": [
+    "planète"
+   ]
+  },
+  {
+   "id": "imaginer",
+   "liste": 29,
+   "niveau": 2,
+   "source": "imaginer",
+   "pre": "",
+   "cible": "imaginer",
+   "post": "",
+   "dit": "imaginer",
+   "morceaux": [
+    "i",
+    "m",
+    "a",
+    "g",
+    "i",
+    "n",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "mm"
+    ],
+    [],
+    [
+     "j"
+    ],
+    [],
+    [
+     "nn"
+    ],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "imaginer"
+   ]
+  },
+  {
+   "id": "une-activite",
+   "liste": 30,
+   "niveau": 1,
+   "source": "une activité",
+   "pre": "une",
+   "cible": "activité",
+   "post": "",
+   "dit": "une activité",
+   "morceaux": [
+    "activi",
+    "t",
+    "é"
+   ],
+   "pieges": [
+    [],
+    [
+     "tt"
+    ],
+    [
+     "er",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "activité"
+   ]
+  },
+  {
+   "id": "dernier",
+   "liste": 30,
+   "niveau": 1,
+   "source": "dernier",
+   "pre": "",
+   "cible": "dernier",
+   "post": "",
+   "dit": "dernier",
+   "morceaux": [
+    "derni",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "é",
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "dernier"
+   ]
+  },
+  {
+   "id": "avant",
+   "liste": 30,
+   "niveau": 1,
+   "source": "avant",
+   "pre": "",
+   "cible": "avant",
+   "post": "",
+   "dit": "avant",
+   "morceaux": [
+    "av",
+    "ant"
+   ],
+   "pieges": [
+    [],
+    [
+     "an",
+     "and",
+     "ans",
+     "en"
+    ]
+   ],
+   "acceptes": [
+    "avant"
+   ]
+  },
+  {
+   "id": "les-vacances-2",
+   "liste": 30,
+   "niveau": 1,
+   "source": "les vacances",
+   "pre": "les",
+   "cible": "vacances",
+   "post": "",
+   "dit": "les vacances",
+   "morceaux": [
+    "vac",
+    "an",
+    "c",
+    "es"
+   ],
+   "pieges": [
+    [],
+    [
+     "en"
+    ],
+    [
+     "s",
+     "ss"
+    ],
+    [
+     "e"
+    ]
+   ],
+   "acceptes": [
+    "vacances"
+   ]
+  },
+  {
+   "id": "amusant",
+   "liste": 30,
+   "niveau": 1,
+   "source": "amusant",
+   "pre": "",
+   "cible": "amusant",
+   "post": "",
+   "dit": "amusant",
+   "morceaux": [
+    "a",
+    "m",
+    "u",
+    "s",
+    "ant"
+   ],
+   "pieges": [
+    [],
+    [
+     "mm"
+    ],
+    [],
+    [
+     "z",
+     "ss"
+    ],
+    [
+     "an",
+     "and",
+     "ans",
+     "en"
+    ]
+   ],
+   "acceptes": [
+    "amusant"
+   ]
+  },
+  {
+   "id": "un-jeu",
+   "liste": 30,
+   "niveau": 2,
+   "source": "un jeu",
+   "pre": "un",
+   "cible": "jeu",
+   "post": "",
+   "dit": "un jeu",
+   "morceaux": [
+    "j",
+    "eu"
+   ],
+   "pieges": [
+    [],
+    [
+     "eux",
+     "eut"
+    ]
+   ],
+   "acceptes": [
+    "jeu"
+   ]
+  },
+  {
+   "id": "une-sortie",
+   "liste": 30,
+   "niveau": 2,
+   "source": "une sortie",
+   "pre": "une",
+   "cible": "sortie",
+   "post": "",
+   "dit": "une sortie",
+   "morceaux": [
+    "s",
+    "o",
+    "rt",
+    "ie"
+   ],
+   "pieges": [
+    [],
+    [
+     "au"
+    ],
+    [],
+    [
+     "i"
+    ]
+   ],
+   "acceptes": [
+    "sortie"
+   ]
+  },
+  {
+   "id": "reviser",
+   "liste": 30,
+   "niveau": 2,
+   "source": "réviser",
+   "pre": "",
+   "cible": "réviser",
+   "post": "",
+   "dit": "réviser",
+   "morceaux": [
+    "r",
+    "é",
+    "vi",
+    "s",
+    "er"
+   ],
+   "pieges": [
+    [],
+    [
+     "è",
+     "e"
+    ],
+    [],
+    [
+     "z",
+     "ss"
+    ],
+    [
+     "ez",
+     "et"
+    ]
+   ],
+   "acceptes": [
+    "réviser"
+   ]
+  },
+  {
+   "id": "ensemble",
+   "liste": 30,
+   "niveau": 2,
+   "source": "ensemble",
+   "pre": "",
+   "cible": "ensemble",
+   "post": "",
+   "dit": "ensemble",
+   "morceaux": [
+    "en",
+    "s",
+    "em",
+    "ble"
+   ],
+   "pieges": [
+    [
+     "an"
+    ],
+    [],
+    [
+     "am"
+    ],
+    []
+   ],
+   "acceptes": [
+    "ensemble"
+   ]
+  },
+  {
+   "id": "un-pique-nique",
+   "liste": 30,
+   "niveau": 2,
+   "source": "un pique-nique",
+   "pre": "un",
+   "cible": "pique-nique",
+   "post": "",
+   "dit": "un pique-nique",
+   "morceaux": [
+    "pi",
+    "qu",
+    "e-",
+    "ni",
+    "qu",
+    "e"
+   ],
+   "pieges": [
+    [],
+    [
+     "k"
+    ],
+    [],
+    [],
+    [
+     "k"
+    ],
+    []
+   ],
+   "acceptes": [
+    "pique-nique"
+   ]
+  }
+ ]
+}

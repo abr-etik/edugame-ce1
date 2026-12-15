@@ -1,0 +1,69 @@
+# Mots en vol — cahier des charges (version 1, décembre 2026)
+
+Décisions prises avec le parent, et leur lien avec `ressources/`.
+
+## Principe
+
+Jeu à part, sur le modèle de Mathisse (`04-analyse-mathisse.md`) : un seul geste, des bulles qui éclatent, la beauté vient du décor. Aucun code, image ni son de Mathisse n'est repris.
+
+## Modes prévus
+
+| Mode | Geste | État |
+|---|---|---|
+| 2 « Mot à mot » | La voix dit le mot ; l'enfant le compose avec des touches de morceaux | **Version 1** |
+| 1 « À l'oreille » | La voix dit le mot ; 2 ou 3 bulles portent des orthographes, on touche la bonne | À faire |
+| 3 « Dictée » | 3a : lire la phrase, « Go ! », puis choisir chaque mot dans l'ordre ; 3b : toucher les fautes d'une phrase | À faire |
+
+Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le jour (décision du parent). Proposition à valider : le mode 2 d'abord ; le mode 1 s'ouvre pour les mots « connus » ; le mode 3 s'ouvre quand la liste en cours est connue ; ensuite, le jeu propose en priorité le mode où le taux de réussite est le plus bas. Chaque mode a son décor (aube, nuit, montagne).
+
+## Règles du mode 2
+
+- Mot dit par la voix Piper « siwis » (générée à l'avance, hors ligne). Homophones dits dans un contexte (`SPECIAUX`).
+- Morceaux : graphèmes porteurs d'une difficulté isolés, le reste regroupé. La fin muette (lettre muette, e final) est fusionnée avec le morceau précédent, pour que le nombre de cases ne la trahisse pas.
+- Pièges : `05-fautes-plausibles.md` §5 (même son, régularités respectées, une seule difficulté). Majuscule fautive seulement pour *novembre* et *français* (02 §7.3).
+- 8 touches au plus (≈ 2 cm de large sur un écran de 360 px). Nombre de pièges : 2 à 5 selon le niveau.
+- Vérification quand toutes les cases sont remplies, ou dès que le mot est juste. Pas de correction lettre par lettre (02 §7.2).
+- Erreur : la saisie fausse est remplacée tout de suite par la bonne forme, partie corrigée en vert (02 §1.6). Le mot revient 3-4 bulles plus tard, puis le lendemain.
+- Niveau (0 à 1) : vitesse de montée de 28 s à 15 s, nombre de pièges. +0,03 réponse rapide, +0,015 juste, −0,05 faux, −0,1 bulle échappée. Deux erreurs de suite : un mot connu est redonné.
+- Répétition espacée par boîtes (1, 2, 4, 7, 14, 30 jours) ; erreur = −2 boîtes, jamais retour à zéro ; « maîtrisé » à partir de la boîte 4 (au moins 4 jours de réussite).
+- Ordre : 2 mots connus pour s'échauffer, mots dus, nouveaux de la liste en cours (6 au plus, montrés d'abord), mots jamais vus des listes déjà apprises (4 au plus).
+
+## Récompenses
+
+- 1 œuf par mot juste, +2 tous les 5 d'affilée, +3 pour un mot maîtrisé (avec fanfare).
+- Le nid éclot à 20, 30, 40… œufs (au plus 70) : 24 rapaces réels, le faucon crécerelle offert au départ, le nid déjà garni de 6 œufs.
+
+## Grille de revue (03 §17), version 1
+
+| Case | État |
+|---|---|
+| ★ Geste = exercice | Oui |
+| ★ 1 à 3 touchers, vérification automatique | Vérification automatique oui ; 2 à 7 touchers par mot (choix du parent : écrire le mot entier) |
+| ★ Geste agréable sans décor | À confirmer en observant l'enfant |
+| ★ Réaction < 50 ms et son | Oui (à l'appui) |
+| ★ Particules, son varié, récompense qui vole, personnage qui réagit | Oui, sauf le personnage : pas de personnage en version 1 |
+| ★ Erreur douce, sans texte, l'élément revient | Oui |
+| Nouveautés montrées d'abord | Oui |
+| Bilan 3 chiffres + 1 ligne, « À revoir » ≤ 8 | Oui |
+| ★ Adaptation 75-85 %, échauffement | Oui (à régler avec le journal) |
+| ★ Parties ≤ 3 min, fin par le temps | Oui (1 min 30) |
+| ≤ 6 nouveautés mélangées | Oui |
+| Limite quotidienne, reprise, pause | Oui |
+| ★ Récompense concrète qui se garde | Oui (collection de rapaces) |
+| Monnaie rare liée à la maîtrise | Non : bonus d'œufs seulement |
+| Carte de progression | Non |
+| Pas de hasard payant | Oui |
+| ★ Cibles ≥ 2 cm, rien d'important dans les coins du bas, retour sans quitter | Cibles oui (sauf écrans < 360 px) ; le clavier occupe les coins du bas ; retour = pause |
+| ★ < 10 mots à l'écran | Oui |
+| ★ Rendu soigné, rapaces exacts | Décor et silhouettes justes ; collection en silhouettes par famille, pas encore d'illustration par espèce |
+| Musique, son coupable | Une musique ; son coupable depuis l'accueil |
+| Voix agréable | Voix générée, à valider à l'oreille par le parent |
+| ★ Éthique (§14) | Oui |
+| Espace parent, journal exportable | Oui |
+| Journal de chaque action | Oui ; séance d'observation à prévoir |
+
+## Prochaines étapes
+
+1. Observer l'enfant jouer, exporter le journal, régler vitesse et pièges.
+2. Mode 1, puis mode 3, et leur enchaînement selon la progression.
+3. Illustrations exactes par espèce dans la collection.

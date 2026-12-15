@@ -16,6 +16,7 @@ ressources/          Savoirs communs à tous les projets
 
 projets/             Une application par dossier, chacune autonome
   voyage-rapaces/             Le Grand Voyage des Rapaces : calcul et dictée
+  mots-en-vol/                Mots en vol : orthographe des mots de la semaine
 ```
 
 Chaque projet a son propre `README.md` (installation, fonctionnement) et son dossier `docs/` (cahier des charges).
@@ -25,6 +26,7 @@ Chaque projet a son propre `README.md` (installation, fonctionnement) et son dos
 | Projet | Matières | Lien |
 |---|---|---|
 | [Le Grand Voyage des Rapaces](projets/voyage-rapaces/) | Calcul, dictée | https://abr-etik.github.io/edugame-ce1/projets/voyage-rapaces/ |
+| [Mots en vol](projets/mots-en-vol/) | Orthographe | https://abr-etik.github.io/edugame-ce1/projets/mots-en-vol/ |
 
 ## Ajouter un projet
 

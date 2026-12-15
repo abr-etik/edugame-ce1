@@ -1,0 +1,401 @@
+#!/usr/bin/env python3
+"""Génère data/mots.json à partir de ressources/donnees/listes-graphemo-theme1.json.
+
+Pour chaque mot de liste :
+- la partie à écrire (cible) et ce qui est déjà écrit autour (déterminant, pronom, contexte) ;
+- le découpage de la cible en morceaux (graphèmes, ou syllabes quand il n'y a pas de piège) ;
+- les pièges plausibles (ressources/05-fautes-plausibles.md §5) ;
+- les formes acceptées (orthographe rectifiée et traditionnelle).
+
+Usage : python3 tools/generer_mots.py   (depuis projets/mots-en-vol/)
+"""
+import json, re, unicodedata, pathlib
+
+ICI = pathlib.Path(__file__).resolve().parent.parent
+SOURCE = ICI.parent.parent / "ressources" / "donnees" / "listes-graphemo-theme1.json"
+SORTIE = ICI / "data" / "mots.json"
+
+VOY = set("aeiouyéèêëàâîïôûùœ")
+DETS = ["un ", "une ", "le ", "la ", "les ", "du ", "des ", "l'"]
+
+# Formes à part : homophones dits dans un contexte, verbes avec leur pronom, locutions.
+# pre / post : texte déjà écrit autour de la cible ; dit : ce que dit la voix.
+SPECIAUX = {
+    "il/elle est (être)": dict(pre="il", cible="est", post="content", dit="il est content"),
+    "ils/elles sont (être)": dict(pre="ils", cible="sont", post="contents", dit="ils sont contents"),
+    "ils/elles ont (avoir)": dict(pre="ils", cible="ont", post="faim", dit="ils ont faim"),
+    "ils/elles vont (aller)": dict(pre="ils", cible="vont", post="à l'école", dit="ils vont à l'école"),
+    "à/au": [dict(pre="il va", cible="à", post="l'école", dit="il va à l'école"),
+             dict(pre="il va", cible="au", post="parc", dit="il va au parc")],
+    "son/sa": [dict(pre="", cible="son", post="vélo", dit="son vélo"),
+               dict(pre="", cible="sa", post="maison", dit="sa maison")],
+    "un ver": dict(pre="un", cible="ver", post="de terre", dit="un ver de terre"),
+    "avoir besoin": dict(pre="avoir", cible="besoin", post="", dit="avoir besoin"),
+    "avoir lieu": dict(pre="avoir", cible="lieu", post="", dit="avoir lieu"),
+    "à côté de": dict(pre="", cible="à côté", post="de", dit="à côté de"),
+    "plus": dict(pre="", cible="plus", post="grand", dit="plus grand"),
+    "tout": dict(pre="", cible="tout", post="le monde", dit="tout le monde"),
+    "pour": dict(pre="", cible="pour", post="toi", dit="pour toi"),
+    "dans": dict(pre="", cible="dans", post="la classe", dit="dans la classe"),
+    "comme": dict(pre="", cible="comme", post="toi", dit="comme toi"),
+    "leur": dict(pre="", cible="leur", post="maison", dit="leur maison"),
+    "chaque": dict(pre="", cible="chaque", post="jour", dit="chaque jour"),
+    "six": dict(pre="", cible="six", post="", dit="six"),
+}
+
+# Découpages faits à la main quand l'automatique se trompe.
+DECOUPES = {
+    "aujourd'hui": ["au", "jour", "d'", "hui"],
+    "monsieur": ["m", "on", "sieur"],
+    "voyage": ["v", "oy", "a", "ge"],
+    "voyelle": ["v", "oy", "e", "lle"],
+    "travailler": ["tr", "a", "v", "a", "ill", "er"],
+    "feuille": ["f", "eu", "ill", "e"],
+    "abeille": ["a", "b", "e", "ill", "e"],
+    "citrouille": ["c", "i", "tr", "ou", "ill", "e"],
+    "soleil": ["s", "o", "l", "eil"],
+    "briller": ["br", "i", "ll", "er"],
+    "vieil": ["v", "i", "eil"],
+    "épouvantail": ["é", "p", "ou", "v", "an", "t", "ail"],
+    "tailler": ["t", "a", "ill", "er"],
+    "bouteille": ["b", "ou", "t", "e", "ill", "e"],
+    "appareil photo": ["a", "pp", "a", "r", "eil", " ", "ph", "o", "t", "o"],
+    "bille": ["b", "i", "ll", "e"],
+    "ensoleillé": ["en", "s", "o", "l", "e", "ill", "é"],
+    "chaussette": ["ch", "au", "ss", "e", "tt", "e"],
+    "pique-nique": ["p", "i", "qu", "e", "-", "n", "i", "qu", "e"],
+    "vingt": ["v", "in", "gt"],
+    "compter": ["c", "om", "pt", "er"],
+    "sang": ["s", "an", "g"],
+    "banc": ["b", "an", "c"],
+    "gentil": ["g", "en", "t", "i", "l"],
+    "excellent": ["e", "xc", "e", "ll", "en", "t"],
+    "deuxième": ["d", "eu", "x", "i", "è", "m", "e"],
+    "extraordinaire": ["e", "x", "tr", "a", "or", "d", "i", "n", "ai", "re"],
+    "extérieur": ["e", "x", "t", "é", "r", "i", "eu", "r"],
+    "moelleux": ["m", "oe", "ll", "eu", "x"],
+    "femme": ["f", "e", "mm", "e"],
+    "second": ["s", "e", "c", "on", "d"],
+    "pollution": ["p", "o", "ll", "u", "tion"],
+    "exposition": ["e", "x", "p", "o", "s", "i", "tion"],
+    "dictionnaire": ["d", "i", "c", "tio", "nn", "ai", "re"],
+    "examen": ["e", "x", "a", "m", "en"],
+    "seulement": ["s", "eu", "le", "m", "en", "t"],
+    "maintenant": ["m", "ain", "te", "n", "an", "t"],
+    "parents": ["p", "a", "r", "en", "ts"],
+    "content": ["c", "on", "t", "en", "t"],
+    "souvent": ["s", "ou", "v", "en", "t"],
+    "comment": ["c", "o", "mm", "en", "t"],
+    "impatient": ["im", "p", "a", "ti", "en", "t"],
+    "pendant": ["p", "en", "d", "an", "t"],
+    "ensemble": ["en", "s", "em", "ble"],
+    "novembre": ["n", "o", "v", "em", "bre"],
+    "dimanche": ["d", "i", "m", "an", "che"],
+    "emporter": ["em", "p", "or", "t", "er"],
+    "empreinte": ["em", "pr", "ein", "te"],
+    "simple": ["s", "im", "ple"],
+    "campagne": ["c", "am", "p", "a", "gne"],
+    "mangeoire": ["m", "an", "ge", "oi", "re"],
+    "pigeon": ["p", "i", "ge", "on"],
+    "courageux": ["c", "ou", "r", "a", "ge", "u", "x"],
+    "heureux": ["h", "eu", "r", "eu", "x"],
+    "curieux": ["c", "u", "r", "i", "eu", "x"],
+    "nombreux": ["n", "om", "br", "eu", "x"],
+    "un vœu": None,  # géré par la normalisation : cible « vœu »
+}
+
+# Morceaux et pièges écrits à la main : [(morceau, [pièges]), …]
+MANUEL = {
+    "est": [("est", ["et", "es", "ai", "é"])],
+    "sont": [("sont", ["son", "sons"])],
+    "ont": [("ont", ["on", "ons"])],
+    "vont": [("vont", ["von", "vons"])],
+    "son": [("son", ["sont"])],
+    "sa": [("sa", ["ça"])],
+    "à": [("à", ["a"])],
+    "au": [("au", ["o", "aux", "eau"])],
+    "monsieur": [("mon", ["me", "mo"]), ("sieur", ["sieu", "sieure"])],
+    "tri": [("tr", []), ("i", ["ie", "is", "it"])],
+    "dragon": [("dra", []), ("g", ["gu"]), ("on", ["ont", "om"])],
+    "lieu": [("li", []), ("eu", ["eux", "eut", "eus"])],
+    "mercredi": [("mer", ["mair", "mè"]), ("cre", []), ("di", ["dit", "die"])],
+    "parc": [("par", []), ("c", ["que", "k"])],
+    "sec": [("s", []), ("e", ["è"]), ("c", ["que", "k"])],
+    "sac": [("sa", []), ("c", ["que", "k"])],
+    "six": [("si", []), ("x", ["s", "sse"])],
+    "plus": [("pl", []), ("us", ["u", "ut", "ue"])],
+    "aujourd'hui": [("au", ["o"]), ("jour", []), ("d'", ["d"]), ("hui", ["ui"])],
+    "courageux": [("cou", []), ("ra", []), ("ge", ["j", "g"]), ("ux", ["u", "us", "ut"])],
+    "gentil": [("g", ["j"]), ("en", ["an"]), ("til", ["ti", "tile", "tis"])],
+    "bleu": [("bl", []), ("eu", ["eux", "eue", "eut"])],
+    "jeu": [("j", []), ("eu", ["eux", "eut"])],
+    "bon": [("b", []), ("on", ["om", "ont", "onne"])],
+    "loin": [("l", []), ("oin", ["oi", "ouin", "oint"])],
+    "ver": [("v", []), ("er", ["ert", "ers", "erre"])],
+    "hiver": [("hi", ["i"]), ("ver", ["vert", "vère"])],
+    "histoire": [("his", ["is"]), ("toi", []), ("re", ["r"])],
+    "heureux": [("heu", ["eu"]), ("r", ["rr"]), ("eux", ["eu", "eus", "eut"])],
+    "dehors": [("de", []), ("hors", ["ors", "hor", "hort"])],
+    "deuxième": [("deu", []), ("x", ["z", "s"]), ("i", []), ("è", ["é", "ai"]), ("me", ["m"])],
+    "appareil photo": [("a", []), ("pp", ["p"]), ("areil", ["areille", "arail"]), (" photo", [" foto"])],
+}
+
+# Lettres finales muettes (sauf exceptions où la lettre se prononce).
+MUETTES = set("tdsxpgc")
+FINALE_PRONONCEE = {"parc", "sec", "six", "bus", "ciel", "chef", "sac"}
+
+# Pièges par graphème : mêmes sons, autres graphies (05 §5.2).
+# Seulement des pièges qui gardent le son du mot et qu'un enfant écrit vraiment.
+ALT = {
+    "o": ["au"], "au": ["o"], "eau": ["o", "au"], "ô": ["o"],
+    "è": ["é", "ai", "e"], "ê": ["è", "e", "ai"],
+    "ai": ["è", "é", "ei"], "ei": ["ai", "è"],
+    "er": ["é", "ez", "et"], "ée": ["é", "er"], "ez": ["é", "er"], "et": ["é", "ai", "è"],
+    "an": ["en"], "en": ["an"], "am": ["an", "em"], "em": ["en", "am"],
+    "in": ["ain", "ein"], "ain": ["in", "ein"], "ein": ["ain", "in"], "im": ["in", "ein"],
+    "ph": ["f"], "qu": ["k"], "ç": ["c", "s"],
+    "ge": ["j"], "gn": ["ni"], "ss": ["s", "c"],
+    "à": ["a"], "â": ["a"], "î": ["i"], "û": ["u"],
+    "œu": ["eu", "oeu"], "œ": ["eu"], "eil": ["eille", "ail"],
+    "ill": ["y", "i"], "ail": ["aille", "aye"], "xc": ["x", "ss"],
+    "tion": ["sion", "ssion"], "oy": ["oi", "oill"], "d'": ["d"],
+}
+DOUBLABLES = set("rtpnlmf")
+
+GRAPHEMES = sorted("""eau ain ein aim oin ien tion ill eil ail œu œ ou oi au ai ei eu an am en em in im on om un
+ch ph gn qu gu ge ss tt rr pp nn mm ll cc ff er ez et ée""".split(), key=len, reverse=True)
+
+
+def nfc(s):
+    return unicodedata.normalize("NFC", s)
+
+
+def normaliser(brut):
+    """Sépare le déterminant et la cible, applique les cas spéciaux."""
+    brut = nfc(brut.strip())
+    if brut in SPECIAUX:
+        sp = SPECIAUX[brut]
+        return sp if isinstance(sp, list) else [sp]
+    for d in DETS:
+        if brut.startswith(d):
+            cible = brut[len(d):]
+            pre = d.strip()
+            return [dict(pre=pre, cible=cible, post="", dit=brut)]
+    return [dict(pre="", cible=brut, post="", dit=brut)]
+
+
+def nasale_ok(mot, i, g):
+    """an/en/in/on… ne sont nasals que s'ils ne sont pas suivis d'une voyelle ou de n/m."""
+    j = i + len(g)
+    if j >= len(mot):
+        return True
+    return mot[j] not in VOY and mot[j] not in "nmh"
+
+
+def graphemes(mot):
+    res, i = [], 0
+    while i < len(mot):
+        trouve = None
+        for g in GRAPHEMES:
+            if mot.startswith(g, i):
+                if g in ("an", "am", "en", "em", "in", "im", "on", "om", "un", "ain", "ein", "aim", "oin", "ien") and not nasale_ok(mot, i, g):
+                    continue
+                if g == "er" and mot in ("ver", "hiver", "fer", "mer", "cher", "hier", "fier", "cuiller"):
+                    continue  # « er » prononcé [ɛʁ]
+                if g in ("er", "ez", "et") and i + len(g) != len(mot):
+                    continue  # seulement en fin de mot
+                if g == "ée" and i + 2 != len(mot):
+                    continue
+                if g == "ge" and not (i + 2 < len(mot) and mot[i + 2] in "aoué"):
+                    continue
+                if g == "ill" and (i == 0 or mot[i - 1] not in "aeou"):
+                    continue
+                if g == "ien":
+                    continue
+                trouve = g
+                break
+        if not trouve:
+            trouve = mot[i]
+        res.append(trouve)
+        i += len(trouve)
+    return res
+
+
+def alternatives(gs, k, mot):
+    g = gs[k]
+    fin = k == len(gs) - 1
+    suiv = gs[k + 1] if not fin else ""
+    alts = list(ALT.get(g, []))
+    if g == "é":
+        alts = ["er", "ez", "et"] if fin else ["è", "e"]
+    if g == "o" and fin:
+        alts = ["au", "eau"]
+    # m devant p, b : on / om, an / am, en / em
+    if g in ("on", "an", "en", "in") and suiv[:1] in ("p", "b"):
+        alts.append(g[0] + "m" if len(g) == 2 else g[:-1] + "m")
+    if g in ("om", "am", "em", "im"):
+        alts.append(g[:-1] + "n")
+    # r ou l final prononcé : « peure »
+    if fin and g in ("r", "l") and len(gs) > 1:
+        alts.append(g + "e")
+    # consonne double
+    if len(g) == 2 and g[0] == g[1] and g[0] in DOUBLABLES | {"s"}:
+        alts.append(g[0])
+    if len(g) == 1 and g in DOUBLABLES and 0 < k < len(gs) - 1:
+        avant, apres = gs[k - 1][-1], gs[k + 1][0]
+        if avant in VOY and apres in VOY:
+            alts.append(g + g)
+    # s entre deux voyelles (= [z])
+    if g == "s" and 0 < k < len(gs) - 1 and gs[k - 1][-1] in VOY and gs[k + 1][0] in VOY:
+        alts += ["z", "ss"]
+    # c, g devant e, i (= [s], [ʒ])
+    if g == "c" and suiv[:1] in tuple("eiéèy"):
+        alts = ["s", "ss"]
+    if g == "g" and suiv[:1] in tuple("eiéèy"):
+        alts = ["j"]
+    # x au milieu du mot (= [ks])
+    if g == "x" and not fin:
+        alts = ["cs"]
+    # majuscule fautive (mois, langue) : un vrai piège seulement pour ces mots (02 §7.3)
+    if k == 0 and mot in ("novembre", "français"):
+        alts.append(g[0].upper() + g[1:])
+    vus, out = set(), []
+    for a in alts:
+        if a != g and a not in vus:
+            vus.add(a)
+            out.append(a)
+    return out
+
+
+def fin_muette(gs, mot):
+    """Repère une fin muette : lettre(s) finale(s) muette(s) ou e final après consonne.
+    Elle est fusionnée avec le graphème précédent, pour que le nombre de cases
+    ne trahisse pas sa présence. Renvoie (nombre de graphèmes fusionnés, pièges) ou None."""
+    if len(gs) < 2 or mot in FINALE_PRONONCEE:
+        return None
+    der, avant = gs[-1], gs[-2]
+    if avant.endswith(("'", "-", " ")):
+        return None
+    base_alts = [avant] + alternatives(gs[:-1], len(gs) - 2, mot[: -len(der)])
+    if der in ("t", "d", "s", "x", "p", "ts", "gt", "g", "c", "pt"):
+        if avant[-1] not in VOY and avant not in ("an", "en", "on", "in", "ain", "ein", "eu", "ou", "au", "oi", "ai", "r", "rr") and not avant.endswith("n"):
+            if avant[-1] != "r":
+                return None
+        finales = ["", "t", "d", "s"]
+        if der == "x" or avant in ("eu", "au", "ou"):
+            finales.append("x")
+        if der == "p":
+            finales.append("p")
+        pieges = [b + f for b in base_alts for f in finales if not (f and b.endswith("e"))]
+        return pieges
+    if der == "e" and avant[-1] not in VOY:
+        pieges = [b + f for b in base_alts for f in ("", "e") if not (f and b.endswith("e"))]
+        return pieges
+    if der == "e" and avant in ("i", "u", "é", "oi"):
+        pieges = [b + f for b in base_alts for f in ("", "e")]
+        return pieges
+    return None
+
+
+def morceaux(mot):
+    if mot in MANUEL:
+        return [m for m, _ in MANUEL[mot]], [a for _, a in MANUEL[mot]]
+    return morceaux_auto(mot)
+
+
+def morceaux_auto(mot):
+    """Découpe en morceaux à toucher : les graphèmes porteurs d'un piège restent seuls,
+    les autres sont regroupés avec leurs voisins sans piège."""
+    if mot in DECOUPES and DECOUPES[mot]:
+        gs = DECOUPES[mot]
+        assert "".join(gs) == mot, (mot, gs)
+        pieges_par = [ALT.get(g, []) if True else [] for g in gs]
+        pieges_par = [alternatives(gs, k, mot) for k in range(len(gs))]
+    else:
+        gs = graphemes(mot)
+        pieges_par = [alternatives(gs, k, mot) for k in range(len(gs))]
+    fm = fin_muette(gs, mot)
+    if fm is not None:
+        gs = gs[:-2] + [gs[-2] + gs[-1]]
+        pieges_par = pieges_par[:-2] + [[p for p in fm if p != gs[-1]]]
+    # regrouper
+    out, alts = [], []
+    for g, a in zip(gs, pieges_par):
+        if g in (" ", "-", "'") and out:
+            out[-1] += g
+            continue
+        if not a and out and not alts[-1] and not out[-1].endswith((" ", "-")):
+            out[-1] += g
+        else:
+            if out and out[-1].endswith("'"):
+                out[-1] += g
+                alts[-1] = a
+                continue
+            out.append(g)
+            alts.append(a)
+    # trop de morceaux : fusionner les plus courts sans piège avec un voisin
+    while len(out) > 7:
+        i = min(range(len(out) - 1), key=lambda j: len(out[j]) + len(out[j + 1]) + (10 if alts[j] and alts[j + 1] else 0))
+        out[i:i + 2] = [out[i] + out[i + 1]]
+        alts[i:i + 2] = [[]] if not (alts[i] or alts[i + 1]) else [[]]
+    assert "".join(out) == mot, (mot, out)
+    return out, alts
+
+
+def variantes(cible):
+    """Orthographe rectifiée et traditionnelle : les deux sont acceptées."""
+    v = {cible}
+    trad = {"maitresse": "maîtresse", "gouter": "goûter", "fraiche": "fraîche", "boite": "boîte"}
+    for r, t in trad.items():
+        if r in cible:
+            v.add(cible.replace(r, t))
+        if t in cible:
+            v.add(cible.replace(t, r))
+    if "œ" in cible:
+        v.add(cible.replace("œ", "oe"))
+    return sorted(v)
+
+
+def ident(s):
+    s = unicodedata.normalize("NFD", s.lower())
+    s = "".join(c for c in s if not unicodedata.combining(c))
+    s = s.replace("œ", "oe")
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+def main():
+    src = json.loads(SOURCE.read_text())
+    mots, vus = [], set()
+    for liste in src["listes"]:
+        for niv in (1, 2):
+            for brut in liste[f"niveau{niv}"]:
+                for f in normaliser(brut):
+                    cible = f["cible"]
+                    m, alts = morceaux(cible)
+                    pieges = []
+                    for i, a in enumerate(alts):
+                        garde = []
+                        for x in a:
+                            if m[i][-1:] in (" ", "-") and not x.endswith(m[i][-1]):
+                                x += m[i][-1]
+                            # un piège ne doit pas recréer le bon mot, ni être un vrai morceau
+                            essai = m[:i] + [x] + m[i + 1:]
+                            if "".join(essai) not in variantes(cible) and x not in m and x not in garde:
+                                garde.append(x)
+                        pieges.append(garde[:4])
+                    base = ident(f["dit"])
+                    i, mid = 2, base
+                    while mid in vus:
+                        mid = f"{base}-{i}"; i += 1
+                    vus.add(mid)
+                    mots.append(dict(id=mid, liste=liste["numero"], niveau=niv, source=brut,
+                                     pre=f["pre"], cible=cible, post=f["post"], dit=f["dit"],
+                                     morceaux=m, pieges=pieges, acceptes=variantes(cible)))
+    SORTIE.parent.mkdir(parents=True, exist_ok=True)
+    titres = {l["numero"]: l["titre"] for l in src["listes"]}
+    SORTIE.write_text(json.dumps(dict(source=src["source"], titres=titres, mots=mots), ensure_ascii=False, indent=1))
+    print(len(mots), "mots ->", SORTIE)
+
+
+if __name__ == "__main__":
+    main()

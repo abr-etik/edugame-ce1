@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#26315c">
+<title>Mots en vol</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icone-192.png">
+<link rel="apple-touch-icon" href="icons/icone-192.png">
+<link rel="stylesheet" href="css/jeu.css">
+</head>
+<body>
+<div id="decor" aria-hidden="true"></div>
+
+<!-- Accueil -->
+<section id="accueil" class="ecran actif">
+  <div class="haut">
+    <button class="rond" id="btn-son" aria-label="Son"></button>
+    <button class="rond discret" id="btn-parent" aria-label="Espace parent (appui long)"></button>
+  </div>
+  <h1 class="titre">Mots en vol</h1>
+  <div class="nid" id="nid">
+    <div class="nid-oeuf" id="nid-oeuf"></div>
+    <div class="nid-jauge"><b id="nid-jauge"></b></div>
+    <div class="nid-texte" id="nid-texte"></div>
+  </div>
+  <div class="bas">
+    <button class="gros" id="btn-jouer"><span id="btn-jouer-txt">Jouer</span><span class="pastilles" id="pastilles"></span></button>
+    <button class="moyen" id="btn-collection"><span class="ico-plume"></span><span id="nb-rapaces"></span></button>
+  </div>
+</section>
+
+<!-- Partie -->
+<section id="jeu" class="ecran">
+  <div class="hud">
+    <button class="rond" id="btn-pause" aria-label="Pause"><i class="ico-pause"></i></button>
+    <div class="temps"><b id="temps"></b><span id="compte"></span></div>
+    <div class="compteur" id="compteur"><span class="oeuf-mini"></span><span id="nb-oeufs">0</span></div>
+  </div>
+  <div class="combo" id="combo"></div>
+  <div class="ciel" id="ciel"></div>
+  <button class="effacer" id="btn-effacer" aria-label="Effacer"></button>
+  <div class="clavier" id="clavier"></div>
+  <div class="voile" id="pause">
+    <button class="gros" id="btn-continuer">Continuer</button>
+    <button class="moyen discret" id="btn-quitter">Quitter la partie</button>
+  </div>
+</section>
+
+<!-- Fin de partie -->
+<section id="fin" class="ecran">
+  <div class="carte">
+    <div class="chiffres" id="chiffres"></div>
+    <div class="ligne-forte" id="ligne-forte"></div>
+    <div class="eclosion" id="eclosion"></div>
+    <div class="revoir" id="revoir"></div>
+  </div>
+  <div class="bas">
+    <button class="gros" id="btn-fin">Accueil</button>
+  </div>
+</section>
+
+<!-- Collection -->
+<section id="collection" class="ecran">
+  <div class="haut"><button class="rond" id="btn-retour-col" aria-label="Retour"><i class="ico-retour"></i></button><h2>Mes rapaces</h2><span></span></div>
+  <div class="grille" id="grille"></div>
+  <div class="fiche voile" id="fiche"></div>
+</section>
+
+<!-- Espace parent -->
+<section id="parent" class="ecran">
+  <div class="haut"><button class="rond" id="btn-retour-par" aria-label="Retour"><i class="ico-retour"></i></button><h2>Espace parent</h2><span></span></div>
+  <div class="parent-corps" id="parent-corps"></div>
+</section>
+
+<div class="voile" id="barriere">
+  <div class="carte">
+    <p>Espace parent</p>
+    <p class="question" id="barriere-q"></p>
+    <div class="choix" id="barriere-choix"></div>
+    <button class="moyen discret" id="barriere-annuler">Annuler</button>
+  </div>
+</div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
