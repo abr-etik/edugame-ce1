@@ -9,7 +9,7 @@ ressources/          Savoirs communs à tous les projets
   00-contexte-enfant.md       Ce que l'enfant sait, ses listes et dictées de classe
   01-programme-ce1.md         Programme officiel et progressions (calcul, orthographe)
   02-pedagogie-cognitive.md   Mémorisation, répétition espacée, gestion des erreurs
-  03-game-design.md           Conception de jeux pour enfants, bestiaire animalier
+  03-game-design.md           Bonnes pratiques et recettes de game design pour enfants
   donnees/                    Données réutilisables (listes Graphémo, thème 1)
 
 projets/             Une application par dossier, chacune autonome
