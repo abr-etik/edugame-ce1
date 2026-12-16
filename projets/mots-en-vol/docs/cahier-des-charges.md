@@ -70,6 +70,15 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 - **Univers (méthode Mathisse)** : accueil avec carte « Salut ! », compteurs, compagnon au centre, gros bouton Jouer et tuiles ; deux monnaies : œufs (boutique : Couvoir) et plumes (construction : carte des territoires).
 - **Images** : planches de Gould entières sur fond papier, à la place des silhouettes.
 
+## Changements de la version 2.1 (retours du parent sur la V2)
+
+- Mot de plusieurs syllabes : jamais le mot entier mal écrit dans une bulle. Il se compose en au moins deux parties ; la première, sans piège, reçoit une majuscule fautive ou une liaison écrite (« tu es arrivé » → a, A, za, sa).
+- Mot d'une syllabe (sac, six, sont, vont) : choix du mot entier.
+- Les bulles de la dernière partie portent un point final : l'enfant sait que le mot s'arrête là.
+- Écriture cursive attachée (Playwrite France Moderne, licence OFL) pour la phrase et les bulles.
+- Le compagnon apparaît en grand, pâle, en fond de partie.
+- Couvoir : une seule page qui défile, une section par territoire ; les rapaces des territoires non découverts restent masqués.
+
 ## Prochaines étapes
 
 1. Observer l'enfant jouer, exporter le journal, régler vitesse et pièges.

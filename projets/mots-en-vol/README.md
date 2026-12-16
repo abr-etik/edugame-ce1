@@ -40,7 +40,7 @@ index.html, css/, js/          l'application
 data/mots.json                 mots, contextes, étapes (syllabes) et variantes (généré)
 img/planches/, img/vignettes/  planches de John Gould (domaine public), recadrées
 audio/voix/                    un fichier son par mot (généré)
-fonts/                         Andika et Fredoka (licence OFL)
+fonts/                         Playwrite France Moderne (cursive), Andika et Fredoka (licence OFL)
 sw.js                          service worker (généré), caches préfixés « motsenvol- »
 tools/                         scripts de génération
 docs/cahier-des-charges.md     choix de conception

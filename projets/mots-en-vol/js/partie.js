@@ -12,7 +12,7 @@ const vibrer = ms => { try { navigator.vibrate && navigator.vibrate(ms); } catch
 const echapper = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
 
 export class Partie {
-  constructor(mots, { listeEnCours, niveau, reprise, compagnon, surFin }) {
+  constructor(mots, { listeEnCours, niveau, reprise, compagnon, fond, surFin }) {
     this.tousLesMots = mots;
     this.parId = new Map(mots.map(m => [m.id, m]));
     this.surFin = surFin;
@@ -30,6 +30,7 @@ export class Partie {
     this.zoneBulles = $("#bulles");
     this.compagnon = $("#compagnon-jeu");
     this.compagnon.querySelector("img").src = compagnon;
+    this.fond = $("#fond-jeu"); this.fond.src = fond;
     $("#btn-ecouter").innerHTML = ICONE_HP;
     $("#oeuf-mini").innerHTML = oeufSVG("c");
     $("#nb-oeufs").textContent = this.oeufs;
@@ -115,8 +116,8 @@ export class Partie {
   }
 
   afficherPhrase(etat) {
-    const c = this.courant, m = c.mot;
-    let mot = "";
+    const c = this.courant;
+    let m = c.mot, mot = "";
     if (etat === "corrige") mot = `<span class="mot corrige">${echapper(m.cible)}</span>`;
     else {
       const faits = m.etapes.slice(0, c.etape).map(e => e.t).join("");
@@ -127,9 +128,11 @@ export class Partie {
       mot = `<span class="mot ${etat === "juste" ? "juste" : ""}"><span class="fait">${echapper(faits)}</span>${trou}</span>`;
     }
     // « l' » se colle au mot ; les autres mots du contexte sont séparés.
+    const point = `<span class="point-phrase">.</span>`;
+    if (m.post) m = { ...m, postHTML: `${echapper(m.post)}${point}` }; else mot = mot.replace(/<\/span>$/, `${point}</span>`);
     const colle = m.pre.endsWith("'");
     if (colle) mot = `<span class="groupe"><span class="ctx">${echapper(m.pre)}</span>${mot}</span>`;
-    $("#phrase").innerHTML = [!colle && m.pre && `<span class="ctx">${echapper(m.pre)}</span>`, mot, m.post && `<span class="ctx">${echapper(m.post)}</span>`].filter(Boolean).join("");
+    $("#phrase").innerHTML = [!colle && m.pre && `<span class="ctx">${echapper(m.pre)}</span>`, mot, m.post && `<span class="ctx">${m.postHTML}</span>`].filter(Boolean).join("");
   }
 
   // 2 à 4 bulles selon le niveau : la bonne syllabe et ses variantes les plus plausibles.
@@ -139,6 +142,9 @@ export class Partie {
     const choix = memoire.melanger([e.t, ...e.leurres.slice(0, Math.max(1, nb))]);
     const z = this.zoneBulles.getBoundingClientRect();
     const n = choix.length;
+    // Dernière partie du mot : un point dans chaque bulle, pour que l'enfant sache que le mot s'arrête là
+    // (sinon « ren » et « rents » pourraient être justes tous les deux).
+    const fin = c.etape === c.mot.etapes.length - 1;
     // Une grille (1 ou 2 rangées de 2) ; chaque bulle un peu décalée dans sa case pour un air naturel.
     const rangs = n <= 2 ? [n] : n === 3 ? [2, 1] : [2, 2];
     const hCase = z.height / rangs.length;
@@ -153,8 +159,8 @@ export class Partie {
     });
     this.zoneBulles.innerHTML = choix.map((t, i) => {
       const [x, y] = cases[i];
-      const taille = Math.max(22, Math.min(46, Math.floor(d * 1.5 / Math.max(3, t.trim().length + 1))));
-      return `<button class="bulle entre" data-t="${t.replace(/"/g, "&quot;")}" style="--d:${d}px;--retard:${(i * .07).toFixed(2)}s;left:${x}px;top:${y}px;font-size:${taille}px"><span>${echapper(t.trim() || "␣")}</span></button>`;
+      const taille = Math.max(22, Math.min(46, Math.floor(d * 1.25 / Math.max(3, t.trim().length + (fin ? 2 : 1)))));
+      return `<button class="bulle entre" data-t="${t.replace(/"/g, "&quot;")}" style="--d:${d}px;--retard:${(i * .07).toFixed(2)}s;left:${x}px;top:${y}px;font-size:${taille}px"><span>${echapper(t.trim() || "␣")}${fin ? '<i class="point">.</i>' : ""}</span></button>`;
     }).join("");
     c.bloque = false;
     clearTimeout(this.minuteurAide);
@@ -262,7 +268,9 @@ export class Partie {
     else el.classList.remove("vu");
   }
 
-  content() { const k = this.compagnon; k.classList.remove("content", "penche"); void k.offsetWidth; k.classList.add("content"); }
+  content() {
+    for (const k of [this.compagnon, this.fond]) { k.classList.remove("content", "penche"); void k.offsetWidth; k.classList.add("content"); }
+  }
   penche() { const k = this.compagnon; k.classList.remove("content", "penche"); void k.offsetWidth; k.classList.add("penche"); }
 
   eclater(b, n) {

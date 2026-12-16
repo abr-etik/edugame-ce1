@@ -1,6 +1,6 @@
 // Service worker de Mots en vol (généré par tools/generer_sw.py, ne pas modifier à la main).
 // Les caches portent le préfixe « motsenvol- » : on n'efface jamais ceux des autres projets.
-const CACHE = "motsenvol-2a105ce9ba";
+const CACHE = "motsenvol-68f4b07ece";
 const FICHIERS = [
   "./",
   "index.html",
@@ -16,8 +16,10 @@ const FICHIERS = [
   "data/mots.json",
   "fonts/OFL-andika.txt",
   "fonts/OFL-fredoka.txt",
+  "fonts/OFL-playwrite.txt",
   "fonts/andika-700.woff2",
   "fonts/fredoka-600.woff2",
+  "fonts/playwrite-fr-moderne.woff2",
   "icons/icone-192.png",
   "icons/icone-512.png",
   "img/planches/cheveche.webp",

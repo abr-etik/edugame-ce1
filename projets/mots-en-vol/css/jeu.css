@@ -1,4 +1,6 @@
 @font-face { font-family: Andika; font-weight: 700; src: url(../fonts/andika-700.woff2) format("woff2"); font-display: block; }
+/* Écriture cursive attachée (Playwrite France Moderne, licence OFL) pour tous les mots à lire. */
+@font-face { font-family: "Ecriture attachee"; font-weight: 400; src: url(../fonts/playwrite-fr-moderne.woff2) format("woff2"); font-display: block; }
 @font-face { font-family: Fredoka; font-weight: 600; src: url(../fonts/fredoka-600.woff2) format("woff2"); font-display: block; }
 
 :root {
@@ -97,7 +99,7 @@ img { -webkit-user-drag: none; }
 .ecouter { position: absolute; top: 8px; right: 8px; width: 46px; height: 46px; border-radius: 50%; background: #eef4ff; display: grid; place-items: center; }
 .ecouter svg { width: 28px; height: 28px; }
 .ecouter.parle { animation: tic .5s infinite; }
-.phrase { font-family: Andika, system-ui; font-size: 30px; line-height: 1.5; padding: 0 40px; min-height: 92px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; column-gap: .3em; }
+.phrase { font-family: "Ecriture attachee", Andika, system-ui; font-size: 30px; line-height: 1.9; -webkit-text-stroke: .5px currentColor; padding: 0 40px; min-height: 92px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; column-gap: .3em; }
 .phrase .ctx { color: var(--gris); font-size: .8em; }
 .mot { display: inline-flex; align-items: baseline; white-space: pre; }
 .groupe { display: inline-flex; align-items: baseline; white-space: nowrap; }
@@ -113,12 +115,21 @@ img { -webkit-user-drag: none; }
 .bulles { flex: 1; position: relative; margin-bottom: 70px; }
 .bulle {
   position: absolute; border-radius: 50%; display: grid; place-items: center;
-  font-family: Andika, system-ui; color: var(--texte); width: var(--d); height: var(--d);
+  font-family: "Ecriture attachee", Andika, system-ui; -webkit-text-stroke: .6px currentColor; color: var(--texte); width: var(--d); height: var(--d);
   background: radial-gradient(circle at 32% 28%, #fff 0 10%, #ffffffe0 22%, #eef8ffc8 60%, #cfe9ffb0);
   border: 3px solid #ffffffe0; box-shadow: 0 10px 22px rgba(42,111,192,.22), inset -6px -8px 16px rgba(140,200,255,.45);
   animation: flotte 3.4s ease-in-out infinite; animation-delay: var(--retard);
 }
 .bulle span { pointer-events: none; }
+.bulle .point, .point-phrase { font-style: normal; color: #c0392b; }
+.point-phrase { color: var(--gris); }
+/* Le compagnon en fond de partie : grand mais pâle, pour ne pas gêner la lecture. */
+.fond-jeu { position: absolute; left: 50%; bottom: 0; height: 78%; max-width: 120%; transform: translateX(-50%); opacity: .26; pointer-events: none; z-index: 0; transition: opacity .3s; }
+.fond-jeu.content { animation: fond-content .9s ease-out; }
+@keyframes fond-content { 30% { opacity: .42 } }
+#jeu > :not(.fond-jeu) { position: relative; z-index: 1; }
+#jeu > .voile { position: fixed; z-index: 30; }
+#jeu > .compagnon-jeu { position: absolute; }
 @keyframes flotte { 50% { transform: translateY(-10px) } }
 .bulle.entre { animation: entre .35s cubic-bezier(.3,1.5,.5,1) backwards, flotte 3.4s ease-in-out .35s infinite; animation-delay: var(--retard), calc(var(--retard) + .35s); }
 @keyframes entre { from { transform: scale(.3); opacity: 0 } }
@@ -168,17 +179,19 @@ img { -webkit-user-drag: none; }
 #couvoir { max-width: none; }
 #couvoir > * { width: 100%; max-width: 492px; margin-left: auto; margin-right: auto; }
 #couvoir .bas { margin-top: auto; }
-.podium { height: 30vh; min-height: 160px; display: flex; justify-content: center; align-items: center; }
+.podium { height: 24vh; min-height: 130px; display: flex; justify-content: center; align-items: center; }
 .podium img { height: 100%; max-width: 90%; object-fit: contain; }
 .podium svg { height: 70%; width: 50%; }
 .podium-texte { text-align: center; }
 .podium-texte h3 { font-size: 22px; }
 .podium-texte p { font-size: 15px; color: #8a6a4c; line-height: 1.25; min-height: 2.5em; }
-.onglets { display: flex; gap: 8px; overflow-x: auto; padding: 2px 2px 6px; scrollbar-width: none; }
-.onglet { padding: 7px 13px; border-radius: 99px; background: #ffffffaa; font-size: 16px; white-space: nowrap; flex: none; }
-.onglet.actif { background: #fff; box-shadow: 0 3px 0 rgba(0,0,0,.1); }
-.onglet.ferme { opacity: .55; }
-.grille { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; overflow-y: auto; padding: 4px 2px; min-height: 0; flex: 1; align-content: start; }
+.grille { overflow-y: auto; padding: 0 2px 8px; min-height: 0; flex: 1; }
+.grille-terr { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 4px 0; }
+.section-terr { position: sticky; top: 0; z-index: 2; background: #f6efdf; display: flex; align-items: center; gap: 8px; font-size: 17px; padding: 10px 4px 6px; margin: 0; border-bottom: 2px dashed #e3d6bd; }
+.section-terr.ferme { color: #9a8f7c; cursor: pointer; }
+.section-terr small { margin-left: auto; display: inline-flex; align-items: center; gap: 3px; font-size: 14px; }
+.section-terr small svg { width: 14px; height: 18px; }
+.fiche.masquee { background: #fbf7ee; }
 .fiche { background: #fff; border-radius: 18px; padding: 8px 6px; text-align: center; position: relative; box-shadow: 0 4px 0 rgba(0,0,0,.08); display: flex; flex-direction: column; align-items: center; gap: 2px; }
 .fiche.choisie { outline: 4px solid #ffb43a; }
 .fiche .vignette { height: 88px; width: 100%; display: grid; place-items: center; border-radius: 12px; overflow: hidden; background: #f6efdf; }

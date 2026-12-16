@@ -120,10 +120,10 @@ MANUEL = {
     "dragon": [("dra", []), ("g", ["gu"]), ("on", ["ont", "om"])],
     "lieu": [("li", []), ("eu", ["eux", "eut", "eus"])],
     "mercredi": [("mer", ["mair", "mè"]), ("cre", []), ("di", ["dit", "die"])],
-    "parc": [("par", []), ("c", ["que", "k"])],
+    "parc": [("parc", ["parque", "park"])],
     "sec": [("s", []), ("e", ["è"]), ("c", ["que", "k"])],
-    "sac": [("sa", []), ("c", ["que", "k"])],
-    "six": [("si", []), ("x", ["s", "sse"])],
+    "sac": [("sac", ["saque", "sak"])],
+    "six": [("six", ["sis", "sisse"])],
     "plus": [("pl", []), ("us", ["u", "ut", "ue"])],
     "aujourd'hui": [("au", ["o"]), ("jour", []), ("d'", ["d"]), ("hui", ["ui"])],
     "courageux": [("cou", []), ("ra", []), ("ge", ["j", "g"]), ("ux", ["u", "us", "ut"])],
@@ -470,7 +470,7 @@ def leurres(us, alts, idx):
     return out
 
 
-def etapes(mot):
+def etapes(mot, pre=""):
     us, alts = unites(mot)
     groupes = syllabes(us)
     # une syllabe qui finit par une consonne double (lett-re) reste avec la suivante
@@ -481,24 +481,56 @@ def etapes(mot):
             groupes[i:i + 2] = [groupes[i] + groupes[i + 1]]
         else:
             i += 1
-    # une syllabe sans piège se raccroche à la suivante (ou à la précédente en fin de mot)
+    # Syllabe par syllabe : la première reste seule même sans piège (elle reçoit une majuscule
+    # ou une liaison fautive, voir leurres_debut) ; une autre syllabe sans piège se colle à la précédente.
     fus = []
     for g in groupes:
-        if fus and not any(alts[i] for i in fus[-1]):
+        if fus and not any(alts[i] for i in g):
             fus[-1] = fus[-1] + g
         else:
             fus.append(g)
-    if len(fus) > 1 and not any(alts[i] for i in fus[-1]):
-        fus[-2:] = [fus[-2] + fus[-1]]
-    # au plus 4 étapes
-    while len(fus) > 4:
+    # au plus 5 étapes
+    while len(fus) > 5:
         k = min(range(len(fus) - 1), key=lambda j: len(fus[j]) + len(fus[j + 1]))
         fus[k:k + 2] = [fus[k] + fus[k + 1]]
+    # Mot de plusieurs syllabes : jamais le mot entier dans une bulle (il serait montré mal écrit),
+    # on coupe en deux, première syllabe | reste. Un mot d'une syllabe (sac, six, sont) se choisit entier.
+    if len(fus) == 1 and len(groupes) > 1:
+        fus = [groupes[0], [i for g in groupes[1:] for i in g]]
     res = []
-    for g in fus:
-        res.append(dict(t="".join(us[i] for i in g), leurres=leurres(us, alts, g)))
+    for k, g in enumerate(fus):
+        t = "".join(us[i] for i in g)
+        lr = leurres(us, alts, g)
+        if not lr:
+            lr = leurres_debut(t, pre) if k == 0 else leurres_fin(t)
+        res.append(dict(t=t, leurres=lr))
     assert "".join(e["t"] for e in res) == mot, (mot, res)
     return res
+
+
+def leurres_fin(t):
+    """Dernière partie sans piège : lettre finale muette oubliée ou ajoutée."""
+    if t.endswith("e"):
+        return [t[:-1], t + "s"]
+    return [t + "e"] + ([t + "s"] if not t.endswith(("s", "x")) else [])
+
+
+def leurres_debut(t, pre):
+    """Première syllabe sans piège : majuscule fautive, et liaison ou enchaînement écrits
+    avec le mot (« tu es arrivé » → A, sa, za ; « une amie » → na)."""
+    out = [t[0].upper() + t[1:]]
+    voyelle = t[0] in VOY or (t[0] == "h" and len(t) > 1 and t[1] in VOY)
+    if voyelle and pre and not pre.endswith("'"):
+        w = pre.split()[-1]
+        if w.endswith(("s", "x", "z")):
+            out += ["z" + t, "s" + t]
+        elif w.endswith(("t", "d")):
+            out += ["t" + t]
+        elif w.endswith("ne") or w in ("un", "mon", "ton", "son", "en", "on", "bien", "rien", "aucun"):
+            out += ["n" + t]
+        elif w.endswith("le") or w in ("il",):
+            out += ["l" + t]
+    return out
 
 
 def variantes(cible):
@@ -532,7 +564,7 @@ def main():
                     f = avec_contexte(f)
                     cible = f["cible"]
                     acc = variantes(cible)
-                    et = etapes(cible)
+                    et = etapes(cible, f["pre"])
                     for k, e in enumerate(et):
                         garde = []
                         for x in e["leurres"]:

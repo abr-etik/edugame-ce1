@@ -75,6 +75,7 @@ function jouer() {
     listeEnCours: profil.liste,
     niveau: Math.max(0, profil.niveau - .1),   // échauffement : un cran en dessous
     compagnon: vignette(parId[profil.compagnon]),
+    fond: planche(parId[profil.compagnon]),
     reprise, surFin: fin,
   });
 }
@@ -138,13 +139,14 @@ function fin(r) {
 }
 
 // --- Couvoir : choisir un rapace, le faire éclore, le prendre comme compagnon ---
-let selection = null, onglet = null;
+let selection = null;
 
 function couvoir(id) {
   montrer("couvoir");
   selection = id || profil.cible || profil.compagnon;
-  onglet = parId[selection].t;
   dessinerCouvoir();
+  const f = $(`#grille [data-id="${selection}"]`);
+  if (f) f.scrollIntoView({ block: "center" });
 }
 
 function vignetteHTML(r, ombre) {
@@ -154,25 +156,36 @@ function vignetteHTML(r, ombre) {
 function dessinerCouvoir() {
   const r = parId[selection];
   $("#couv-oeufs").innerHTML = compteur(oeufSVG("k"), profil.oeufs);
-  $("#podium-oiseau").innerHTML = r.img ? `<img class="planche" src="${planche(r)}" alt="${r.nom}">` : silhouette(r.forme, "#c9bfae");
-  $("#podium-nom").textContent = r.nom;
-  $("#podium-fait").textContent = r.img ? r.fait : "Sa planche arrive bientôt.";
-  $("#onglets").innerHTML = TERRITOIRES.map(t => `<button class="onglet ${t.id === onglet ? "actif" : ""} ${ouvert(t.id) ? "" : "ferme"}" data-t="${t.id}">${ouvert(t.id) ? t.ico : "🔒"} ${t.court}</button>`).join("");
-  $("#grille").innerHTML = RAPACES.filter(x => x.t === onglet).map(x => {
-    const badge = x.id === profil.compagnon ? "Compagnon" : possede(x.id) ? "À toi" : x.id === profil.cible ? "Au nid" : "";
-    return `<button class="fiche ${x.id === selection ? "choisie" : ""} ${x.img ? "" : "bientot"}" data-id="${x.id}">
-      <span class="gemme" style="background:${RARETES[x.r].couleur}"></span>${badge ? `<span class="badge">${badge}</span>` : ""}
-      <span class="vignette">${vignetteHTML(x)}</span><span class="nom">${x.nom}</span>
-      <span class="prix">${possede(x.id) ? "✔" : x.img ? oeufSVG("f" + x.id) + prix(x) : "bientôt"}</span></button>`;
+  // Les rapaces d'un territoire pas encore découvert restent masqués (silhouette, nom caché).
+  const cache = x => !ouvert(x.t) && !possede(x.id);
+  const masque = cache(r);
+  $("#podium-oiseau").innerHTML = r.img && !masque ? `<img class="planche" src="${planche(r)}" alt="${r.nom}">` : silhouette(r.forme, "#c9bfae");
+  $("#podium-nom").textContent = masque ? "Rapace mystère" : r.nom;
+  $("#podium-fait").textContent = masque ? `Territoire « ${territoire(r.t).nom} » : découvre-le sur ta carte pour voir qui vit là.` : r.img ? r.fait : "Sa planche arrive bientôt.";
+  // Une seule page qui défile, une section par territoire.
+  const g = $("#grille"), haut = g.scrollTop;
+  g.innerHTML = TERRITOIRES.map(t => {
+    const fiches = RAPACES.filter(x => x.t === t.id).map(x => {
+      const c = cache(x);
+      const badge = x.id === profil.compagnon ? "Compagnon" : possede(x.id) ? "À toi" : x.id === profil.cible ? "Au nid" : "";
+      return `<button class="fiche ${x.id === selection ? "choisie" : ""} ${x.img || c ? "" : "bientot"} ${c ? "masquee" : ""}" data-id="${x.id}">
+        ${c ? "" : `<span class="gemme" style="background:${RARETES[x.r].couleur}"></span>`}${badge ? `<span class="badge">${badge}</span>` : ""}
+        <span class="vignette">${vignetteHTML(x, c)}</span><span class="nom">${c ? "?" : x.nom}</span>
+        <span class="prix">${c ? "🔒" : possede(x.id) ? "✔" : x.img ? oeufSVG("f" + x.id) + prix(x) : "bientôt"}</span></button>`;
+    }).join("");
+    const ferme = !ouvert(t.id);
+    return `<h3 class="section-terr ${ferme ? "ferme" : ""}" ${ferme ? `data-t="${t.id}"` : ""}><span>${ferme ? "🔒" : t.ico}</span> ${t.nom}${ferme ? ` <small>${t.prix} ${plumeSVG()}</small>` : ""}</h3>
+      <div class="grille-terr">${fiches}</div>`;
   }).join("");
+  g.scrollTop = haut;
   // Bouton d'action
   const b = $("#btn-couv-action"), P = prix(r);
   b.disabled = false; b.className = "gros orange";
   let txt, sous = "", action = null;
   if (r.id === profil.compagnon) { txt = "Ton compagnon"; sous = "il joue avec toi"; b.disabled = true; }
   else if (possede(r.id)) { txt = "Choisir comme compagnon"; action = () => { profil.compagnon = r.id; sauverProfil(); son.oeufArrive(); dessinerCouvoir(); }; b.className = "gros vert"; }
+  else if (!ouvert(r.t)) { txt = "Voir la carte"; sous = "territoire à découvrir avec tes plumes"; action = () => territoires(r.t); b.className = "gros bleue"; }
   else if (!r.img) { txt = "Bientôt"; sous = "planche en préparation"; b.disabled = true; }
-  else if (!ouvert(r.t)) { txt = "Territoire à découvrir"; sous = `avec tes plumes, sur ta carte`; action = () => territoires(r.t); b.className = "gros bleue"; }
   else if (profil.oeufs >= P) { txt = "Faire éclore"; sous = `${P} œufs`; action = () => eclore(r); }
   else if (profil.cible === r.id) { txt = "Dans ton nid"; sous = `${profil.oeufs} / ${P} œufs`; b.disabled = true; }
   else { txt = "Mettre au nid"; sous = `${profil.oeufs} / ${P} œufs`; action = () => { profil.cible = r.id; sauverProfil(); son.oeufArrive(); dessinerCouvoir(); }; }
@@ -331,12 +344,10 @@ async function demarrer() {
   $("#btn-retour-couv").onclick = () => history.back();
   $("#btn-retour-terr").onclick = () => history.back();
   $("#btn-retour-par").onclick = () => history.back();
-  $("#onglets").onclick = e => {
-    const b = e.target.closest("[data-t]"); if (!b) return;
-    if (!ouvert(b.dataset.t)) return territoires(b.dataset.t);
-    onglet = b.dataset.t; selection = RAPACES.find(r => r.t === onglet).id; dessinerCouvoir();
+  $("#grille").onclick = e => {
+    const t = e.target.closest("h3[data-t]"); if (t) return territoires(t.dataset.t);
+    const b = e.target.closest("[data-id]"); if (b) { selection = b.dataset.id; dessinerCouvoir(); }
   };
-  $("#grille").onclick = e => { const b = e.target.closest("[data-id]"); if (b) { selection = b.dataset.id; dessinerCouvoir(); } };
   $("#france").onclick = e => { const g = e.target.closest("[data-t]"); if (g) { terrChoisi = g.dataset.t; dessinerTerritoires(); } };
   $("#barriere-annuler").onclick = () => $("#barriere").classList.remove("actif");
   // Appui long (1,5 s) sur l'engrenage pour ouvrir l'espace parent.
