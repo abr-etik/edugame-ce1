@@ -77,7 +77,7 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 - Les bulles de la dernière partie portent un point final : l'enfant sait que le mot s'arrête là.
 - Écriture cursive attachée (Playwrite France Moderne, licence OFL) pour la phrase et les bulles.
 - Le compagnon apparaît en grand, pâle, en fond de partie.
-- Couvoir : une seule page qui défile, une section par territoire ; les rapaces des territoires non découverts restent masqués.
+- Couvoir : une seule page qui défile (la liste seule), une section par territoire ; les rapaces des territoires non découverts restent masqués. Toucher un rapace ouvre sa fiche (planche, rareté, anecdote, action). Choisir un compagnon, ou en faire éclore un, ramène à l'accueil.
 
 ## Prochaines étapes
 

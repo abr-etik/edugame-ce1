@@ -80,10 +80,7 @@
     <h2>Couvoir</h2>
     <span class="compteur" id="couv-oeufs"></span>
   </div>
-  <div class="podium" id="podium-oiseau"></div>
-  <div class="podium-texte"><h3 id="podium-nom"></h3><p id="podium-fait"></p></div>
   <div class="grille" id="grille"></div>
-  <div class="bas"><button class="gros orange" id="btn-couv-action"><span id="couv-action-txt"></span><small id="couv-action-sous"></small></button></div>
 </section>
 
 <!-- Carte des territoires -->
@@ -112,6 +109,15 @@
   </div>
 </div>
 
+<!-- Fiche d'un rapace (ouverte depuis le couvoir) -->
+<div class="voile" id="fiche-rapace">
+  <div class="carte fiche-detail">
+    <button class="rond fermer" id="btn-fermer-fiche" aria-label="Fermer">✕</button>
+    <div class="podium" id="podium-oiseau"></div>
+    <div class="podium-texte"><h3 id="podium-nom"></h3><p id="podium-rarete"></p><p id="podium-fait"></p></div>
+    <button class="gros orange" id="btn-couv-action"><span id="couv-action-txt"></span><small id="couv-action-sous"></small></button>
+  </div>
+</div>
 <div class="voile" id="eclosion"></div>
 
 <script type="module" src="js/app.js"></script>

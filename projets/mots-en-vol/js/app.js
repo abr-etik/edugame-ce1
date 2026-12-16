@@ -138,15 +138,16 @@ function fin(r) {
   $("#btn-fin-accueil").style.display = plein || reste > 0 ? "" : "none";
 }
 
-// --- Couvoir : choisir un rapace, le faire éclore, le prendre comme compagnon ---
+// --- Couvoir : la liste des rapaces ; une fiche s'ouvre au toucher pour l'éclore ou le prendre comme compagnon ---
 let selection = null;
+const cache = x => !ouvert(x.t) && !possede(x.id);   // territoire pas encore découvert : rapace masqué
 
-function couvoir(id) {
+function couvoir(id, ouvrir = true) {
   montrer("couvoir");
-  selection = id || profil.cible || profil.compagnon;
   dessinerCouvoir();
-  const f = $(`#grille [data-id="${selection}"]`);
+  const f = $(`#grille [data-id="${id || profil.compagnon}"]`);
   if (f) f.scrollIntoView({ block: "center" });
+  if (id && ouvrir) ouvrirFiche(id);
 }
 
 function vignetteHTML(r, ombre) {
@@ -154,21 +155,14 @@ function vignetteHTML(r, ombre) {
 }
 
 function dessinerCouvoir() {
-  const r = parId[selection];
   $("#couv-oeufs").innerHTML = compteur(oeufSVG("k"), profil.oeufs);
-  // Les rapaces d'un territoire pas encore découvert restent masqués (silhouette, nom caché).
-  const cache = x => !ouvert(x.t) && !possede(x.id);
-  const masque = cache(r);
-  $("#podium-oiseau").innerHTML = r.img && !masque ? `<img class="planche" src="${planche(r)}" alt="${r.nom}">` : silhouette(r.forme, "#c9bfae");
-  $("#podium-nom").textContent = masque ? "Rapace mystère" : r.nom;
-  $("#podium-fait").textContent = masque ? `Territoire « ${territoire(r.t).nom} » : découvre-le sur ta carte pour voir qui vit là.` : r.img ? r.fait : "Sa planche arrive bientôt.";
   // Une seule page qui défile, une section par territoire.
   const g = $("#grille"), haut = g.scrollTop;
   g.innerHTML = TERRITOIRES.map(t => {
     const fiches = RAPACES.filter(x => x.t === t.id).map(x => {
       const c = cache(x);
       const badge = x.id === profil.compagnon ? "Compagnon" : possede(x.id) ? "À toi" : x.id === profil.cible ? "Au nid" : "";
-      return `<button class="fiche ${x.id === selection ? "choisie" : ""} ${x.img || c ? "" : "bientot"} ${c ? "masquee" : ""}" data-id="${x.id}">
+      return `<button class="fiche ${x.id === profil.compagnon ? "choisie" : ""} ${x.img || c ? "" : "bientot"} ${c ? "masquee" : ""}" data-id="${x.id}">
         ${c ? "" : `<span class="gemme" style="background:${RARETES[x.r].couleur}"></span>`}${badge ? `<span class="badge">${badge}</span>` : ""}
         <span class="vignette">${vignetteHTML(x, c)}</span><span class="nom">${c ? "?" : x.nom}</span>
         <span class="prix">${c ? "🔒" : possede(x.id) ? "✔" : x.img ? oeufSVG("f" + x.id) + prix(x) : "bientôt"}</span></button>`;
@@ -178,19 +172,42 @@ function dessinerCouvoir() {
       <div class="grille-terr">${fiches}</div>`;
   }).join("");
   g.scrollTop = haut;
-  // Bouton d'action
+}
+
+function ouvrirFiche(id) {
+  selection = id;
+  if (!$("#fiche-rapace").classList.contains("actif")) history.pushState({ ecran: "fiche" }, "");
+  $("#fiche-rapace").classList.add("actif");
+  dessinerFiche();
+}
+
+function fermerFiche() { $("#fiche-rapace").classList.remove("actif"); }
+
+function dessinerFiche() {
+  const r = parId[selection], masque = cache(r);
+  $("#podium-oiseau").innerHTML = r.img && !masque ? `<img class="planche" src="${planche(r)}" alt="${r.nom}">` : silhouette(r.forme, "#c9bfae");
+  $("#podium-nom").textContent = masque ? "Rapace mystère" : r.nom;
+  $("#podium-rarete").innerHTML = masque ? "" : `<span class="gemme" style="background:${RARETES[r.r].couleur}"></span> ${RARETES[r.r].nom} · ${territoire(r.t).nom}`;
+  $("#podium-fait").textContent = masque ? `Territoire « ${territoire(r.t).nom} » : découvre-le sur ta carte pour voir qui vit là.` : r.img ? r.fait : "Sa planche arrive bientôt.";
   const b = $("#btn-couv-action"), P = prix(r);
   b.disabled = false; b.className = "gros orange";
   let txt, sous = "", action = null;
   if (r.id === profil.compagnon) { txt = "Ton compagnon"; sous = "il joue avec toi"; b.disabled = true; }
-  else if (possede(r.id)) { txt = "Choisir comme compagnon"; action = () => { profil.compagnon = r.id; sauverProfil(); son.oeufArrive(); dessinerCouvoir(); }; b.className = "gros vert"; }
-  else if (!ouvert(r.t)) { txt = "Voir la carte"; sous = "territoire à découvrir avec tes plumes"; action = () => territoires(r.t); b.className = "gros bleue"; }
+  else if (possede(r.id)) { txt = "Choisir comme compagnon"; action = () => choisirCompagnon(r); b.className = "gros vert"; }
+  else if (!ouvert(r.t)) { txt = "Voir la carte"; sous = "à découvrir avec tes plumes"; action = () => { fermerFiche(); territoires(r.t); }; b.className = "gros bleue"; }
   else if (!r.img) { txt = "Bientôt"; sous = "planche en préparation"; b.disabled = true; }
   else if (profil.oeufs >= P) { txt = "Faire éclore"; sous = `${P} œufs`; action = () => eclore(r); }
   else if (profil.cible === r.id) { txt = "Dans ton nid"; sous = `${profil.oeufs} / ${P} œufs`; b.disabled = true; }
-  else { txt = "Mettre au nid"; sous = `${profil.oeufs} / ${P} œufs`; action = () => { profil.cible = r.id; sauverProfil(); son.oeufArrive(); dessinerCouvoir(); }; }
+  else { txt = "Mettre au nid"; sous = `${profil.oeufs} / ${P} œufs`; action = () => { profil.cible = r.id; sauverProfil(); son.oeufArrive(); dessinerFiche(); dessinerCouvoir(); }; }
   $("#couv-action-txt").textContent = txt; $("#couv-action-sous").textContent = sous;
   b.onclick = action;
+}
+
+// Nouveau compagnon : on rentre à l'accueil, où il attend l'enfant.
+function choisirCompagnon(r) {
+  profil.compagnon = r.id; sauverProfil(); son.oeufArrive();
+  fermerFiche(); $("#eclosion").classList.remove("actif");
+  history.go(-2);   // fiche puis couvoir : le retour arrive à l'accueil
 }
 
 function eclore(r) {
@@ -206,7 +223,7 @@ function eclore(r) {
   setTimeout(() => {
     v.innerHTML = `<img class="ne planche" src="${planche(r)}" alt=""><h2>Bienvenue,<br>${r.nom} !</h2><p style="text-align:center;max-width:320px">${r.fait}</p><button class="gros vert" id="btn-bienvenue">Super !</button>`;
     son.fanfare();
-    $("#btn-bienvenue").onclick = () => { v.classList.remove("actif"); dessinerCouvoir(); };
+    $("#btn-bienvenue").onclick = () => choisirCompagnon(r);
   }, 950);
 }
 
@@ -250,7 +267,7 @@ function dessinerTerritoires() {
   $("#terr-fiche").innerHTML = `<h3>${o ? t.ico : "🔒"} ${t.nom}</h3><p>${especes.map(r => r.nom).join(", ")}</p>
     <div class="especes">${especes.map(r => vignetteHTML(r, !o)).join("")}</div>${bas}`;
   $("#btn-terr").onclick = () => {
-    if (o) return couvoir(especes.find(r => r.img)?.id || especes[0].id);
+    if (o) return couvoir(especes.find(r => r.img)?.id || especes[0].id, false);
     profil.plumes -= t.prix; profil.territoires.push(t.id); sauverProfil();
     son.fanfare();
     dessinerTerritoires();
@@ -342,11 +359,13 @@ async function demarrer() {
   $("#btn-territoires").onclick = () => territoires();
   $("#btn-fin-accueil").onclick = () => history.back();
   $("#btn-retour-couv").onclick = () => history.back();
+  $("#btn-fermer-fiche").onclick = () => history.back();
+  $("#fiche-rapace").onclick = e => { if (e.target.id === "fiche-rapace") history.back(); };
   $("#btn-retour-terr").onclick = () => history.back();
   $("#btn-retour-par").onclick = () => history.back();
   $("#grille").onclick = e => {
     const t = e.target.closest("h3[data-t]"); if (t) return territoires(t.dataset.t);
-    const b = e.target.closest("[data-id]"); if (b) { selection = b.dataset.id; dessinerCouvoir(); }
+    const b = e.target.closest("[data-id]"); if (b) ouvrirFiche(b.dataset.id);
   };
   $("#france").onclick = e => { const g = e.target.closest("[data-t]"); if (g) { terrChoisi = g.dataset.t; dessinerTerritoires(); } };
   $("#barriere-annuler").onclick = () => $("#barriere").classList.remove("actif");
@@ -358,6 +377,7 @@ async function demarrer() {
   window.addEventListener("popstate", () => {
     if (partie && !partie.fini) { history.pushState({ ecran: "jeu" }, ""); partie.pause(); return; }
     if ($("#eclosion").classList.contains("actif")) { $("#eclosion").classList.remove("actif"); }
+    if ($("#fiche-rapace").classList.contains("actif")) { fermerFiche(); if (history.state?.ecran === "couvoir") return; }
     accueil();
   });
   document.addEventListener("pointerdown", () => son.deverrouiller(), { once: true });
