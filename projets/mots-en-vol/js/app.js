@@ -60,7 +60,10 @@ function accueil() {
   $("#b-maitrises").style.width = (maitrises / Math.max(1, liste.length) * 100) + "%";
   $("#n-decouverts").textContent = `${vus}/${liste.length}`;
   $("#n-maitrises").textContent = `${maitrises}/${liste.length}`;
-  $("#compagnon").src = planche(parId[profil.compagnon]);
+  const k = parId[profil.compagnon];
+  $("#compagnon").src = planche(k);
+  $("#compagnon-nom").textContent = k.nom;
+  $("#compagnon-fait").textContent = k.fait;
   const reprise = lire("partie", null), reste = partiesRestantes(), b = $("#btn-jouer");
   if (reprise) { $("#btn-jouer-txt").textContent = "Continuer"; $("#btn-jouer-sous").textContent = "ta partie t'attend"; b.disabled = false; }
   else if (reste > 0) { $("#btn-jouer-txt").textContent = "Jouer"; $("#btn-jouer-sous").textContent = modeDuJeu() === "chasse" ? "chasse aux fautes" : texteParties(reste); b.disabled = false; }
@@ -188,11 +191,11 @@ function dessinerCouvoir() {
   g.innerHTML = TERRITOIRES.map(t => {
     const fiches = RAPACES.filter(x => x.t === t.id).map(x => {
       const c = cache(x);
-      const badge = x.id === profil.compagnon ? "Compagnon" : possede(x.id) ? "À toi" : x.id === profil.cible ? "Au nid" : "";
+      const badge = x.id === profil.compagnon ? "Compagnon" : possede(x.id) ? "À toi" : x.id === profil.cible ? "Je le couve" : "";
       return `<button class="fiche ${x.id === profil.compagnon ? "choisie" : ""} ${x.img || c ? "" : "bientot"} ${c ? "masquee" : ""}" data-id="${x.id}">
-        ${c ? "" : `<span class="gemme" style="background:${RARETES[x.r].couleur}"></span>`}${badge ? `<span class="badge">${badge}</span>` : ""}
+        ${c ? "" : `<span class="gemme" style="background:${RARETES[x.r].couleur}"></span>`}${badge ? `<span class="badge ${x.id === profil.cible && !possede(x.id) ? "couve" : ""}">${badge}</span>` : ""}
         <span class="vignette">${vignetteHTML(x, c)}</span><span class="nom">${c ? "?" : x.nom}</span>
-        <span class="prix">${c ? "🔒" : possede(x.id) ? "✔" : x.img ? oeufSVG("f" + x.id) + prix(x) : "bientôt"}</span></button>`;
+        <span class="prix">${c ? "🔒" : possede(x.id) ? "✔" : x.img ? oeufSVG("f" + x.id) + (x.id === profil.cible ? `${Math.min(profil.oeufs, prix(x))}/${prix(x)}` : prix(x)) : "bientôt"}</span></button>`;
     }).join("");
     const ferme = !ouvert(t.id);
     return `<h3 class="section-terr ${ferme ? "ferme" : ""}" ${ferme ? `data-t="${t.id}"` : ""}><span>${ferme ? "🔒" : t.ico}</span> ${t.nom}${ferme ? ` <small>${t.prix} ${plumeSVG()}</small>` : ""}</h3>
@@ -224,8 +227,10 @@ function dessinerFiche() {
   else if (!ouvert(r.t)) { txt = "Voir la carte"; sous = "à découvrir avec tes plumes"; action = () => { fermerFiche(); territoires(r.t); }; b.className = "gros bleue"; }
   else if (!r.img) { txt = "Bientôt"; sous = "planche en préparation"; b.disabled = true; }
   else if (profil.oeufs >= P) { txt = "Faire éclore"; sous = `${P} œufs`; action = () => eclore(r); }
-  else if (profil.cible === r.id) { txt = "Dans ton nid"; sous = `${profil.oeufs} / ${P} œufs`; b.disabled = true; }
-  else { txt = "Mettre au nid"; sous = `${profil.oeufs} / ${P} œufs`; action = () => { profil.cible = r.id; sauverProfil(); son.oeufArrive(); dessinerFiche(); dessinerCouvoir(); }; }
+  // Pas assez d'œufs : il n'est pas encore à toi. On choisit seulement l'œuf à couver ;
+  // il pourra éclore (et devenir compagnon) quand la réserve d'œufs suffira.
+  else if (profil.cible === r.id) { txt = "Tu le couves"; sous = `encore ${P - profil.oeufs} œuf${P - profil.oeufs > 1 ? "s" : ""} à gagner en jouant`; b.disabled = true; }
+  else { txt = "Couver cet œuf"; sous = `il faut ${P} œufs · tu en as ${profil.oeufs}`; action = () => { profil.cible = r.id; sauverProfil(); son.oeufArrive(); dessinerFiche(); dessinerCouvoir(); }; }
   $("#couv-action-txt").textContent = txt; $("#couv-action-sous").textContent = sous;
   b.onclick = action;
 }

@@ -290,3 +290,20 @@ img { -webkit-user-drag: none; }
 .phrase .ponct { color: var(--texte); }
 .phrase.finie .mc { cursor: default; }
 .consigne-chasse { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; font-size: 22px; color: #8a6a4c; padding: 0 24px; animation: entre .4s; }
+.fiche .badge.couve { background: #f08a1c; }
+
+/* Le compagnon à l'accueil : son nom et sa petite anecdote, comme sur sa fiche. */
+.compagnon-texte { text-align: center; padding: 0 12px 6px; }
+.compagnon-texte h3 { font-size: 20px; }
+.compagnon-texte p { font-size: 14px; color: #8a6a4c; line-height: 1.25; }
+/* Petits écrans (iPhone SE…) : on resserre l'accueil pour laisser de la place au compagnon. */
+@media (max-height: 700px) {
+  #accueil .salut { padding: 10px 14px; }
+  #accueil .salut h1 { font-size: 22px; }
+  #accueil .salut p { margin: 0 0 4px; font-size: 14px; }
+  #accueil .gros { min-height: 66px; font-size: 26px; }
+  #accueil .tuile { min-height: 62px; flex-direction: row; gap: 8px; }
+  #accueil .bas { gap: 8px; }
+  .compagnon-texte h3 { font-size: 17px; }
+  .compagnon-texte p { font-size: 13px; }
+}
