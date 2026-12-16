@@ -49,14 +49,14 @@ function accueil() {
   $("#acc-plumes").innerHTML = compteur(plumeSVG(), profil.plumes);
   $("#ico-couvoir").innerHTML = oeufSVG("t");
   $("#salut-titre").textContent = profil.prenom ? `Salut ${profil.prenom} !` : "Salut !";
-  // Progrès de la liste en cours et mots à revoir aujourd'hui.
-  const etats = memoire.tousLesEtats(), auj = jour();
+  // Progrès de la liste en cours.
+  const etats = memoire.tousLesEtats();
   const enCours = listes().enCours;
   const liste = donnees.mots.filter(m => m.liste === enCours);
   const vus = liste.filter(m => etats[m.id]?.vu > 0).length;
   const maitrises = liste.filter(m => (etats[m.id]?.b || 0) >= memoire.BOITE_MAITRISE).length;
-  const dus = donnees.mots.filter(m => profil.listes.includes(m.liste) && etats[m.id]?.vu > 0 && etats[m.id].du <= auj).length;
-  $("#salut-sous").innerHTML = `${enCours ? `Liste ${enCours}` : "Aucune liste"}${dus ? ` · <b>${dus} mot${dus > 1 ? "s" : ""}</b> à revoir` : ""}`;
+  // Pas de « mots à revoir » ici : l'enfant n'y peut rien, le jeu les ramène tout seul.
+  $("#salut-sous").textContent = enCours ? `Liste ${enCours}` : "Aucune liste";
   $("#b-decouverts").style.width = (vus / Math.max(1, liste.length) * 100) + "%";
   $("#b-maitrises").style.width = (maitrises / Math.max(1, liste.length) * 100) + "%";
   $("#n-decouverts").textContent = `${vus}/${liste.length}`;
@@ -79,8 +79,9 @@ const JEUX = { mots: Partie, chasse: Chasse, fins: Fins };
 const NOMS_JEUX = { mots: "Mot à mot", chasse: "Chasse aux fautes", fins: "Ce qu'on n'entend pas" };
 function modeDuJeu() {
   if (JEUX[profil.mode]) return profil.mode;
-  const connus = donnees.mots.filter(m => profil.listes.includes(m.liste) && ["connu", "maitrise"].includes(memoire.stade(m.id))).length;
-  if (connus < SEUIL_CHASSE || partiesDuJour().n % 2 === 0) return "mots";
+  // Dès que quelques mots ont été vus : 1re partie du jour « Mot à mot », 2e partie un autre jeu.
+  const vus = donnees.mots.filter(m => profil.listes.includes(m.liste) && memoire.stade(m.id) !== "jamais").length;
+  if (vus < SEUIL_CHASSE || partiesDuJour().n % 2 === 0) return "mots";
   return jour() % 2 ? "chasse" : "fins";
 }
 
@@ -313,15 +314,21 @@ function dessinerTerritoires() {
 
 // --- Espace parent (derrière une barrière : une multiplication) ---
 function barriere() {
-  const a = 6 + Math.floor(Math.random() * 4), b = 6 + Math.floor(Math.random() * 4), juste = a * b;
-  const choix = memoire.melanger([juste, juste + a, juste - b]);
-  $("#barriere-q").textContent = `${a} × ${b} = ?`;
-  $("#barriere-choix").innerHTML = choix.map(c => `<button data-v="${c}">${c}</button>`).join("");
+  const a = 6 + Math.floor(Math.random() * 4), b = 6 + Math.floor(Math.random() * 4), juste = String(a * b);
+  let saisie = "";
+  const maj = () => { $("#barriere-q").textContent = `${a} × ${b} = ${saisie || "?"}`; };
+  maj();
+  $("#barriere-choix").innerHTML = [1, 2, 3, 4, 5, 6, 7, 8, 9, "⌫", 0, "OK"]
+    .map(c => `<button data-v="${c}"${c === "OK" ? ' class="ok"' : ""}>${c}</button>`).join("");
   $("#barriere").classList.add("actif");
   $("#barriere-choix").onclick = e => {
-    const v = e.target.dataset.v; if (!v) return;
-    $("#barriere").classList.remove("actif");
-    if (+v === juste) espaceParent();
+    const v = e.target.dataset.v; if (v === undefined) return;
+    if (v === "⌫") saisie = saisie.slice(0, -1);
+    else if (v === "OK") {
+      if (saisie === juste) { $("#barriere").classList.remove("actif"); espaceParent(); return; }
+      saisie = ""; $("#barriere-q").classList.remove("tremble"); void $("#barriere-q").offsetWidth; $("#barriere-q").classList.add("tremble");
+    } else if (saisie.length < 3) saisie += v;
+    maj();
   };
 }
 
@@ -349,9 +356,10 @@ function espaceParent() {
   <div class="bloc"><h3>Listes de mots</h3>
     <p>Cochez les listes étudiées en classe. La plus récente cochée est « en cours » : ses mots sont d'abord montrés, puis demandés. Les autres passent en révision. Touchez une liste pour voir ses mots.</p>
     <p class="legende"><span class="st-jamais">pas vu</span><span class="st-encours">en cours</span><span class="st-connu">connu</span><span class="st-maitrise">maîtrisé</span></p>
+    <p class="legende-txt">Un mot ne monte que d'un cran par jour, au plus : on retient mieux en revoyant un mot sur plusieurs jours. <b>Connu</b> : réussi de mémoire 2 jours différents. <b>Maîtrisé</b> : réussi 4 jours différents, sans hésiter. Une erreur le fait redescendre de 2 crans, et il revient dès le lendemain.</p>
     <div id="p-listes">${blocListes}</div></div>
   <div class="bloc"><h3>Jeu</h3>
-    <p>Automatique : « Mot à mot » ; une partie sur deux, dès que ${SEUIL_CHASSE} mots sont connus, « Chasse aux fautes » ou « Ce qu'on n'entend pas » (en alternance selon le jour).</p>
+    <p>Automatique : « Mot à mot » ; une partie sur deux (la 2e du jour), dès que ${SEUIL_CHASSE} mots ont été vus, « Chasse aux fautes » ou « Ce qu'on n'entend pas » (en alternance selon le jour).</p>
     <div class="ligne"><select id="p-mode">
       <option value="auto" ${profil.mode === "auto" ? "selected" : ""}>Automatique</option>
       <option value="mots" ${profil.mode === "mots" ? "selected" : ""}>Toujours « Mot à mot »</option>
@@ -377,7 +385,8 @@ function espaceParent() {
     <div class="ligne"><button class="btn-p" id="p-export">Exporter</button>
     <label class="btn-p" style="background:#fff;color:#2b2430;border:1px solid #c9bcc6">Restaurer<input type="file" id="p-import" accept=".json" hidden></label></div></div>
   <div class="bloc"><h3>Images</h3><p>Planches de John Gould, <i>The Birds of Great Britain</i> (1862-1873), domaine public (Wikimedia Commons).</p></div>
-  <div class="bloc"><h3>Tout effacer</h3><div class="ligne"><button class="btn-p" id="p-raz" style="background:#a33">Remettre à zéro</button></div></div>`;
+  <div class="bloc"><h3>Tout effacer</h3><div class="ligne"><button class="btn-p" id="p-raz" style="background:#a33">Remettre à zéro</button></div></div>
+  <button class="btn-p retour-bas" id="p-retour">← Retour à l'accueil</button>`;
   $("#p-listes").onclick = e => { if (e.target.matches("input[type=checkbox]")) e.stopPropagation(); };
   $("#p-listes").onchange = e => {
     const n = +e.target.dataset.liste; if (!n) return;
@@ -388,6 +397,7 @@ function espaceParent() {
     document.querySelectorAll(".liste-p").forEach((d, i) => d.open = ouverts[i]);
     $("#parent-corps").scrollTop = haut;
   };
+  $("#p-retour").onclick = () => history.back();
   $("#p-essai-mots").onclick = () => essayer("mots");
   $("#p-essai-chasse").onclick = () => essayer("chasse");
   $("#p-essai-fins").onclick = () => essayer("fins");

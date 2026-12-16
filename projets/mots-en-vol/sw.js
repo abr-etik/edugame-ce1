@@ -1,6 +1,6 @@
 // Service worker de Mots en vol (généré par tools/generer_sw.py, ne pas modifier à la main).
 // Les caches portent le préfixe « motsenvol- » : on n'efface jamais ceux des autres projets.
-const CACHE = "motsenvol-52643ebffe";
+const CACHE = "motsenvol-0be62051d1";
 const FICHIERS = [
   "./",
   "index.html",
@@ -24,14 +24,24 @@ const FICHIERS = [
   "fonts/playwrite-fr-moderne.woff2",
   "icons/icone-192.png",
   "icons/icone-512.png",
+  "img/planches/busardcendre.webp",
+  "img/planches/buse.webp",
   "img/planches/cheveche.webp",
   "img/planches/crecerelle.webp",
   "img/planches/effraie.webp",
+  "img/planches/epervier.webp",
   "img/planches/hulotte.webp",
+  "img/planches/milan.webp",
+  "img/planches/pelerin.webp",
+  "img/vignettes/busardcendre.webp",
+  "img/vignettes/buse.webp",
   "img/vignettes/cheveche.webp",
   "img/vignettes/crecerelle.webp",
   "img/vignettes/effraie.webp",
+  "img/vignettes/epervier.webp",
   "img/vignettes/hulotte.webp",
+  "img/vignettes/milan.webp",
+  "img/vignettes/pelerin.webp",
   "audio/voix/a-cote-de-2.mp3",
   "audio/voix/a-cote-de.mp3",
   "audio/voix/apres.mp3",

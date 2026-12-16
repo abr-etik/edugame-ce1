@@ -91,7 +91,7 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 - Toucher un mot juste : il tremble, sans pénalité d'œufs ; au 2e essai, ou après 14 s, les mots faux se soulignent.
 - Toucher le mot faux : 3 ou 4 bulles (la bonne écriture, la fausse affichée, d'autres fautes). Juste : œuf, comme en « Mot à mot ». Faux : la bonne écriture s'allume puis se pose.
 - Phrase terminée : la voix la relit. Même horloge (1 min 30), même nid, même répétition espacée.
-- Ouverture : automatique, une partie sur deux dès que 8 mots des listes cochées sont « connus » ; le parent peut forcer un jeu dans les réglages.
+- Ouverture : automatique, la 2e partie du jour dès que 8 mots des listes cochées ont été vus (avant : « connus », ce qui demandait plusieurs jours) ; le parent peut forcer un jeu dans les réglages.
 
 ## Règles du mode « Ce qu'on n'entend pas »
 
@@ -107,3 +107,10 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 1. Observer l'enfant jouer, exporter le journal, régler vitesse et pièges.
 2. Mode 1, puis mode 3, et leur enchaînement selon la progression.
 3. Illustrations exactes par espèce dans la collection.
+
+## Ajustements (décembre 2026)
+
+- Espace parent : la barrière est un clavier numérique (taper le résultat de la multiplication), et un bouton « Retour à l'accueil » est placé en bas de page, sous « Tout effacer ».
+- Accueil : « N mots à revoir » est retiré (l'enfant ne peut rien en faire, le jeu ramène ces mots tout seul).
+- Stades expliqués dans l'espace parent : un cran par jour au plus ; connu = réussi 2 jours différents ; maîtrisé = 4 jours, sans hésiter.
+- Nouvelles planches : épervier, faucon pèlerin, buse variable, milan royal, busard cendré (le moyen-duc n'a pas de planche de Gould sur Wikimedia).
