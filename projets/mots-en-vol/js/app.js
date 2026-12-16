@@ -4,6 +4,7 @@ import * as memoire from "./memoire.js";
 import { lire, ecrire, effacer, toutesLesCles, jour } from "./stockage.js";
 import { Partie } from "./partie.js";
 import { Chasse } from "./chasse.js";
+import { Fins } from "./fins.js";
 import { RAPACES, TERRITOIRES, RARETES, OFFERT, parId, prix, planche, vignette, territoire } from "./rapaces.js";
 import { oeufSVG, plumeSVG, nidSVG, silhouette, iconeSon, ICONE_ENGRENAGE } from "./graphismes.js";
 
@@ -66,17 +67,21 @@ function accueil() {
   $("#compagnon-fait").textContent = k.fait;
   const reprise = lire("partie", null), reste = partiesRestantes(), b = $("#btn-jouer");
   if (reprise) { $("#btn-jouer-txt").textContent = "Continuer"; $("#btn-jouer-sous").textContent = "ta partie t'attend"; b.disabled = false; }
-  else if (reste > 0) { $("#btn-jouer-txt").textContent = "Jouer"; $("#btn-jouer-sous").textContent = modeDuJeu() === "chasse" ? "chasse aux fautes" : texteParties(reste); b.disabled = false; }
+  else if (reste > 0) { $("#btn-jouer-txt").textContent = "Jouer"; $("#btn-jouer-sous").textContent = modeDuJeu() === "mots" ? texteParties(reste) : NOMS_JEUX[modeDuJeu()].toLowerCase(); b.disabled = false; }
   else { $("#btn-jouer-txt").textContent = "À demain !"; $("#btn-jouer-sous").textContent = "tes rapaces se reposent"; b.disabled = true; }
 }
 
-// Jeu de la prochaine partie. Automatique : « Mot à mot » d'abord ; la chasse aux fautes, une partie
-// sur deux, dès que 8 mots des listes cochées sont connus (le parent peut forcer l'un ou l'autre).
+// Jeu de la prochaine partie. Automatique : « Mot à mot » d'abord ; une partie sur deux, dès que
+// 8 mots des listes cochées sont connus, la chasse aux fautes ou « Ce qu'on n'entend pas » (un jour l'un,
+// un jour l'autre). Le parent peut forcer un jeu.
 const SEUIL_CHASSE = 8;
+const JEUX = { mots: Partie, chasse: Chasse, fins: Fins };
+const NOMS_JEUX = { mots: "Mot à mot", chasse: "Chasse aux fautes", fins: "Ce qu'on n'entend pas" };
 function modeDuJeu() {
-  if (profil.mode === "mots" || profil.mode === "chasse") return profil.mode;
+  if (JEUX[profil.mode]) return profil.mode;
   const connus = donnees.mots.filter(m => profil.listes.includes(m.liste) && ["connu", "maitrise"].includes(memoire.stade(m.id))).length;
-  return connus >= SEUIL_CHASSE && partiesDuJour().n % 2 === 1 ? "chasse" : "mots";
+  if (connus < SEUIL_CHASSE || partiesDuJour().n % 2 === 0) return "mots";
+  return jour() % 2 ? "chasse" : "fins";
 }
 
 function jouer() {
@@ -89,8 +94,8 @@ function jouer() {
   }
   montrer("jeu");
   son.musique(true);
-  partie = new (mode === "chasse" ? Chasse : Partie)(donnees.mots, {
-    listes: listes(), phrases: donnees.phrases,
+  partie = new JEUX[mode](donnees.mots, {
+    listes: listes(), phrases: donnees.phrases, fins: donnees.fins, familles: donnees.familles,
     niveau: Math.max(0, profil.niveau - .1),   // échauffement : un cran en dessous
     compagnon: vignette(parId[profil.compagnon]),
     fond: planche(parId[profil.compagnon]),
@@ -103,8 +108,8 @@ function essayer(mode) {
   son.deverrouiller();
   montrer("jeu");
   son.musique(true);
-  partie = new (mode === "chasse" ? Chasse : Partie)(donnees.mots, {
-    listes: listes(), phrases: donnees.phrases, niveau: profil.niveau, essai: true,
+  partie = new JEUX[mode](donnees.mots, {
+    listes: listes(), phrases: donnees.phrases, fins: donnees.fins, familles: donnees.familles, niveau: profil.niveau, essai: true,
     compagnon: vignette(parId[profil.compagnon]), fond: planche(parId[profil.compagnon]),
     surFin: () => { partie = null; son.musique(false); espaceParent(); },
   });
@@ -346,13 +351,14 @@ function espaceParent() {
     <p class="legende"><span class="st-jamais">pas vu</span><span class="st-encours">en cours</span><span class="st-connu">connu</span><span class="st-maitrise">maîtrisé</span></p>
     <div id="p-listes">${blocListes}</div></div>
   <div class="bloc"><h3>Jeu</h3>
-    <p>Automatique : « Mot à mot » ; la chasse aux fautes s'ajoute une partie sur deux dès que ${SEUIL_CHASSE} mots sont connus.</p>
+    <p>Automatique : « Mot à mot » ; une partie sur deux, dès que ${SEUIL_CHASSE} mots sont connus, « Chasse aux fautes » ou « Ce qu'on n'entend pas » (en alternance selon le jour).</p>
     <div class="ligne"><select id="p-mode">
       <option value="auto" ${profil.mode === "auto" ? "selected" : ""}>Automatique</option>
       <option value="mots" ${profil.mode === "mots" ? "selected" : ""}>Toujours « Mot à mot »</option>
-      <option value="chasse" ${profil.mode === "chasse" ? "selected" : ""}>Toujours « Chasse aux fautes »</option></select></div>
+      <option value="chasse" ${profil.mode === "chasse" ? "selected" : ""}>Toujours « Chasse aux fautes »</option>
+      <option value="fins" ${profil.mode === "fins" ? "selected" : ""}>Toujours « Ce qu'on n'entend pas »</option></select></div>
     <p>Essayer un jeu (rien n'est compté : ni progrès, ni œufs, ni parties du jour) :</p>
-    <div class="ligne"><button class="btn-p" id="p-essai-mots">Mot à mot</button><button class="btn-p" id="p-essai-chasse">Chasse aux fautes</button></div></div>
+    <div class="ligne"><button class="btn-p" id="p-essai-mots">Mot à mot</button><button class="btn-p" id="p-essai-chasse">Chasse aux fautes</button><button class="btn-p" id="p-essai-fins">Ce qu'on n'entend pas</button></div></div>
   <div class="bloc"><h3>Prénom</h3>
     <div class="ligne"><input type="text" id="p-prenom" value="${profil.prenom.replace(/"/g, "")}" maxlength="20" placeholder="(facultatif)"><button class="btn-p" id="p-prenom-ok">Enregistrer</button></div></div>
   <div class="bloc"><h3>Aujourd'hui</h3>
@@ -384,6 +390,7 @@ function espaceParent() {
   };
   $("#p-essai-mots").onclick = () => essayer("mots");
   $("#p-essai-chasse").onclick = () => essayer("chasse");
+  $("#p-essai-fins").onclick = () => essayer("fins");
   $("#p-mode").onchange = e => { profil.mode = e.target.value; sauverProfil(); };
   $("#p-prenom-ok").onclick = () => { profil.prenom = $("#p-prenom").value.trim(); sauverProfil(); $("#p-prenom-ok").textContent = "Enregistré ✓"; };
   $("#p-bonus").onclick = () => { partiesDuJour().bonus++; sauverProfil(); espaceParent(); };

@@ -15,7 +15,8 @@ voix = PiperVoice.load(modele)
 conf = SynthesisConfig(length_scale=1.1)
 donnees = json.loads((ICI / "data" / "mots.json").read_text())
 # Les mots (dits dans leur petite phrase) et les phrases de la chasse aux fautes.
-mots = donnees["mots"] + [dict(id=p["id"], dit=p["texte"].rstrip(".")) for p in donnees.get("phrases", [])]
+mots = donnees["mots"] + [dict(id=p["id"], dit=p["texte"].rstrip(".")) for p in donnees.get("phrases", []) + donnees.get("fins", [])]
+mots += [dict(id="fa-" + i, dit=f) for f, i in donnees.get("familles", {}).items()]   # mots de la famille (indices)
 dossier = ICI / "audio" / "voix"
 dossier.mkdir(parents=True, exist_ok=True)
 n = 0

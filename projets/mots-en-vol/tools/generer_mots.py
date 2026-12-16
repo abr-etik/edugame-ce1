@@ -610,6 +610,65 @@ def phrases(mots):
     return res
 
 
+# Leurres des fins de mots : la bonne fin et 3 autres, dans l'ordre de plausibilité.
+LEURRES_FIN = {
+    "s": ["x", "nt", ""], "x": ["s", "nt", ""], "nt": ["s", "", "x"], "": ["s", "nt", "x"],
+    "e": ["", "s", "es"], "es": ["e", "s", ""], "ons": ["ont", "ent", "e"],
+    "t": ["d", "s", ""], "d": ["t", "s", ""], "p": ["t", "d", ""], "c": ["t", "d", ""],
+}
+
+
+def fins(mots):
+    """Phrases du mode « Ce qu'on n'entend pas » (tools/fins.txt)."""
+    par_cible = {}
+    for m in mots:
+        par_cible.setdefault(m["cible"].lower(), m)
+    res, familles = [], {}
+    for ligne in (ICI / "tools" / "fins.txt").read_text().splitlines():
+        ligne = ligne.strip()
+        if not ligne or ligne.startswith("#"):
+            continue
+        # les espaces dans les accolades ne coupent pas les mots
+        protege = re.sub(r"\{[^}]*\}", lambda x: x.group(0).replace(" ", "\u0001"), ligne)
+        jetons, texte = [], []
+        for brut in protege.split():
+            m = re.match(r"^(.*?)\{([^}]*)\}(.*)$", brut)
+            if not m:
+                jetons.append(dict(t=brut)); texte.append(brut); continue
+            base, code, apres = m.group(1), m.group(2).replace("\u0001", " "), m.group(3)
+            if "#" in code:
+                fin, fam = code.split("#")
+                trou = dict(t=base, fin=fin, famille=fam)
+                familles[fam] = ident(fam)
+            else:
+                fin, reste = code.split("@")
+                cmd, aide = reste.split(":")
+                trou = dict(t=base, fin=fin, cmd=cmd, aide=aide)
+            trou["choix"] = [fin] + LEURRES_FIN[fin]
+            mot = par_cible.get((base + fin).lower())
+            if mot:
+                trou["mot"] = mot["id"]
+            jetons.append(trou)
+            if apres:
+                jetons.append(dict(t=apres, colle=True))
+            texte.append(base + fin + apres)
+        # repère les mots qui commandent (la première suite de jetons qui les écrit, avant le trou)
+        for i, j in enumerate(jetons):
+            if "cmd" not in j:
+                continue
+            cible = j["cmd"].split()
+            mots_vus = [(k, (x["t"] + x.get("fin", ""))) for k, x in enumerate(jetons[:i])]
+            for a in range(len(mots_vus)):
+                if [w for _, w in mots_vus[a:a + len(cible)]] == cible:
+                    j["cmdI"] = [k for k, _ in mots_vus[a:a + len(cible)]]
+                    break
+            assert "cmdI" in j, (ligne, j["cmd"])
+        listes = [par_cible[(j["t"] + j["fin"]).lower()]["liste"] for j in jetons if "fin" in j and (j["t"] + j["fin"]).lower() in par_cible]
+        res.append(dict(id=f"fi-{len(res) + 1:03d}", texte=" ".join(texte).replace(" .", ".").replace(" ,", ","),
+                        liste=max(listes) if listes else 1, jetons=jetons))
+    return res, familles
+
+
 def maj(t):
     return t[:1].upper() + t[1:]
 
@@ -676,8 +735,10 @@ def main():
     SORTIE.parent.mkdir(parents=True, exist_ok=True)
     titres = {l["numero"]: l["titre"] for l in src["listes"]}
     ph = phrases(mots)
-    SORTIE.write_text(json.dumps(dict(source=src["source"], titres=titres, mots=mots, phrases=ph), ensure_ascii=False, indent=1))
-    print(len(mots), "mots,", len(ph), "phrases ->", SORTIE)
+    fi, familles = fins(mots)
+    SORTIE.write_text(json.dumps(dict(source=src["source"], titres=titres, mots=mots, phrases=ph, fins=fi,
+                                      familles=familles), ensure_ascii=False, indent=1))
+    print(len(mots), "mots,", len(ph), "phrases,", len(fi), "phrases à fins ->", SORTIE)
 
 
 if __name__ == "__main__":

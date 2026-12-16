@@ -307,3 +307,15 @@ img { -webkit-user-drag: none; }
   .compagnon-texte h3 { font-size: 17px; }
   .compagnon-texte p { font-size: 13px; }
 }
+
+/* --- Ce qu'on n'entend pas --- */
+.fin-trou { display: inline-block; width: 1.1em; height: 1em; border: 2.5px dashed #5a56a8; border-radius: 7px; margin-left: 2px; vertical-align: -.1em; }
+.mc.choisi .fin-trou { border-color: #ff9a1f; background: #fff3d6; }
+.fin-ok { color: var(--juste); }
+.mc.cmd { background: #dcecff; box-shadow: 0 0 0 3px #dcecff; }
+.aide-fin:empty { display: none; }
+.aide-fin { margin-top: 6px; }
+.indice-fam { display: inline-flex; align-items: center; flex-wrap: wrap; justify-content: center; gap: 4px 10px; background: #eef7e8; border-radius: 16px; padding: 6px 14px; font-size: 15px; color: #3d6b2d; animation: entre .35s; }
+.indice-fam .ecriture { font-family: "Ecriture attachee"; font-size: 24px; color: var(--texte); -webkit-text-stroke: .5px currentColor; }
+.indice-fam.bleu { background: #e6f0fc; color: #2f5f96; }
+.indice-fam .cmd { background: #dcecff; border-radius: 8px; padding: 0 6px; }

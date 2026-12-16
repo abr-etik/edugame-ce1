@@ -15062,5 +15062,2219 @@
     }
    ]
   }
- ]
+ ],
+ "fins": [
+  {
+   "id": "fi-001",
+   "texte": "Les élèves regardent le cadeau.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Les"
+    },
+    {
+     "t": "élève",
+     "fin": "s",
+     "cmd": "Les",
+     "aide": "plusieurs",
+     "choix": [
+      "s",
+      "x",
+      "nt",
+      ""
+     ],
+     "cmdI": [
+      0
+     ]
+    },
+    {
+     "t": "regarde",
+     "fin": "nt",
+     "cmd": "Les élèves",
+     "aide": "ils",
+     "choix": [
+      "nt",
+      "s",
+      "",
+      "x"
+     ],
+     "cmdI": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "le"
+    },
+    {
+     "t": "cadeau."
+    }
+   ]
+  },
+  {
+   "id": "fi-002",
+   "texte": "Mes copains arrivent dans la cour.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Mes"
+    },
+    {
+     "t": "copain",
+     "fin": "s",
+     "cmd": "Mes",
+     "aide": "plusieurs",
+     "choix": [
+      "s",
+      "x",
+      "nt",
+      ""
+     ],
+     "cmdI": [
+      0
+     ]
+    },
+    {
+     "t": "arrive",
+     "fin": "nt",
+     "cmd": "Mes copains",
+     "aide": "ils",
+     "choix": [
+      "nt",
+      "s",
+      "",
+      "x"
+     ],
+     "cmdI": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "dans"
+    },
+    {
+     "t": "la"
+    },
+    {
+     "t": "cour."
+    }
+   ]
+  },
+  {
+   "id": "fi-003",
+   "texte": "Les parents proposent une vente.",
+   "liste": 9,
+   "jetons": [
+    {
+     "t": "Les"
+    },
+    {
+     "t": "parent",
+     "fin": "s",
+     "cmd": "Les",
+     "aide": "plusieurs",
+     "choix": [
+      "s",
+      "x",
+      "nt",
+      ""
+     ],
+     "mot": "les-parents",
+     "cmdI": [
+      0
+     ]
+    },
+    {
+     "t": "propose",
+     "fin": "nt",
+     "cmd": "Les parents",
+     "aide": "ils",
+     "choix": [
+      "nt",
+      "s",
+      "",
+      "x"
+     ],
+     "cmdI": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "une"
+    },
+    {
+     "t": "vente."
+    }
+   ]
+  },
+  {
+   "id": "fi-004",
+   "texte": "Ils pédalent très vite.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Ils"
+    },
+    {
+     "t": "pédale",
+     "fin": "nt",
+     "cmd": "Ils",
+     "aide": "plusieurs",
+     "choix": [
+      "nt",
+      "s",
+      "",
+      "x"
+     ],
+     "cmdI": [
+      0
+     ]
+    },
+    {
+     "t": "très"
+    },
+    {
+     "t": "vite."
+    }
+   ]
+  },
+  {
+   "id": "fi-005",
+   "texte": "Elles regardent un film drôle.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Elles"
+    },
+    {
+     "t": "regarde",
+     "fin": "nt",
+     "cmd": "Elles",
+     "aide": "plusieurs",
+     "choix": [
+      "nt",
+      "s",
+      "",
+      "x"
+     ],
+     "cmdI": [
+      0
+     ]
+    },
+    {
+     "t": "un"
+    },
+    {
+     "t": "film"
+    },
+    {
+     "t": "drôle."
+    }
+   ]
+  },
+  {
+   "id": "fi-006",
+   "texte": "Les élèves présentent un exposé.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Les"
+    },
+    {
+     "t": "élèves"
+    },
+    {
+     "t": "présente",
+     "fin": "nt",
+     "cmd": "Les élèves",
+     "aide": "ils",
+     "choix": [
+      "nt",
+      "s",
+      "",
+      "x"
+     ],
+     "cmdI": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "un"
+    },
+    {
+     "t": "exposé."
+    }
+   ]
+  },
+  {
+   "id": "fi-007",
+   "texte": "Mon copain regarde le tableau.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Mon"
+    },
+    {
+     "t": "copain"
+    },
+    {
+     "t": "regarde",
+     "fin": "",
+     "cmd": "Mon copain",
+     "aide": "il",
+     "choix": [
+      "",
+      "s",
+      "nt",
+      "x"
+     ],
+     "cmdI": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "le"
+    },
+    {
+     "t": "tableau."
+    }
+   ]
+  },
+  {
+   "id": "fi-008",
+   "texte": "La maitresse explique la grammaire.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "La"
+    },
+    {
+     "t": "maitresse"
+    },
+    {
+     "t": "explique",
+     "fin": "",
+     "cmd": "La maitresse",
+     "aide": "elle",
+     "choix": [
+      "",
+      "s",
+      "nt",
+      "x"
+     ],
+     "cmdI": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "la"
+    },
+    {
+     "t": "grammaire."
+    }
+   ]
+  },
+  {
+   "id": "fi-009",
+   "texte": "Les cadeaux sont dans la classe.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Les"
+    },
+    {
+     "t": "cadeau",
+     "fin": "x",
+     "cmd": "Les",
+     "aide": "plusieurs",
+     "choix": [
+      "x",
+      "s",
+      "nt",
+      ""
+     ],
+     "cmdI": [
+      0
+     ]
+    },
+    {
+     "t": "sont"
+    },
+    {
+     "t": "dans"
+    },
+    {
+     "t": "la"
+    },
+    {
+     "t": "classe."
+    }
+   ]
+  },
+  {
+   "id": "fi-010",
+   "texte": "Les châteaux sont très grands.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Les"
+    },
+    {
+     "t": "château",
+     "fin": "x",
+     "cmd": "Les",
+     "aide": "plusieurs",
+     "choix": [
+      "x",
+      "s",
+      "nt",
+      ""
+     ],
+     "cmdI": [
+      0
+     ]
+    },
+    {
+     "t": "sont"
+    },
+    {
+     "t": "très"
+    },
+    {
+     "t": "grands."
+    }
+   ]
+  },
+  {
+   "id": "fi-011",
+   "texte": "Les chapeaux sont trop grands.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Les"
+    },
+    {
+     "t": "chapeau",
+     "fin": "x",
+     "cmd": "Les",
+     "aide": "plusieurs",
+     "choix": [
+      "x",
+      "s",
+      "nt",
+      ""
+     ],
+     "cmdI": [
+      0
+     ]
+    },
+    {
+     "t": "sont"
+    },
+    {
+     "t": "trop"
+    },
+    {
+     "t": "grand",
+     "fin": "s",
+     "cmd": "Les chapeaux",
+     "aide": "plusieurs",
+     "choix": [
+      "s",
+      "x",
+      "nt",
+      ""
+     ],
+     "cmdI": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "fi-012",
+   "texte": "Deux animaux dorment à la ferme.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Deux"
+    },
+    {
+     "t": "animau",
+     "fin": "x",
+     "cmd": "Deux",
+     "aide": "plusieurs",
+     "choix": [
+      "x",
+      "s",
+      "nt",
+      ""
+     ],
+     "cmdI": [
+      0
+     ]
+    },
+    {
+     "t": "dorment"
+    },
+    {
+     "t": "à"
+    },
+    {
+     "t": "la"
+    },
+    {
+     "t": "ferme."
+    }
+   ]
+  },
+  {
+   "id": "fi-013",
+   "texte": "Trois oiseaux chantent dehors.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Trois"
+    },
+    {
+     "t": "oiseau",
+     "fin": "x",
+     "cmd": "Trois",
+     "aide": "plusieurs",
+     "choix": [
+      "x",
+      "s",
+      "nt",
+      ""
+     ],
+     "cmdI": [
+      0
+     ]
+    },
+    {
+     "t": "chantent"
+    },
+    {
+     "t": "dehors."
+    }
+   ]
+  },
+  {
+   "id": "fi-014",
+   "texte": "Les journaux parlent du parc.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Les"
+    },
+    {
+     "t": "journau",
+     "fin": "x",
+     "cmd": "Les",
+     "aide": "plusieurs",
+     "choix": [
+      "x",
+      "s",
+      "nt",
+      ""
+     ],
+     "cmdI": [
+      0
+     ]
+    },
+    {
+     "t": "parlent"
+    },
+    {
+     "t": "du"
+    },
+    {
+     "t": "parc."
+    }
+   ]
+  },
+  {
+   "id": "fi-015",
+   "texte": "Les chevaux mangent dans le pré.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Les"
+    },
+    {
+     "t": "chevau",
+     "fin": "x",
+     "cmd": "Les",
+     "aide": "plusieurs",
+     "choix": [
+      "x",
+      "s",
+      "nt",
+      ""
+     ],
+     "cmdI": [
+      0
+     ]
+    },
+    {
+     "t": "mangent"
+    },
+    {
+     "t": "dans"
+    },
+    {
+     "t": "le"
+    },
+    {
+     "t": "pré."
+    }
+   ]
+  },
+  {
+   "id": "fi-016",
+   "texte": "Une étoile filante brille dans le ciel.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Une"
+    },
+    {
+     "t": "étoile"
+    },
+    {
+     "t": "filant",
+     "fin": "e",
+     "cmd": "Une étoile",
+     "aide": "féminin",
+     "choix": [
+      "e",
+      "",
+      "s",
+      "es"
+     ],
+     "cmdI": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "brille"
+    },
+    {
+     "t": "dans"
+    },
+    {
+     "t": "le"
+    },
+    {
+     "t": "ciel."
+    }
+   ]
+  },
+  {
+   "id": "fi-017",
+   "texte": "La soupe est chaude.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "La"
+    },
+    {
+     "t": "soupe"
+    },
+    {
+     "t": "est"
+    },
+    {
+     "t": "chaud",
+     "fin": "e",
+     "cmd": "La soupe",
+     "aide": "féminin",
+     "choix": [
+      "e",
+      "",
+      "s",
+      "es"
+     ],
+     "cmdI": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "fi-018",
+   "texte": "Ma sœur est gourmande.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Ma"
+    },
+    {
+     "t": "sœur"
+    },
+    {
+     "t": "est"
+    },
+    {
+     "t": "gourmand",
+     "fin": "e",
+     "cmd": "Ma sœur",
+     "aide": "féminin",
+     "choix": [
+      "e",
+      "",
+      "s",
+      "es"
+     ],
+     "cmdI": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "fi-019",
+   "texte": "Les chiens sont gentils.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Les"
+    },
+    {
+     "t": "chiens"
+    },
+    {
+     "t": "sont"
+    },
+    {
+     "t": "gentil",
+     "fin": "s",
+     "cmd": "Les chiens",
+     "aide": "plusieurs",
+     "choix": [
+      "s",
+      "x",
+      "nt",
+      ""
+     ],
+     "cmdI": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "fi-020",
+   "texte": "Mes chaussettes sont vertes.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Mes"
+    },
+    {
+     "t": "chaussettes"
+    },
+    {
+     "t": "sont"
+    },
+    {
+     "t": "vert",
+     "fin": "es",
+     "cmd": "Mes chaussettes",
+     "aide": "féminin et plusieurs",
+     "choix": [
+      "es",
+      "e",
+      "s",
+      ""
+     ],
+     "cmdI": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "fi-021",
+   "texte": "Les élèves écoutent et dessinent.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Les"
+    },
+    {
+     "t": "élèves"
+    },
+    {
+     "t": "écoute",
+     "fin": "nt",
+     "cmd": "Les élèves",
+     "aide": "ils",
+     "choix": [
+      "nt",
+      "s",
+      "",
+      "x"
+     ],
+     "cmdI": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "et"
+    },
+    {
+     "t": "dessine",
+     "fin": "nt",
+     "cmd": "Les élèves",
+     "aide": "ils",
+     "choix": [
+      "nt",
+      "s",
+      "",
+      "x"
+     ],
+     "cmdI": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "fi-022",
+   "texte": "Tao et Lila jouent au parc.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Tao"
+    },
+    {
+     "t": "et"
+    },
+    {
+     "t": "Lila"
+    },
+    {
+     "t": "joue",
+     "fin": "nt",
+     "cmd": "Tao et Lila",
+     "aide": "ils",
+     "choix": [
+      "nt",
+      "s",
+      "",
+      "x"
+     ],
+     "cmdI": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "t": "au"
+    },
+    {
+     "t": "parc."
+    }
+   ]
+  },
+  {
+   "id": "fi-023",
+   "texte": "Le chat et le chien mangent ensemble.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Le"
+    },
+    {
+     "t": "chat"
+    },
+    {
+     "t": "et"
+    },
+    {
+     "t": "le"
+    },
+    {
+     "t": "chien"
+    },
+    {
+     "t": "mange",
+     "fin": "nt",
+     "cmd": "Le chat et le chien",
+     "aide": "ils",
+     "choix": [
+      "nt",
+      "s",
+      "",
+      "x"
+     ],
+     "cmdI": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "t": "ensemble."
+    }
+   ]
+  },
+  {
+   "id": "fi-024",
+   "texte": "Les enfants du voisin cherchent une balle.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Les"
+    },
+    {
+     "t": "enfants"
+    },
+    {
+     "t": "du"
+    },
+    {
+     "t": "voisin"
+    },
+    {
+     "t": "cherche",
+     "fin": "nt",
+     "cmd": "Les enfants",
+     "aide": "ils",
+     "choix": [
+      "nt",
+      "s",
+      "",
+      "x"
+     ],
+     "cmdI": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "une"
+    },
+    {
+     "t": "balle."
+    }
+   ]
+  },
+  {
+   "id": "fi-025",
+   "texte": "Il mange une glace.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Il"
+    },
+    {
+     "t": "mange",
+     "fin": "",
+     "cmd": "Il",
+     "aide": "un seul",
+     "choix": [
+      "",
+      "s",
+      "nt",
+      "x"
+     ],
+     "cmdI": [
+      0
+     ]
+    },
+    {
+     "t": "une"
+    },
+    {
+     "t": "glace."
+    }
+   ]
+  },
+  {
+   "id": "fi-026",
+   "texte": "Les abeilles volent sur les fleurs.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Les"
+    },
+    {
+     "t": "abeille",
+     "fin": "s",
+     "cmd": "Les",
+     "aide": "plusieurs",
+     "choix": [
+      "s",
+      "x",
+      "nt",
+      ""
+     ],
+     "cmdI": [
+      0
+     ]
+    },
+    {
+     "t": "vole",
+     "fin": "nt",
+     "cmd": "Les abeilles",
+     "aide": "elles",
+     "choix": [
+      "nt",
+      "s",
+      "",
+      "x"
+     ],
+     "cmdI": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "sur"
+    },
+    {
+     "t": "les"
+    },
+    {
+     "t": "fleurs."
+    }
+   ]
+  },
+  {
+   "id": "fi-027",
+   "texte": "Des feuilles tombent de l'arbre.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Des"
+    },
+    {
+     "t": "feuille",
+     "fin": "s",
+     "cmd": "Des",
+     "aide": "plusieurs",
+     "choix": [
+      "s",
+      "x",
+      "nt",
+      ""
+     ],
+     "cmdI": [
+      0
+     ]
+    },
+    {
+     "t": "tombent"
+    },
+    {
+     "t": "de"
+    },
+    {
+     "t": "l'arbre."
+    }
+   ]
+  },
+  {
+   "id": "fi-028",
+   "texte": "Les jeux sont amusants.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Les"
+    },
+    {
+     "t": "jeu",
+     "fin": "x",
+     "cmd": "Les",
+     "aide": "plusieurs",
+     "choix": [
+      "x",
+      "s",
+      "nt",
+      ""
+     ],
+     "cmdI": [
+      0
+     ]
+    },
+    {
+     "t": "sont"
+    },
+    {
+     "t": "amusants."
+    }
+   ]
+  },
+  {
+   "id": "fi-029",
+   "texte": "Nous préparons un petit déjeuner.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Nous"
+    },
+    {
+     "t": "prépar",
+     "fin": "ons",
+     "cmd": "Nous",
+     "aide": "nous",
+     "choix": [
+      "ons",
+      "ont",
+      "ent",
+      "e"
+     ],
+     "cmdI": [
+      0
+     ]
+    },
+    {
+     "t": "un"
+    },
+    {
+     "t": "petit"
+    },
+    {
+     "t": "déjeuner."
+    }
+   ]
+  },
+  {
+   "id": "fi-030",
+   "texte": "Nous regardons les étoiles.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Nous"
+    },
+    {
+     "t": "regard",
+     "fin": "ons",
+     "cmd": "Nous",
+     "aide": "nous",
+     "choix": [
+      "ons",
+      "ont",
+      "ent",
+      "e"
+     ],
+     "cmdI": [
+      0
+     ]
+    },
+    {
+     "t": "les"
+    },
+    {
+     "t": "étoiles."
+    }
+   ]
+  },
+  {
+   "id": "fi-031",
+   "texte": "Les vaches mangent de l'herbe.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Les"
+    },
+    {
+     "t": "vaches"
+    },
+    {
+     "t": "mange",
+     "fin": "nt",
+     "cmd": "Les vaches",
+     "aide": "elles",
+     "choix": [
+      "nt",
+      "s",
+      "",
+      "x"
+     ],
+     "cmdI": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": "de"
+    },
+    {
+     "t": "l'herbe."
+    }
+   ]
+  },
+  {
+   "id": "fi-032",
+   "texte": "Ma copine est contente.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Ma"
+    },
+    {
+     "t": "copine"
+    },
+    {
+     "t": "est"
+    },
+    {
+     "t": "content",
+     "fin": "e",
+     "cmd": "Ma copine",
+     "aide": "féminin",
+     "choix": [
+      "e",
+      "",
+      "s",
+      "es"
+     ],
+     "cmdI": [
+      0,
+      1
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "fi-033",
+   "texte": "Un petit chat dort au soleil.",
+   "liste": 3,
+   "jetons": [
+    {
+     "t": "Un"
+    },
+    {
+     "t": "peti",
+     "fin": "t",
+     "famille": "petite",
+     "choix": [
+      "t",
+      "d",
+      "s",
+      ""
+     ],
+     "mot": "un-petit-chat"
+    },
+    {
+     "t": "chat"
+    },
+    {
+     "t": "dort"
+    },
+    {
+     "t": "au"
+    },
+    {
+     "t": "soleil."
+    }
+   ]
+  },
+  {
+   "id": "fi-034",
+   "texte": "Un grand arbre pousse dans le jardin.",
+   "liste": 3,
+   "jetons": [
+    {
+     "t": "Un"
+    },
+    {
+     "t": "gran",
+     "fin": "d",
+     "famille": "grande",
+     "choix": [
+      "d",
+      "t",
+      "s",
+      ""
+     ],
+     "mot": "un-grand-arbre"
+    },
+    {
+     "t": "arbre"
+    },
+    {
+     "t": "pousse"
+    },
+    {
+     "t": "dans"
+    },
+    {
+     "t": "le"
+    },
+    {
+     "t": "jardin."
+    }
+   ]
+  },
+  {
+   "id": "fi-035",
+   "texte": "Mon chat est gourmand.",
+   "liste": 24,
+   "jetons": [
+    {
+     "t": "Mon"
+    },
+    {
+     "t": "chat"
+    },
+    {
+     "t": "est"
+    },
+    {
+     "t": "gourman",
+     "fin": "d",
+     "famille": "gourmande",
+     "choix": [
+      "d",
+      "t",
+      "s",
+      ""
+     ],
+     "mot": "un-chat-gourmand"
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "fi-036",
+   "texte": "Il mange du chocolat.",
+   "liste": 11,
+   "jetons": [
+    {
+     "t": "Il"
+    },
+    {
+     "t": "mange"
+    },
+    {
+     "t": "du"
+    },
+    {
+     "t": "chocola",
+     "fin": "t",
+     "famille": "chocolatier",
+     "choix": [
+      "t",
+      "d",
+      "s",
+      ""
+     ],
+     "mot": "le-chocolat"
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "fi-037",
+   "texte": "Un gros chien aboie.",
+   "liste": 4,
+   "jetons": [
+    {
+     "t": "Un"
+    },
+    {
+     "t": "gro",
+     "fin": "s",
+     "famille": "grosse",
+     "choix": [
+      "s",
+      "x",
+      "nt",
+      ""
+     ],
+     "mot": "un-gros-chien"
+    },
+    {
+     "t": "chien"
+    },
+    {
+     "t": "aboie."
+    }
+   ]
+  },
+  {
+   "id": "fi-038",
+   "texte": "Il est content.",
+   "liste": 3,
+   "jetons": [
+    {
+     "t": "Il"
+    },
+    {
+     "t": "est"
+    },
+    {
+     "t": "conten",
+     "fin": "t",
+     "famille": "contente",
+     "choix": [
+      "t",
+      "d",
+      "s",
+      ""
+     ],
+     "mot": "il-est-content-2"
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "fi-039",
+   "texte": "Le chat dort sur le lit.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Le"
+    },
+    {
+     "t": "cha",
+     "fin": "t",
+     "famille": "chaton",
+     "choix": [
+      "t",
+      "d",
+      "s",
+      ""
+     ]
+    },
+    {
+     "t": "dort"
+    },
+    {
+     "t": "sur"
+    },
+    {
+     "t": "le"
+    },
+    {
+     "t": "lit."
+    }
+   ]
+  },
+  {
+   "id": "fi-040",
+   "texte": "Il fait chaud dehors.",
+   "liste": 26,
+   "jetons": [
+    {
+     "t": "Il"
+    },
+    {
+     "t": "fait"
+    },
+    {
+     "t": "chau",
+     "fin": "d",
+     "famille": "chaude",
+     "choix": [
+      "d",
+      "t",
+      "s",
+      ""
+     ],
+     "mot": "il-fait-chaud"
+    },
+    {
+     "t": "dehors."
+    }
+   ]
+  },
+  {
+   "id": "fi-041",
+   "texte": "Un arbre vert pousse au parc.",
+   "liste": 26,
+   "jetons": [
+    {
+     "t": "Un"
+    },
+    {
+     "t": "arbre"
+    },
+    {
+     "t": "ver",
+     "fin": "t",
+     "famille": "verte",
+     "choix": [
+      "t",
+      "d",
+      "s",
+      ""
+     ],
+     "mot": "un-arbre-vert"
+    },
+    {
+     "t": "pousse"
+    },
+    {
+     "t": "au"
+    },
+    {
+     "t": "parc."
+    }
+   ]
+  },
+  {
+   "id": "fi-042",
+   "texte": "Il y a un banc dans le parc.",
+   "liste": 15,
+   "jetons": [
+    {
+     "t": "Il"
+    },
+    {
+     "t": "y"
+    },
+    {
+     "t": "a"
+    },
+    {
+     "t": "un"
+    },
+    {
+     "t": "ban",
+     "fin": "c",
+     "famille": "banquette",
+     "choix": [
+      "c",
+      "t",
+      "d",
+      ""
+     ],
+     "mot": "un-banc"
+    },
+    {
+     "t": "dans"
+    },
+    {
+     "t": "le"
+    },
+    {
+     "t": "parc."
+    }
+   ]
+  },
+  {
+   "id": "fi-043",
+   "texte": "Son chat est blanc.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Son"
+    },
+    {
+     "t": "chat"
+    },
+    {
+     "t": "est"
+    },
+    {
+     "t": "blan",
+     "fin": "c",
+     "famille": "blanche",
+     "choix": [
+      "c",
+      "t",
+      "d",
+      ""
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "fi-044",
+   "texte": "Il fait froid en hiver.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Il"
+    },
+    {
+     "t": "fait"
+    },
+    {
+     "t": "froi",
+     "fin": "d",
+     "famille": "froide",
+     "choix": [
+      "d",
+      "t",
+      "s",
+      ""
+     ]
+    },
+    {
+     "t": "en"
+    },
+    {
+     "t": "hiver."
+    }
+   ]
+  },
+  {
+   "id": "fi-045",
+   "texte": "Le lait est frais.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Le"
+    },
+    {
+     "t": "lai",
+     "fin": "t",
+     "famille": "laitier",
+     "choix": [
+      "t",
+      "d",
+      "s",
+      ""
+     ]
+    },
+    {
+     "t": "est"
+    },
+    {
+     "t": "frais."
+    }
+   ]
+  },
+  {
+   "id": "fi-046",
+   "texte": "Le fond de la classe est calme.",
+   "liste": 6,
+   "jetons": [
+    {
+     "t": "Le"
+    },
+    {
+     "t": "fon",
+     "fin": "d",
+     "famille": "profonde",
+     "choix": [
+      "d",
+      "t",
+      "s",
+      ""
+     ],
+     "mot": "le-fond"
+    },
+    {
+     "t": "de"
+    },
+    {
+     "t": "la"
+    },
+    {
+     "t": "classe"
+    },
+    {
+     "t": "est"
+    },
+    {
+     "t": "calme."
+    }
+   ]
+  },
+  {
+   "id": "fi-047",
+   "texte": "Le départ du car est à huit heures.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Le"
+    },
+    {
+     "t": "dépar",
+     "fin": "t",
+     "famille": "partir",
+     "choix": [
+      "t",
+      "d",
+      "s",
+      ""
+     ]
+    },
+    {
+     "t": "du"
+    },
+    {
+     "t": "car"
+    },
+    {
+     "t": "est"
+    },
+    {
+     "t": "à"
+    },
+    {
+     "t": "huit"
+    },
+    {
+     "t": "heures."
+    }
+   ]
+  },
+  {
+   "id": "fi-048",
+   "texte": "Le cheval fait un grand saut.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Le"
+    },
+    {
+     "t": "cheval"
+    },
+    {
+     "t": "fait"
+    },
+    {
+     "t": "un"
+    },
+    {
+     "t": "grand"
+    },
+    {
+     "t": "sau",
+     "fin": "t",
+     "famille": "sauter",
+     "choix": [
+      "t",
+      "d",
+      "s",
+      ""
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "fi-049",
+   "texte": "Le cheval part au galop.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Le"
+    },
+    {
+     "t": "cheval"
+    },
+    {
+     "t": "part"
+    },
+    {
+     "t": "au"
+    },
+    {
+     "t": "galo",
+     "fin": "p",
+     "famille": "galoper",
+     "choix": [
+      "p",
+      "t",
+      "d",
+      ""
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "fi-050",
+   "texte": "Le cheval avance au trot.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Le"
+    },
+    {
+     "t": "cheval"
+    },
+    {
+     "t": "avance"
+    },
+    {
+     "t": "au"
+    },
+    {
+     "t": "tro",
+     "fin": "t",
+     "famille": "trotter",
+     "choix": [
+      "t",
+      "d",
+      "s",
+      ""
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "fi-051",
+   "texte": "Mon copain est bavard.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Mon"
+    },
+    {
+     "t": "copain"
+    },
+    {
+     "t": "est"
+    },
+    {
+     "t": "bavar",
+     "fin": "d",
+     "famille": "bavarde",
+     "choix": [
+      "d",
+      "t",
+      "s",
+      ""
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "fi-052",
+   "texte": "Un éléphant boit dans la rivière.",
+   "liste": 7,
+   "jetons": [
+    {
+     "t": "Un"
+    },
+    {
+     "t": "éléphan",
+     "fin": "t",
+     "famille": "éléphanteau",
+     "choix": [
+      "t",
+      "d",
+      "s",
+      ""
+     ],
+     "mot": "un-elephant"
+    },
+    {
+     "t": "boit"
+    },
+    {
+     "t": "dans"
+    },
+    {
+     "t": "la"
+    },
+    {
+     "t": "rivière."
+    }
+   ]
+  },
+  {
+   "id": "fi-053",
+   "texte": "Le chiot est méfiant.",
+   "liste": 20,
+   "jetons": [
+    {
+     "t": "Le"
+    },
+    {
+     "t": "chiot"
+    },
+    {
+     "t": "est"
+    },
+    {
+     "t": "méfian",
+     "fin": "t",
+     "famille": "méfiante",
+     "choix": [
+      "t",
+      "d",
+      "s",
+      ""
+     ],
+     "mot": "il-est-mefiant"
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "fi-054",
+   "texte": "Je marche au bord de l'eau.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Je"
+    },
+    {
+     "t": "marche"
+    },
+    {
+     "t": "au"
+    },
+    {
+     "t": "bor",
+     "fin": "d",
+     "famille": "border",
+     "choix": [
+      "d",
+      "t",
+      "s",
+      ""
+     ]
+    },
+    {
+     "t": "de"
+    },
+    {
+     "t": "l'eau."
+    }
+   ]
+  },
+  {
+   "id": "fi-055",
+   "texte": "Le marchand vend des fruits.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Le"
+    },
+    {
+     "t": "marchan",
+     "fin": "d",
+     "famille": "marchande",
+     "choix": [
+      "d",
+      "t",
+      "s",
+      ""
+     ]
+    },
+    {
+     "t": "vend"
+    },
+    {
+     "t": "des"
+    },
+    {
+     "t": "fruits."
+    }
+   ]
+  },
+  {
+   "id": "fi-056",
+   "texte": "Un oiseau est sur le toit.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Un"
+    },
+    {
+     "t": "oiseau"
+    },
+    {
+     "t": "est"
+    },
+    {
+     "t": "sur"
+    },
+    {
+     "t": "le"
+    },
+    {
+     "t": "toi",
+     "fin": "t",
+     "famille": "toiture",
+     "choix": [
+      "t",
+      "d",
+      "s",
+      ""
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "fi-057",
+   "texte": "Le chemin passe dans le bois.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Le"
+    },
+    {
+     "t": "chemin"
+    },
+    {
+     "t": "passe"
+    },
+    {
+     "t": "dans"
+    },
+    {
+     "t": "le"
+    },
+    {
+     "t": "boi",
+     "fin": "s",
+     "famille": "boisé",
+     "choix": [
+      "s",
+      "x",
+      "nt",
+      ""
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "fi-058",
+   "texte": "Il fait un grand pas.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Il"
+    },
+    {
+     "t": "fait"
+    },
+    {
+     "t": "un"
+    },
+    {
+     "t": "grand"
+    },
+    {
+     "t": "pa",
+     "fin": "s",
+     "famille": "passer",
+     "choix": [
+      "s",
+      "x",
+      "nt",
+      ""
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "fi-059",
+   "texte": "Le chat est gris.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Le"
+    },
+    {
+     "t": "chat"
+    },
+    {
+     "t": "est"
+    },
+    {
+     "t": "gri",
+     "fin": "s",
+     "famille": "grise",
+     "choix": [
+      "s",
+      "x",
+      "nt",
+      ""
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "fi-060",
+   "texte": "Le hibou a un regard perçant.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Le"
+    },
+    {
+     "t": "hibou"
+    },
+    {
+     "t": "a"
+    },
+    {
+     "t": "un"
+    },
+    {
+     "t": "regar",
+     "fin": "d",
+     "famille": "regarder",
+     "choix": [
+      "d",
+      "t",
+      "s",
+      ""
+     ]
+    },
+    {
+     "t": "perçant."
+    }
+   ]
+  },
+  {
+   "id": "fi-061",
+   "texte": "Un enfant joue dans la cour.",
+   "liste": 3,
+   "jetons": [
+    {
+     "t": "Un"
+    },
+    {
+     "t": "enfan",
+     "fin": "t",
+     "famille": "enfantin",
+     "choix": [
+      "t",
+      "d",
+      "s",
+      ""
+     ],
+     "mot": "un-enfant"
+    },
+    {
+     "t": "joue"
+    },
+    {
+     "t": "dans"
+    },
+    {
+     "t": "la"
+    },
+    {
+     "t": "cour."
+    }
+   ]
+  }
+ ],
+ "familles": {
+  "petite": "petite",
+  "grande": "grande",
+  "gourmande": "gourmande",
+  "chocolatier": "chocolatier",
+  "grosse": "grosse",
+  "contente": "contente",
+  "chaton": "chaton",
+  "chaude": "chaude",
+  "verte": "verte",
+  "banquette": "banquette",
+  "blanche": "blanche",
+  "froide": "froide",
+  "laitier": "laitier",
+  "profonde": "profonde",
+  "partir": "partir",
+  "sauter": "sauter",
+  "galoper": "galoper",
+  "trotter": "trotter",
+  "bavarde": "bavarde",
+  "éléphanteau": "elephanteau",
+  "méfiante": "mefiante",
+  "border": "border",
+  "marchande": "marchande",
+  "toiture": "toiture",
+  "boisé": "boise",
+  "passer": "passer",
+  "grise": "grise",
+  "regarder": "regarder",
+  "enfantin": "enfantin"
+ }
 }

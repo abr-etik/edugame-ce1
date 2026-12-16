@@ -1,0 +1,64 @@
+# Phrases du mode « Ce qu'on n'entend pas ». Une phrase par ligne, au plus 2 fins cachées.
+# Accord :        mot{fin@qui commande:indice}   (fin vide = « rien » ; l'indice suit la flèche)
+# Lettre muette : mot{fin#mot de la famille}
+Les élève{s@Les:plusieurs} regarde{nt@Les élèves:ils} le cadeau.
+Mes copain{s@Mes:plusieurs} arrive{nt@Mes copains:ils} dans la cour.
+Les parent{s@Les:plusieurs} propose{nt@Les parents:ils} une vente.
+Ils pédale{nt@Ils:plusieurs} très vite.
+Elles regarde{nt@Elles:plusieurs} un film drôle.
+Les élèves présente{nt@Les élèves:ils} un exposé.
+Mon copain regarde{@Mon copain:il} le tableau.
+La maitresse explique{@La maitresse:elle} la grammaire.
+Les cadeau{x@Les:plusieurs} sont dans la classe.
+Les château{x@Les:plusieurs} sont très grands.
+Les chapeau{x@Les:plusieurs} sont trop grand{s@Les chapeaux:plusieurs}.
+Deux animau{x@Deux:plusieurs} dorment à la ferme.
+Trois oiseau{x@Trois:plusieurs} chantent dehors.
+Les journau{x@Les:plusieurs} parlent du parc.
+Les chevau{x@Les:plusieurs} mangent dans le pré.
+Une étoile filant{e@Une étoile:féminin} brille dans le ciel.
+La soupe est chaud{e@La soupe:féminin}.
+Ma sœur est gourmand{e@Ma sœur:féminin}.
+Les chiens sont gentil{s@Les chiens:plusieurs}.
+Mes chaussettes sont vert{es@Mes chaussettes:féminin et plusieurs}.
+Les élèves écoute{nt@Les élèves:ils} et dessine{nt@Les élèves:ils}.
+Tao et Lila joue{nt@Tao et Lila:ils} au parc.
+Le chat et le chien mange{nt@Le chat et le chien:ils} ensemble.
+Les enfants du voisin cherche{nt@Les enfants:ils} une balle.
+Il mange{@Il:un seul} une glace.
+Les abeille{s@Les:plusieurs} vole{nt@Les abeilles:elles} sur les fleurs.
+Des feuille{s@Des:plusieurs} tombent de l'arbre.
+Les jeu{x@Les:plusieurs} sont amusants.
+Nous prépar{ons@Nous:nous} un petit déjeuner.
+Nous regard{ons@Nous:nous} les étoiles.
+Les vaches mange{nt@Les vaches:elles} de l'herbe.
+Ma copine est content{e@Ma copine:féminin}.
+Un peti{t#petite} chat dort au soleil.
+Un gran{d#grande} arbre pousse dans le jardin.
+Mon chat est gourman{d#gourmande}.
+Il mange du chocola{t#chocolatier}.
+Un gro{s#grosse} chien aboie.
+Il est conten{t#contente}.
+Le cha{t#chaton} dort sur le lit.
+Il fait chau{d#chaude} dehors.
+Un arbre ver{t#verte} pousse au parc.
+Il y a un ban{c#banquette} dans le parc.
+Son chat est blan{c#blanche}.
+Il fait froi{d#froide} en hiver.
+Le lai{t#laitier} est frais.
+Le fon{d#profonde} de la classe est calme.
+Le dépar{t#partir} du car est à huit heures.
+Le cheval fait un grand sau{t#sauter}.
+Le cheval part au galo{p#galoper}.
+Le cheval avance au tro{t#trotter}.
+Mon copain est bavar{d#bavarde}.
+Un éléphan{t#éléphanteau} boit dans la rivière.
+Le chiot est méfian{t#méfiante}.
+Je marche au bor{d#border} de l'eau.
+Le marchan{d#marchande} vend des fruits.
+Un oiseau est sur le toi{t#toiture}.
+Le chemin passe dans le boi{s#boisé}.
+Il fait un grand pa{s#passer}.
+Le chat est gri{s#grise}.
+Le hibou a un regar{d#regarder} perçant.
+Un enfan{t#enfantin} joue dans la cour.

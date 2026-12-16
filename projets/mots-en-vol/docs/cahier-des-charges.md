@@ -13,6 +13,7 @@ Jeu à part, sur le modèle de Mathisse (`04-analyse-mathisse.md`) : un seul ges
 | 2 « Mot à mot » | La voix dit le mot ; l'enfant le compose avec des touches de morceaux | **Version 1** |
 | 1 « À l'oreille » | La voix dit le mot ; 2 ou 3 bulles portent des orthographes, on touche la bonne | À faire |
 | 3a « Dictée » | Lire la phrase, « Go ! », puis choisir chaque mot dans l'ordre | À faire |
+| « Ce qu'on n'entend pas » | Une fin de mot muette à trouver dans une phrase : accord (s, x, nt, e…) ou lettre muette (t, d, s…) | **Version 1** |
 | 3b « Chasse aux fautes » | Une phrase lue par la voix, 1 ou 2 mots des listes mal écrits ; toucher le mot, puis choisir sa bonne écriture parmi 3 ou 4 bulles | **Version 1** |
 
 Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le jour (décision du parent). Proposition à valider : le mode 2 d'abord ; le mode 1 s'ouvre pour les mots « connus » ; le mode 3 s'ouvre quand la liste en cours est connue ; ensuite, le jeu propose en priorité le mode où le taux de réussite est le plus bas. Chaque mode a son décor (aube, nuit, montagne).
@@ -91,6 +92,15 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 - Toucher le mot faux : 3 ou 4 bulles (la bonne écriture, la fausse affichée, d'autres fautes). Juste : œuf, comme en « Mot à mot ». Faux : la bonne écriture s'allume puis se pose.
 - Phrase terminée : la voix la relit. Même horloge (1 min 30), même nid, même répétition espacée.
 - Ouverture : automatique, une partie sur deux dès que 8 mots des listes cochées sont « connus » ; le parent peut forcer un jeu dans les réglages.
+
+## Règles du mode « Ce qu'on n'entend pas »
+
+- Phrases écrites à la main (`tools/fins.txt`), 1 ou 2 fins cachées chacune. Deux sortes : accord (« Les élève{s@Les:plusieurs} ») et lettre muette (« gourman{d#gourmande} »).
+- Le trou actif est surligné ; les bulles ne portent que des fins (-s, -x, -nt, -e, -t, -d, rien) : aucun mot mal écrit n'est montré.
+- Indice toujours visible : accord, « Qui commande ? » avec les mots qui commandent en bleu ; lettre muette, « Sa famille : gourmande », dit par la voix, sans lettre mise en couleur (le parent veut que l'enfant l'entende et raisonne, pas qu'il recopie).
+- Erreur : la bonne fin s'allume puis se pose ; l'indice reste affiché. Phrase complète : la voix la relit.
+- Seules les lettres muettes d'un mot des listes comptent pour la mémoire de ce mot. Œufs, nid, horloge : comme les autres jeux.
+- Ouverture automatique : une partie sur deux, en alternance avec la chasse aux fautes selon le jour.
 
 ## Prochaines étapes
 
