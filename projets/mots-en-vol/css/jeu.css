@@ -282,9 +282,7 @@ img { -webkit-user-drag: none; }
 .chasse .phrase .groupe { align-items: baseline; }
 .mc { border-radius: 10px; padding: 0 3px; cursor: pointer; transition: background .15s; }
 .mc.choisi { background: #ffe7b0; box-shadow: 0 0 0 3px #ffb43a; }
-/* Indice : un halo doux qui pulse (pas de soulignement, qui ressemblerait à un correcteur d'orthographe). */
-.mc.indice { animation: halo 1.6s ease-in-out infinite; }
-@keyframes halo { 50% { background: #fff0c8; box-shadow: 0 0 0 4px #fff0c8; } }
+.mc.indice { text-decoration: underline wavy #ff9a3c 2px; text-underline-offset: 6px; }
 .mc.corrige { color: var(--juste); }
 .mc.corrige.ok { color: var(--juste); animation: brille .5s; }
 .mc.tremble { animation: tremble .35s; }
