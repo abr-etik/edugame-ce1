@@ -256,8 +256,8 @@ img { -webkit-user-drag: none; }
 #barriere .moyen.discret { color: var(--texte); }
 
 /* Roue crantée des réglages : petite et pâle, pour les parents. */
-#btn-parent { width: 34px; height: 34px; background: transparent; box-shadow: none; opacity: .4; }
-#btn-parent svg { width: 22px; height: 22px; }
+#btn-parent { width: 38px; height: 38px; background: #fffdf8cc; box-shadow: 0 2px 0 rgba(0,0,0,.08); color: #7a6a58; opacity: 1; }
+#btn-parent svg { width: 24px; height: 24px; }
 /* Listes de mots dans l'espace parent */
 .liste-p { border-top: 1px solid #eee5ea; }
 .liste-p summary { display: flex; align-items: center; gap: 10px; padding: 9px 2px; cursor: pointer; list-style: none; }
