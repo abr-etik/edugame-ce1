@@ -56,7 +56,7 @@ function accueil() {
   const vus = liste.filter(m => etats[m.id]?.vu > 0).length;
   const maitrises = liste.filter(m => (etats[m.id]?.b || 0) >= memoire.BOITE_MAITRISE).length;
   // Pas de « mots à revoir » ici : l'enfant n'y peut rien, le jeu les ramène tout seul.
-  $("#salut-sous").textContent = enCours ? `Liste ${enCours}` : "Aucune liste";
+  $("#salut-sous").innerHTML = (enCours ? `Liste ${enCours}` : "Aucune liste") + (profil.test ? ' · <b class="badge-test">mode test</b>' : "");
   $("#b-decouverts").style.width = (vus / Math.max(1, liste.length) * 100) + "%";
   $("#b-maitrises").style.width = (maitrises / Math.max(1, liste.length) * 100) + "%";
   $("#n-decouverts").textContent = `${vus}/${liste.length}`;
@@ -79,9 +79,8 @@ const JEUX = { mots: Partie, chasse: Chasse, fins: Fins };
 const NOMS_JEUX = { mots: "Mot à mot", chasse: "Chasse aux fautes", fins: "Ce qu'on n'entend pas" };
 function modeDuJeu() {
   if (JEUX[profil.mode]) return profil.mode;
-  // Dès que quelques mots ont été vus : 1re partie du jour « Mot à mot », 2e partie un autre jeu.
-  const vus = donnees.mots.filter(m => profil.listes.includes(m.liste) && memoire.stade(m.id) !== "jamais").length;
-  if (vus < SEUIL_CHASSE || partiesDuJour().n % 2 === 0) return "mots";
+  const connus = donnees.mots.filter(m => profil.listes.includes(m.liste) && ["connu", "maitrise"].includes(memoire.stade(m.id))).length;
+  if (connus < SEUIL_CHASSE || partiesDuJour().n % 2 === 0) return "mots";
   return jour() % 2 ? "chasse" : "fins";
 }
 
@@ -359,7 +358,7 @@ function espaceParent() {
     <p class="legende-txt">Un mot ne monte que d'un cran par jour, au plus : on retient mieux en revoyant un mot sur plusieurs jours. <b>Connu</b> : réussi de mémoire 2 jours différents. <b>Maîtrisé</b> : réussi 4 jours différents, sans hésiter. Une erreur le fait redescendre de 2 crans, et il revient dès le lendemain.</p>
     <div id="p-listes">${blocListes}</div></div>
   <div class="bloc"><h3>Jeu</h3>
-    <p>Automatique : « Mot à mot » ; une partie sur deux (la 2e du jour), dès que ${SEUIL_CHASSE} mots ont été vus, « Chasse aux fautes » ou « Ce qu'on n'entend pas » (en alternance selon le jour).</p>
+    <p>Automatique : « Mot à mot » ; une partie sur deux, dès que ${SEUIL_CHASSE} mots sont connus, « Chasse aux fautes » ou « Ce qu'on n'entend pas » (en alternance selon le jour).</p>
     <div class="ligne"><select id="p-mode">
       <option value="auto" ${profil.mode === "auto" ? "selected" : ""}>Automatique</option>
       <option value="mots" ${profil.mode === "mots" ? "selected" : ""}>Toujours « Mot à mot »</option>
@@ -367,6 +366,9 @@ function espaceParent() {
       <option value="fins" ${profil.mode === "fins" ? "selected" : ""}>Toujours « Ce qu'on n'entend pas »</option></select></div>
     <p>Essayer un jeu (rien n'est compté : ni progrès, ni œufs, ni parties du jour) :</p>
     <div class="ligne"><button class="btn-p" id="p-essai-mots">Mot à mot</button><button class="btn-p" id="p-essai-chasse">Chasse aux fautes</button><button class="btn-p" id="p-essai-fins">Ce qu'on n'entend pas</button></div></div>
+  <div class="bloc"><h3>Mode test</h3>
+    <p>Pour essayer la progression sans attendre les jours : un mot devient connu dès 2 bonnes réponses, maîtrisé dès 4, même dans la même journée. Les réponses comptent vraiment : pensez à le désactiver.</p>
+    <label class="ligne"><input type="checkbox" id="p-test" ${profil.test ? "checked" : ""}> Activer le mode test</label></div>
   <div class="bloc"><h3>Prénom</h3>
     <div class="ligne"><input type="text" id="p-prenom" value="${profil.prenom.replace(/"/g, "")}" maxlength="20" placeholder="(facultatif)"><button class="btn-p" id="p-prenom-ok">Enregistrer</button></div></div>
   <div class="bloc"><h3>Aujourd'hui</h3>
@@ -401,6 +403,7 @@ function espaceParent() {
   $("#p-essai-mots").onclick = () => essayer("mots");
   $("#p-essai-chasse").onclick = () => essayer("chasse");
   $("#p-essai-fins").onclick = () => essayer("fins");
+  $("#p-test").onchange = e => { profil.test = e.target.checked; memoire.activerModeTest(profil.test); sauverProfil(); };
   $("#p-mode").onchange = e => { profil.mode = e.target.value; sauverProfil(); };
   $("#p-prenom-ok").onclick = () => { profil.prenom = $("#p-prenom").value.trim(); sauverProfil(); $("#p-prenom-ok").textContent = "Enregistré ✓"; };
   $("#p-bonus").onclick = () => { partiesDuJour().bonus++; sauverProfil(); espaceParent(); };
@@ -428,6 +431,7 @@ function espaceParent() {
 
 // --- Démarrage ---
 async function demarrer() {
+  memoire.activerModeTest(profil.test);
   donnees = await (await fetch("data/mots.json")).json();
   if (!parId[profil.compagnon]?.img) profil.compagnon = OFFERT;
   $("#btn-jouer").onclick = jouer;

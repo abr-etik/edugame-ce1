@@ -18,6 +18,10 @@ export function sauver() { ecrire("mots", etats); }
 export function tousLesEtats() { return etats; }
 export function remplacerEtats(e) { etats = e || {}; sauver(); }
 
+// Mode test (espace parent) : plus de limite « un cran par jour », plus d'exigence de rapidité.
+let modeTest = false;
+export function activerModeTest(v) { modeTest = !!v; }
+
 export function estVu(id) { return !!etats[id] && etats[id].vu > 0; }
 
 /**
@@ -77,10 +81,10 @@ export function noter(id, juste, type, rapide) {
   const avant = e.b;
   if (juste) {
     e.ok++;
-    if (type === "rappel" && e.j !== auj) {
+    if (type === "rappel" && (e.j !== auj || modeTest)) {
       // Juste et rapide : on monte. Juste mais lent : on monte seulement tant que le mot
       // n'est pas encore « connu » (une réponse lente signale un mot fragile, 02 §2.2).
-      if (rapide || e.b < BOITE_CONNU) e.b = Math.min(INTERVALLES.length - 1, e.b + 1);
+      if (rapide || modeTest || e.b < BOITE_CONNU) e.b = Math.min(INTERVALLES.length - 1, e.b + 1);
       e.j = auj;
     }
     e.du = auj + INTERVALLES[e.b];

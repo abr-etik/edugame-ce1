@@ -323,3 +323,6 @@ img { -webkit-user-drag: none; }
 .indice-fam .ecriture { font-family: "Ecriture attachee"; font-size: 24px; color: var(--texte); -webkit-text-stroke: .5px currentColor; }
 .indice-fam.bleu { background: #e6f0fc; color: #2f5f96; }
 .indice-fam .cmd { background: #dcecff; border-radius: 8px; padding: 0 6px; }
+
+.badge-test { color: #c0392b; }
+#p-test { width: 22px; height: 22px; }
