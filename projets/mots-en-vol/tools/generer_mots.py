@@ -533,6 +533,10 @@ def leurres_debut(t, pre):
     return out
 
 
+def maj(t):
+    return t[:1].upper() + t[1:]
+
+
 def variantes(cible):
     """Orthographe rectifiée et traditionnelle : les deux sont acceptées."""
     v = {cible}
@@ -565,6 +569,16 @@ def main():
                     cible = f["cible"]
                     acc = variantes(cible)
                     et = etapes(cible, f["pre"])
+                    # Début de phrase : majuscule. Si le mot ouvre la phrase, c'est lui qui la prend,
+                    # et le piège devient l'oubli de la majuscule (« Six » / « six »).
+                    if f["pre"]:
+                        f["pre"] = maj(f["pre"])
+                    else:
+                        e0, bas = et[0], et[0]["t"]
+                        e0["t"] = maj(bas)
+                        e0["leurres"] = [bas] + [maj(x) for x in e0["leurres"] if maj(x) != e0["t"]]
+                        cible = maj(cible)
+                        acc = [maj(a) for a in acc]
                     for k, e in enumerate(et):
                         garde = []
                         for x in e["leurres"]:

@@ -16,6 +16,9 @@ profil = {
   liste: LISTE_PAR_DEFAUT, niveau: .2, oeufs: 0, plumes: 0, possedes: [OFFERT], compagnon: OFFERT,
   cible: null, territoires: ["jardins"], prenom: "", jours: {}, ...profil,
 };
+// Listes hebdomadaires cochées par le parent ; la plus récente est « en cours » (ses mots sont présentés).
+if (!Array.isArray(profil.listes)) profil.listes = Array.from({ length: profil.liste }, (_, i) => i + 1);
+const listes = () => ({ actives: profil.listes, enCours: Math.max(0, ...profil.listes) });
 if (profil.nid !== undefined) { profil.oeufs += profil.nid; delete profil.nid; delete profil.eclos; }  // profil de la V1
 const sauverProfil = () => ecrire("profil", profil);
 
@@ -46,11 +49,12 @@ function accueil() {
   $("#salut-titre").textContent = profil.prenom ? `Salut ${profil.prenom} !` : "Salut !";
   // Progrès de la liste en cours et mots à revoir aujourd'hui.
   const etats = memoire.tousLesEtats(), auj = jour();
-  const liste = donnees.mots.filter(m => m.liste === profil.liste);
+  const enCours = listes().enCours;
+  const liste = donnees.mots.filter(m => m.liste === enCours);
   const vus = liste.filter(m => etats[m.id]?.vu > 0).length;
   const maitrises = liste.filter(m => (etats[m.id]?.b || 0) >= memoire.BOITE_MAITRISE).length;
-  const dus = donnees.mots.filter(m => m.liste <= profil.liste && etats[m.id]?.vu > 0 && etats[m.id].du <= auj).length;
-  $("#salut-sous").innerHTML = `Liste ${profil.liste}${dus ? ` · <b>${dus} mot${dus > 1 ? "s" : ""}</b> à revoir` : ""}`;
+  const dus = donnees.mots.filter(m => profil.listes.includes(m.liste) && etats[m.id]?.vu > 0 && etats[m.id].du <= auj).length;
+  $("#salut-sous").innerHTML = `${enCours ? `Liste ${enCours}` : "Aucune liste"}${dus ? ` · <b>${dus} mot${dus > 1 ? "s" : ""}</b> à revoir` : ""}`;
   $("#b-decouverts").style.width = (vus / Math.max(1, liste.length) * 100) + "%";
   $("#b-maitrises").style.width = (maitrises / Math.max(1, liste.length) * 100) + "%";
   $("#n-decouverts").textContent = `${vus}/${liste.length}`;
@@ -72,7 +76,7 @@ function jouer() {
   montrer("jeu");
   son.musique(true);
   partie = new Partie(donnees.mots, {
-    listeEnCours: profil.liste,
+    listes: listes(),
     niveau: Math.max(0, profil.niveau - .1),   // échauffement : un cran en dessous
     compagnon: vignette(parId[profil.compagnon]),
     fond: planche(parId[profil.compagnon]),
@@ -274,7 +278,7 @@ function dessinerTerritoires() {
   };
 }
 
-// --- Espace parent (derrière une barrière : appui long, puis une multiplication) ---
+// --- Espace parent (derrière une barrière : une multiplication) ---
 function barriere() {
   const a = 6 + Math.floor(Math.random() * 4), b = 6 + Math.floor(Math.random() * 4), juste = a * b;
   const choix = memoire.melanger([juste, juste + a, juste - b]);
@@ -291,24 +295,34 @@ function barriere() {
 function espaceParent() {
   montrer("parent");
   const mots = donnees.mots, etats = memoire.tousLesEtats();
-  const bil = memoire.bilan(mots, profil.liste);
+  const bil = memoire.bilan(mots, profil.listes);
   const p = partiesDuJour();
-  const fragiles = mots.filter(m => etats[m.id]?.err > 0 && m.liste <= profil.liste)
+  const fragiles = mots.filter(m => etats[m.id]?.err > 0 && profil.listes.includes(m.liste))
     .sort((a, b) => (etats[b.id].err - etats[b.id].b) - (etats[a.id].err - etats[a.id].b)).slice(0, 15);
-  const options = Object.entries(donnees.titres).map(([n, t]) =>
-    `<option value="${n}" ${+n === profil.liste ? "selected" : ""}>Liste ${n} : ${t}</option>`).join("");
+  // Toutes les listes, chacune avec ses mots colorés selon leur stade d'acquisition.
+  const enCours = listes().enCours;
+  const blocListes = Object.entries(donnees.titres).map(([n, t]) => {
+    n = +n;
+    const vus = new Set(), uniques = mots.filter(m => m.liste === n && !vus.has(m.cible) && vus.add(m.cible));
+    const nbM = uniques.filter(m => memoire.stade(m.id) === "maitrise").length;
+    return `<details class="liste-p"><summary>
+        <input type="checkbox" data-liste="${n}" ${profil.listes.includes(n) ? "checked" : ""} aria-label="Activer la liste ${n}">
+        <span class="titre-l">Liste ${n}<small>${t}</small>${n === enCours ? "<em>en cours</em>" : ""}</span>
+        <span class="score-l">${nbM}/${uniques.length}</span></summary>
+      <div class="mots-l">${uniques.map(m => `<span class="st-${memoire.stade(m.id)}">${m.pre ? m.cible : m.cible.toLowerCase()}</span>`).join("")}</div></details>`;
+  }).join("");
   const journal = lire("journal", []);
   $("#parent-corps").innerHTML = `
-  <div class="bloc"><h3>Liste de la semaine</h3>
-    <p>Les mots de la liste choisie sont nouveaux : ils sont d'abord montrés, puis demandés. Les listes précédentes passent en révision.</p>
-    <div class="ligne"><select id="p-liste">${options}</select><button class="btn-p" id="p-declencher">Déclencher</button></div>
-    <p id="p-liste-msg"></p></div>
+  <div class="bloc"><h3>Listes de mots</h3>
+    <p>Cochez les listes étudiées en classe. La plus récente cochée est « en cours » : ses mots sont d'abord montrés, puis demandés. Les autres passent en révision. Touchez une liste pour voir ses mots.</p>
+    <p class="legende"><span class="st-jamais">pas vu</span><span class="st-encours">en cours</span><span class="st-connu">connu</span><span class="st-maitrise">maîtrisé</span></p>
+    <div id="p-listes">${blocListes}</div></div>
   <div class="bloc"><h3>Prénom</h3>
     <div class="ligne"><input type="text" id="p-prenom" value="${profil.prenom.replace(/"/g, "")}" maxlength="20" placeholder="(facultatif)"><button class="btn-p" id="p-prenom-ok">Enregistrer</button></div></div>
   <div class="bloc"><h3>Aujourd'hui</h3>
     <p>Parties jouées : ${p.n} sur ${PARTIES_PAR_JOUR + p.bonus}.</p>
     <div class="ligne"><button class="btn-p" id="p-bonus">Offrir une partie de plus</button></div></div>
-  <div class="bloc"><h3>Progrès (listes 1 à ${profil.liste})</h3>
+  <div class="bloc"><h3>Progrès (listes cochées)</h3>
     <table><tr><td>Maîtrisés</td><td><b>${bil.maitrise}</b></td></tr><tr><td>Connus</td><td><b>${bil.connu}</b></td></tr>
     <tr><td>En cours</td><td><b>${bil.encours}</b></td></tr><tr><td>Pas encore vus</td><td><b>${bil.jamais}</b></td></tr></table>
     <p>Rapaces : ${profil.possedes.length} sur ${RAPACES.length}. Territoires : ${profil.territoires.length} sur ${TERRITOIRES.length}.
@@ -322,9 +336,15 @@ function espaceParent() {
     <label class="btn-p" style="background:#fff;color:#2b2430;border:1px solid #c9bcc6">Restaurer<input type="file" id="p-import" accept=".json" hidden></label></div></div>
   <div class="bloc"><h3>Images</h3><p>Planches de John Gould, <i>The Birds of Great Britain</i> (1862-1873), domaine public (Wikimedia Commons).</p></div>
   <div class="bloc"><h3>Tout effacer</h3><div class="ligne"><button class="btn-p" id="p-raz" style="background:#a33">Remettre à zéro</button></div></div>`;
-  $("#p-declencher").onclick = () => {
-    profil.liste = +$("#p-liste").value; sauverProfil();
-    $("#p-liste-msg").textContent = `Liste ${profil.liste} déclenchée.`;
+  $("#p-listes").onclick = e => { if (e.target.matches("input[type=checkbox]")) e.stopPropagation(); };
+  $("#p-listes").onchange = e => {
+    const n = +e.target.dataset.liste; if (!n) return;
+    profil.listes = e.target.checked ? [...new Set([...profil.listes, n])].sort((a, b) => a - b) : profil.listes.filter(x => x !== n);
+    sauverProfil();
+    const ouverts = [...document.querySelectorAll(".liste-p")].map(d => d.open), haut = $("#parent-corps").scrollTop;
+    espaceParent();
+    document.querySelectorAll(".liste-p").forEach((d, i) => d.open = ouverts[i]);
+    $("#parent-corps").scrollTop = haut;
   };
   $("#p-prenom-ok").onclick = () => { profil.prenom = $("#p-prenom").value.trim(); sauverProfil(); $("#p-prenom-ok").textContent = "Enregistré ✓"; };
   $("#p-bonus").onclick = () => { partiesDuJour().bonus++; sauverProfil(); espaceParent(); };
@@ -370,9 +390,7 @@ async function demarrer() {
   $("#france").onclick = e => { const g = e.target.closest("[data-t]"); if (g) { terrChoisi = g.dataset.t; dessinerTerritoires(); } };
   $("#barriere-annuler").onclick = () => $("#barriere").classList.remove("actif");
   // Appui long (1,5 s) sur l'engrenage pour ouvrir l'espace parent.
-  let appui;
-  $("#btn-parent").onpointerdown = () => { appui = setTimeout(barriere, 1500); };
-  ["pointerup", "pointerleave", "pointercancel"].forEach(ev => $("#btn-parent").addEventListener(ev, () => clearTimeout(appui)));
+  $("#btn-parent").onclick = barriere;   // protégé par une petite multiplication
   // Le geste retour ne quitte jamais une partie : il la met en pause (03 §10).
   window.addEventListener("popstate", () => {
     if (partie && !partie.fini) { history.pushState({ ecran: "jeu" }, ""); partie.pause(); return; }

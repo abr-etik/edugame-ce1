@@ -78,6 +78,8 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 - Écriture cursive attachée (Playwrite France Moderne, licence OFL) pour la phrase et les bulles.
 - Le compagnon apparaît en grand, pâle, en fond de partie.
 - Couvoir : une seule page qui défile (la liste seule), une section par territoire ; les rapaces des territoires non découverts restent masqués. Toucher un rapace ouvre sa fiche (planche, rareté, anecdote, action). Choisir un compagnon, ou en faire éclore un, ramène à l'accueil.
+- Majuscule en début de phrase (« Voici », « L'école ») ; quand le mot ouvre la phrase, le piège est l'oubli de la majuscule.
+- Réglages : petite roue crantée pâle sur l'accueil (protégée par une multiplication). Toutes les listes y sont, avec leurs mots colorés par stade (pas vu, en cours, connu, maîtrisé) ; le parent coche les listes étudiées, la plus récente cochée est « en cours ».
 
 ## Prochaines étapes
 

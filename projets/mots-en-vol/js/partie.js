@@ -12,14 +12,14 @@ const vibrer = ms => { try { navigator.vibrate && navigator.vibrate(ms); } catch
 const echapper = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
 
 export class Partie {
-  constructor(mots, { listeEnCours, niveau, reprise, compagnon, fond, surFin }) {
+  constructor(mots, { listes, niveau, reprise, compagnon, fond, surFin }) {
     this.tousLesMots = mots;
     this.parId = new Map(mots.map(m => [m.id, m]));
     this.surFin = surFin;
-    this.listeEnCours = listeEnCours;
+    this.listes = listes;
     if (reprise) Object.assign(this, this.restaurer(reprise));
     else {
-      this.file = memoire.preparerFile(mots, listeEnCours).map(m => ({ id: m.id, type: m.nouveau ? "copie" : "rappel" }));
+      this.file = memoire.preparerFile(mots, listes).map(m => ({ id: m.id, type: m.nouveau ? "copie" : "rappel" }));
       this.reprises = [];
       this.temps = DUREE_PARTIE;
       this.oeufs = 0; this.reussis = 0; this.combo = 0; this.comboMax = 0; this.oeufsCombo = 0;
@@ -83,7 +83,7 @@ export class Partie {
     if (i >= 0) return this.reprises.splice(i, 1)[0];
     if (this.file.length) return this.file.shift();
     if (this.reprises.length) return this.reprises.shift();
-    const f = memoire.preparerFile(this.tousLesMots, this.listeEnCours).filter(m => !m.nouveau);
+    const f = memoire.preparerFile(this.tousLesMots, this.listes).filter(m => !m.nouveau);
     this.file = f.map(m => ({ id: m.id, type: "rappel" }));
     return this.file.shift();
   }

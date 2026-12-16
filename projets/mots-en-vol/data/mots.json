@@ -39,14 +39,14 @@
    "niveau": 1,
    "source": "voici",
    "pre": "",
-   "cible": "voici",
+   "cible": "Voici",
    "post": "",
    "dit": "voici",
    "etapes": [
     {
-     "t": "voi",
+     "t": "Voi",
      "leurres": [
-      "Voi"
+      "voi"
      ]
     },
     {
@@ -58,7 +58,7 @@
     }
    ],
    "acceptes": [
-    "voici"
+    "Voici"
    ]
   },
   {
@@ -67,21 +67,21 @@
    "niveau": 1,
    "source": "deux",
    "pre": "",
-   "cible": "deux",
+   "cible": "Deux",
    "post": "chats",
    "dit": "deux chats",
    "etapes": [
     {
-     "t": "deux",
+     "t": "Deux",
      "leurres": [
-      "deu",
-      "deut",
-      "deud"
+      "deux",
+      "Deu",
+      "Deut"
      ]
     }
    ],
    "acceptes": [
-    "deux"
+    "Deux"
    ]
   },
   {
@@ -89,7 +89,7 @@
    "liste": 1,
    "niveau": 1,
    "source": "un élève",
-   "pre": "un",
+   "pre": "Un",
    "cible": "élève",
    "post": "",
    "dit": "un élève",
@@ -125,7 +125,7 @@
    "liste": 1,
    "niveau": 1,
    "source": "une année",
-   "pre": "une",
+   "pre": "Une",
    "cible": "année",
    "post": "",
    "dit": "une année",
@@ -155,7 +155,7 @@
    "liste": 1,
    "niveau": 1,
    "source": "l'école",
-   "pre": "l'",
+   "pre": "L'",
    "cible": "école",
    "post": "",
    "dit": "l'école",
@@ -191,7 +191,7 @@
    "liste": 1,
    "niveau": 2,
    "source": "un tableau",
-   "pre": "un",
+   "pre": "Un",
    "cible": "tableau",
    "post": "",
    "dit": "un tableau",
@@ -219,7 +219,7 @@
    "liste": 1,
    "niveau": 2,
    "source": "la maitresse",
-   "pre": "la",
+   "pre": "La",
    "cible": "maitresse",
    "post": "",
    "dit": "la maitresse",
@@ -251,7 +251,7 @@
    "liste": 1,
    "niveau": 2,
    "source": "noter",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "noter",
    "post": "",
    "dit": "je vais noter",
@@ -280,7 +280,7 @@
    "liste": 1,
    "niveau": 2,
    "source": "un mot",
-   "pre": "un",
+   "pre": "Un",
    "cible": "mot",
    "post": "",
    "dit": "un mot",
@@ -303,7 +303,7 @@
    "liste": 1,
    "niveau": 2,
    "source": "le français",
-   "pre": "le",
+   "pre": "Le",
    "cible": "français",
    "post": "",
    "dit": "le français",
@@ -334,7 +334,7 @@
    "liste": 2,
    "niveau": 1,
    "source": "découvrir",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "découvrir",
    "post": "",
    "dit": "je vais découvrir",
@@ -368,7 +368,7 @@
    "liste": 2,
    "niveau": 1,
    "source": "la maitresse",
-   "pre": "la",
+   "pre": "La",
    "cible": "maitresse",
    "post": "",
    "dit": "la maitresse",
@@ -400,7 +400,7 @@
    "liste": 2,
    "niveau": 1,
    "source": "nouvelle",
-   "pre": "une",
+   "pre": "Une",
    "cible": "nouvelle",
    "post": "maison",
    "dit": "une nouvelle maison",
@@ -429,7 +429,7 @@
    "liste": 2,
    "niveau": 1,
    "source": "la classe",
-   "pre": "la",
+   "pre": "La",
    "cible": "classe",
    "post": "",
    "dit": "la classe",
@@ -458,7 +458,7 @@
    "liste": 2,
    "niveau": 1,
    "source": "arriver",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "arriver",
    "post": "",
    "dit": "je vais arriver",
@@ -496,21 +496,21 @@
    "niveau": 2,
    "source": "dans",
    "pre": "",
-   "cible": "dans",
+   "cible": "Dans",
    "post": "la classe",
    "dit": "dans la classe",
    "etapes": [
     {
-     "t": "dans",
+     "t": "Dans",
      "leurres": [
-      "dan",
-      "dant",
-      "dand"
+      "dans",
+      "Dan",
+      "Dant"
      ]
     }
    ],
    "acceptes": [
-    "dans"
+    "Dans"
    ]
   },
   {
@@ -518,7 +518,7 @@
    "liste": 2,
    "niveau": 2,
    "source": "un copain",
-   "pre": "un",
+   "pre": "Un",
    "cible": "copain",
    "post": "",
    "dit": "un copain",
@@ -547,7 +547,7 @@
    "liste": 2,
    "niveau": 2,
    "source": "retrouver",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "retrouver",
    "post": "",
    "dit": "je vais retrouver",
@@ -576,7 +576,7 @@
    "liste": 2,
    "niveau": 2,
    "source": "le car",
-   "pre": "le",
+   "pre": "Le",
    "cible": "car",
    "post": "",
    "dit": "le car",
@@ -597,7 +597,7 @@
    "liste": 2,
    "niveau": 2,
    "source": "la cour",
-   "pre": "la",
+   "pre": "La",
    "cible": "cour",
    "post": "",
    "dit": "la cour",
@@ -618,7 +618,7 @@
    "liste": 3,
    "niveau": 1,
    "source": "petit",
-   "pre": "un",
+   "pre": "Un",
    "cible": "petit",
    "post": "chat",
    "dit": "un petit chat",
@@ -647,7 +647,7 @@
    "liste": 3,
    "niveau": 1,
    "source": "grand",
-   "pre": "un",
+   "pre": "Un",
    "cible": "grand",
    "post": "arbre",
    "dit": "un grand arbre",
@@ -670,7 +670,7 @@
    "liste": 3,
    "niveau": 1,
    "source": "un enfant",
-   "pre": "un",
+   "pre": "Un",
    "cible": "enfant",
    "post": "",
    "dit": "un enfant",
@@ -700,21 +700,21 @@
    "niveau": 1,
    "source": "plus",
    "pre": "",
-   "cible": "plus",
+   "cible": "Plus",
    "post": "grand",
    "dit": "plus grand",
    "etapes": [
     {
-     "t": "plus",
+     "t": "Plus",
      "leurres": [
-      "plu",
-      "plut",
-      "plue"
+      "plus",
+      "Plu",
+      "Plut"
      ]
     }
    ],
    "acceptes": [
-    "plus"
+    "Plus"
    ]
   },
   {
@@ -722,7 +722,7 @@
    "liste": 3,
    "niveau": 1,
    "source": "il/elle est (être)",
-   "pre": "il",
+   "pre": "Il",
    "cible": "est",
    "post": "content",
    "dit": "il est content",
@@ -746,14 +746,14 @@
    "niveau": 2,
    "source": "toujours",
    "pre": "",
-   "cible": "toujours",
+   "cible": "Toujours",
    "post": "",
    "dit": "toujours",
    "etapes": [
     {
-     "t": "tou",
+     "t": "Tou",
      "leurres": [
-      "Tou"
+      "tou"
      ]
     },
     {
@@ -766,7 +766,7 @@
     }
    ],
    "acceptes": [
-    "toujours"
+    "Toujours"
    ]
   },
   {
@@ -775,15 +775,16 @@
    "niveau": 2,
    "source": "beaucoup",
    "pre": "",
-   "cible": "beaucoup",
+   "cible": "Beaucoup",
    "post": "",
    "dit": "beaucoup",
    "etapes": [
     {
-     "t": "beau",
+     "t": "Beau",
      "leurres": [
-      "bo",
-      "bau"
+      "beau",
+      "Bo",
+      "Bau"
      ]
     },
     {
@@ -796,7 +797,7 @@
     }
    ],
    "acceptes": [
-    "beaucoup"
+    "Beaucoup"
    ]
   },
   {
@@ -804,7 +805,7 @@
    "liste": 3,
    "niveau": 2,
    "source": "content",
-   "pre": "il est",
+   "pre": "Il est",
    "cible": "content",
    "post": "",
    "dit": "il est content",
@@ -834,15 +835,16 @@
    "niveau": 2,
    "source": "maintenant",
    "pre": "",
-   "cible": "maintenant",
+   "cible": "Maintenant",
    "post": "",
    "dit": "maintenant",
    "etapes": [
     {
-     "t": "mainte",
+     "t": "Mainte",
      "leurres": [
-      "minte",
-      "meinte"
+      "mainte",
+      "Minte",
+      "Meinte"
      ]
     },
     {
@@ -855,7 +857,7 @@
     }
    ],
    "acceptes": [
-    "maintenant"
+    "Maintenant"
    ]
   },
   {
@@ -863,7 +865,7 @@
    "liste": 3,
    "niveau": 2,
    "source": "ils/elles sont (être)",
-   "pre": "ils",
+   "pre": "Ils",
    "cible": "sont",
    "post": "contents",
    "dit": "ils sont contents",
@@ -885,7 +887,7 @@
    "liste": 4,
    "niveau": 1,
    "source": "rose",
-   "pre": "une",
+   "pre": "Une",
    "cible": "rose",
    "post": "",
    "dit": "une rose",
@@ -912,7 +914,7 @@
    "liste": 4,
    "niveau": 1,
    "source": "gros",
-   "pre": "un",
+   "pre": "Un",
    "cible": "gros",
    "post": "chien",
    "dit": "un gros chien",
@@ -935,7 +937,7 @@
    "liste": 4,
    "niveau": 1,
    "source": "la terre",
-   "pre": "la",
+   "pre": "La",
    "cible": "terre",
    "post": "",
    "dit": "la terre",
@@ -964,7 +966,7 @@
    "liste": 4,
    "niveau": 1,
    "source": "un ver",
-   "pre": "un",
+   "pre": "Un",
    "cible": "ver",
    "post": "de terre",
    "dit": "un ver de terre",
@@ -987,7 +989,7 @@
    "liste": 4,
    "niveau": 1,
    "source": "un matin",
-   "pre": "un",
+   "pre": "Un",
    "cible": "matin",
    "post": "",
    "dit": "un matin",
@@ -1017,15 +1019,16 @@
    "niveau": 2,
    "source": "monsieur",
    "pre": "",
-   "cible": "monsieur",
+   "cible": "Monsieur",
    "post": "",
    "dit": "monsieur",
    "etapes": [
     {
-     "t": "mon",
+     "t": "Mon",
      "leurres": [
-      "me",
-      "mo"
+      "mon",
+      "Me",
+      "Mo"
      ]
     },
     {
@@ -1037,7 +1040,7 @@
     }
    ],
    "acceptes": [
-    "monsieur"
+    "Monsieur"
    ]
   },
   {
@@ -1045,7 +1048,7 @@
    "liste": 4,
    "niveau": 2,
    "source": "prêter",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "prêter",
    "post": "",
    "dit": "je vais prêter",
@@ -1077,19 +1080,20 @@
    "niveau": 2,
    "source": "pour",
    "pre": "",
-   "cible": "pour",
+   "cible": "Pour",
    "post": "toi",
    "dit": "pour toi",
    "etapes": [
     {
-     "t": "pour",
+     "t": "Pour",
      "leurres": [
-      "poure"
+      "pour",
+      "Poure"
      ]
     }
    ],
    "acceptes": [
-    "pour"
+    "Pour"
    ]
   },
   {
@@ -1097,7 +1101,7 @@
    "liste": 4,
    "niveau": 2,
    "source": "une loupe",
-   "pre": "une",
+   "pre": "Une",
    "cible": "loupe",
    "post": "",
    "dit": "une loupe",
@@ -1124,7 +1128,7 @@
    "liste": 4,
    "niveau": 2,
    "source": "observer",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "observer",
    "post": "",
    "dit": "je vais observer",
@@ -1153,7 +1157,7 @@
    "liste": 5,
    "niveau": 1,
    "source": "présenter",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "présenter",
    "post": "",
    "dit": "je vais présenter",
@@ -1192,21 +1196,21 @@
    "niveau": 1,
    "source": "tout",
    "pre": "",
-   "cible": "tout",
+   "cible": "Tout",
    "post": "le monde",
    "dit": "tout le monde",
    "etapes": [
     {
-     "t": "tout",
+     "t": "Tout",
      "leurres": [
-      "tou",
-      "toud",
-      "tous"
+      "tout",
+      "Tou",
+      "Toud"
      ]
     }
    ],
    "acceptes": [
-    "tout"
+    "Tout"
    ]
   },
   {
@@ -1214,7 +1218,7 @@
    "liste": 5,
    "niveau": 1,
    "source": "le tri",
-   "pre": "le",
+   "pre": "Le",
    "cible": "tri",
    "post": "",
    "dit": "le tri",
@@ -1237,7 +1241,7 @@
    "liste": 5,
    "niveau": 1,
    "source": "un exposé",
-   "pre": "un",
+   "pre": "Un",
    "cible": "exposé",
    "post": "",
    "dit": "un exposé",
@@ -1273,14 +1277,14 @@
    "niveau": 1,
    "source": "devant",
    "pre": "",
-   "cible": "devant",
+   "cible": "Devant",
    "post": "",
    "dit": "devant",
    "etapes": [
     {
-     "t": "de",
+     "t": "De",
      "leurres": [
-      "De"
+      "de"
      ]
     },
     {
@@ -1293,7 +1297,7 @@
     }
    ],
    "acceptes": [
-    "devant"
+    "Devant"
    ]
   },
   {
@@ -1301,7 +1305,7 @@
    "liste": 5,
    "niveau": 2,
    "source": "une partie",
-   "pre": "une",
+   "pre": "Une",
    "cible": "partie",
    "post": "",
    "dit": "une partie",
@@ -1328,7 +1332,7 @@
    "liste": 5,
    "niveau": 2,
    "source": "la pollution",
-   "pre": "la",
+   "pre": "La",
    "cible": "pollution",
    "post": "",
    "dit": "la pollution",
@@ -1362,7 +1366,7 @@
    "liste": 5,
    "niveau": 2,
    "source": "le déchet",
-   "pre": "le",
+   "pre": "Le",
    "cible": "déchet",
    "post": "",
    "dit": "le déchet",
@@ -1392,7 +1396,7 @@
    "liste": 5,
    "niveau": 2,
    "source": "travailler",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "travailler",
    "post": "",
    "dit": "je vais travailler",
@@ -1422,14 +1426,14 @@
    "niveau": 2,
    "source": "seulement",
    "pre": "",
-   "cible": "seulement",
+   "cible": "Seulement",
    "post": "",
    "dit": "seulement",
    "etapes": [
     {
-     "t": "seule",
+     "t": "Seule",
      "leurres": [
-      "Seule"
+      "seule"
      ]
     },
     {
@@ -1442,7 +1446,7 @@
     }
    ],
    "acceptes": [
-    "seulement"
+    "Seulement"
    ]
   },
   {
@@ -1450,7 +1454,7 @@
    "liste": 6,
    "niveau": 1,
    "source": "le fond",
-   "pre": "le",
+   "pre": "Le",
    "cible": "fond",
    "post": "",
    "dit": "le fond",
@@ -1473,7 +1477,7 @@
    "liste": 6,
    "niveau": 1,
    "source": "drôle",
-   "pre": "un film",
+   "pre": "Un film",
    "cible": "drôle",
    "post": "",
    "dit": "un film drôle",
@@ -1500,7 +1504,7 @@
    "liste": 6,
    "niveau": 1,
    "source": "regarder",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "regarder",
    "post": "",
    "dit": "je vais regarder",
@@ -1529,7 +1533,7 @@
    "liste": 6,
    "niveau": 1,
    "source": "donner",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "donner",
    "post": "",
    "dit": "je vais donner",
@@ -1558,7 +1562,7 @@
    "liste": 6,
    "niveau": 1,
    "source": "un cadeau",
-   "pre": "un",
+   "pre": "Un",
    "cible": "cadeau",
    "post": "",
    "dit": "un cadeau",
@@ -1586,7 +1590,7 @@
    "liste": 6,
    "niveau": 2,
    "source": "demander",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "demander",
    "post": "",
    "dit": "je vais demander",
@@ -1623,7 +1627,7 @@
    "liste": 6,
    "niveau": 2,
    "source": "le livre",
-   "pre": "le",
+   "pre": "Le",
    "cible": "livre",
    "post": "",
    "dit": "le livre",
@@ -1651,14 +1655,15 @@
    "niveau": 2,
    "source": "aujourd'hui",
    "pre": "",
-   "cible": "aujourd'hui",
+   "cible": "Aujourd'hui",
    "post": "",
    "dit": "aujourd'hui",
    "etapes": [
     {
-     "t": "au",
+     "t": "Au",
      "leurres": [
-      "o"
+      "au",
+      "O"
      ]
     },
     {
@@ -1675,7 +1680,7 @@
     }
    ],
    "acceptes": [
-    "aujourd'hui"
+    "Aujourd'hui"
    ]
   },
   {
@@ -1683,7 +1688,7 @@
    "liste": 6,
    "niveau": 2,
    "source": "un dragon",
-   "pre": "un",
+   "pre": "Un",
    "cible": "dragon",
    "post": "",
    "dit": "un dragon",
@@ -1713,14 +1718,14 @@
    "niveau": 2,
    "source": "madame",
    "pre": "",
-   "cible": "madame",
+   "cible": "Madame",
    "post": "",
    "dit": "madame",
    "etapes": [
     {
-     "t": "mada",
+     "t": "Mada",
      "leurres": [
-      "Mada"
+      "mada"
      ]
     },
     {
@@ -1731,7 +1736,7 @@
     }
    ],
    "acceptes": [
-    "madame"
+    "Madame"
    ]
   },
   {
@@ -1739,7 +1744,7 @@
    "liste": 7,
    "niveau": 1,
    "source": "apporter",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "apporter",
    "post": "",
    "dit": "je vais apporter",
@@ -1778,7 +1783,7 @@
    "liste": 7,
    "niveau": 1,
    "source": "une photo",
-   "pre": "une",
+   "pre": "Une",
    "cible": "photo",
    "post": "",
    "dit": "une photo",
@@ -1810,14 +1815,14 @@
    "niveau": 1,
    "source": "plusieurs",
    "pre": "",
-   "cible": "plusieurs",
+   "cible": "Plusieurs",
    "post": "",
    "dit": "plusieurs",
    "etapes": [
     {
-     "t": "plu",
+     "t": "Plu",
      "leurres": [
-      "Plu"
+      "plu"
      ]
     },
     {
@@ -1837,7 +1842,7 @@
     }
    ],
    "acceptes": [
-    "plusieurs"
+    "Plusieurs"
    ]
   },
   {
@@ -1845,7 +1850,7 @@
    "liste": 7,
    "niveau": 1,
    "source": "la peur",
-   "pre": "la",
+   "pre": "La",
    "cible": "peur",
    "post": "",
    "dit": "la peur",
@@ -1866,7 +1871,7 @@
    "liste": 7,
    "niveau": 1,
    "source": "un loup",
-   "pre": "un",
+   "pre": "Un",
    "cible": "loup",
    "post": "",
    "dit": "un loup",
@@ -1889,7 +1894,7 @@
    "liste": 7,
    "niveau": 2,
    "source": "un éléphant",
-   "pre": "un",
+   "pre": "Un",
    "cible": "éléphant",
    "post": "",
    "dit": "un éléphant",
@@ -1927,7 +1932,7 @@
    "liste": 7,
    "niveau": 2,
    "source": "un chapeau",
-   "pre": "un",
+   "pre": "Un",
    "cible": "chapeau",
    "post": "",
    "dit": "un chapeau",
@@ -1957,21 +1962,21 @@
    "niveau": 2,
    "source": "trop",
    "pre": "",
-   "cible": "trop",
+   "cible": "Trop",
    "post": "grand",
    "dit": "trop grand",
    "etapes": [
     {
-     "t": "trop",
+     "t": "Trop",
      "leurres": [
-      "tro",
-      "trot",
-      "trod"
+      "trop",
+      "Tro",
+      "Trot"
      ]
     }
    ],
    "acceptes": [
-    "trop"
+    "Trop"
    ]
   },
   {
@@ -1979,7 +1984,7 @@
    "liste": 7,
    "niveau": 2,
    "source": "ils/elles ont (avoir)",
-   "pre": "ils",
+   "pre": "Ils",
    "cible": "ont",
    "post": "faim",
    "dit": "ils ont faim",
@@ -2001,7 +2006,7 @@
    "liste": 7,
    "niveau": 2,
    "source": "une peluche",
-   "pre": "une",
+   "pre": "Une",
    "cible": "peluche",
    "post": "",
    "dit": "une peluche",
@@ -2034,7 +2039,7 @@
    "liste": 8,
    "niveau": 1,
    "source": "annoncer",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "annoncer",
    "post": "",
    "dit": "je vais annoncer",
@@ -2071,7 +2076,7 @@
    "liste": 8,
    "niveau": 1,
    "source": "à/au",
-   "pre": "il va",
+   "pre": "Il va",
    "cible": "à",
    "post": "l'école",
    "dit": "il va à l'école",
@@ -2092,7 +2097,7 @@
    "liste": 8,
    "niveau": 1,
    "source": "à/au",
-   "pre": "il va",
+   "pre": "Il va",
    "cible": "au",
    "post": "parc",
    "dit": "il va au parc",
@@ -2115,7 +2120,7 @@
    "liste": 8,
    "niveau": 1,
    "source": "un voyage",
-   "pre": "un",
+   "pre": "Un",
    "cible": "voyage",
    "post": "",
    "dit": "un voyage",
@@ -2143,7 +2148,7 @@
    "liste": 8,
    "niveau": 1,
    "source": "la fin",
-   "pre": "la",
+   "pre": "La",
    "cible": "fin",
    "post": "",
    "dit": "la fin",
@@ -2165,7 +2170,7 @@
    "liste": 8,
    "niveau": 1,
    "source": "aimer",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "aimer",
    "post": "",
    "dit": "je vais aimer",
@@ -2196,7 +2201,7 @@
    "liste": 8,
    "niveau": 2,
    "source": "ils/elles vont (aller)",
-   "pre": "ils",
+   "pre": "Ils",
    "cible": "vont",
    "post": "à l'école",
    "dit": "ils vont à l'école",
@@ -2218,7 +2223,7 @@
    "liste": 8,
    "niveau": 2,
    "source": "la campagne",
-   "pre": "la",
+   "pre": "La",
    "cible": "campagne",
    "post": "",
    "dit": "la campagne",
@@ -2247,7 +2252,7 @@
    "liste": 8,
    "niveau": 2,
    "source": "la ferme",
-   "pre": "la",
+   "pre": "La",
    "cible": "ferme",
    "post": "",
    "dit": "la ferme",
@@ -2274,7 +2279,7 @@
    "liste": 8,
    "niveau": 2,
    "source": "un animal",
-   "pre": "un",
+   "pre": "Un",
    "cible": "animal",
    "post": "",
    "dit": "un animal",
@@ -2310,7 +2315,7 @@
    "liste": 8,
    "niveau": 2,
    "source": "s'occuper",
-   "pre": "il va",
+   "pre": "Il va",
    "cible": "s'occuper",
    "post": "du chat",
    "dit": "il va s'occuper du chat",
@@ -2339,7 +2344,7 @@
    "liste": 9,
    "niveau": 1,
    "source": "proposer",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "proposer",
    "post": "",
    "dit": "je vais proposer",
@@ -2376,7 +2381,7 @@
    "liste": 9,
    "niveau": 1,
    "source": "un marché",
-   "pre": "un",
+   "pre": "Un",
    "cible": "marché",
    "post": "",
    "dit": "un marché",
@@ -2405,7 +2410,7 @@
    "liste": 9,
    "niveau": 1,
    "source": "inviter",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "inviter",
    "post": "",
    "dit": "je vais inviter",
@@ -2435,7 +2440,7 @@
    "liste": 9,
    "niveau": 1,
    "source": "les parents",
-   "pre": "les",
+   "pre": "Les",
    "cible": "parents",
    "post": "",
    "dit": "les parents",
@@ -2464,7 +2469,7 @@
    "liste": 9,
    "niveau": 1,
    "source": "financer",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "financer",
    "post": "",
    "dit": "je vais financer",
@@ -2501,7 +2506,7 @@
    "liste": 9,
    "niveau": 2,
    "source": "la vente",
-   "pre": "la",
+   "pre": "La",
    "cible": "vente",
    "post": "",
    "dit": "la vente",
@@ -2528,7 +2533,7 @@
    "liste": 9,
    "niveau": 2,
    "source": "avoir lieu",
-   "pre": "avoir",
+   "pre": "Avoir",
    "cible": "lieu",
    "post": "",
    "dit": "avoir lieu",
@@ -2557,7 +2562,7 @@
    "liste": 9,
    "niveau": 2,
    "source": "novembre",
-   "pre": "en",
+   "pre": "En",
    "cible": "novembre",
    "post": "",
    "dit": "en novembre",
@@ -2587,7 +2592,7 @@
    "liste": 9,
    "niveau": 2,
    "source": "une idée",
-   "pre": "une",
+   "pre": "Une",
    "cible": "idée",
    "post": "",
    "dit": "une idée",
@@ -2616,7 +2621,7 @@
    "liste": 9,
    "niveau": 2,
    "source": "content",
-   "pre": "il est",
+   "pre": "Il est",
    "cible": "content",
    "post": "",
    "dit": "il est content",
@@ -2646,14 +2651,14 @@
    "niveau": 1,
    "source": "après",
    "pre": "",
-   "cible": "après",
+   "cible": "Après",
    "post": "",
    "dit": "après",
    "etapes": [
     {
-     "t": "a",
+     "t": "A",
      "leurres": [
-      "A"
+      "a"
      ]
     },
     {
@@ -2666,7 +2671,7 @@
     }
    ],
    "acceptes": [
-    "après"
+    "Après"
    ]
   },
   {
@@ -2674,7 +2679,7 @@
    "liste": 10,
    "niveau": 1,
    "source": "un vélo",
-   "pre": "un",
+   "pre": "Un",
    "cible": "vélo",
    "post": "",
    "dit": "un vélo",
@@ -2705,21 +2710,21 @@
    "niveau": 1,
    "source": "très",
    "pre": "",
-   "cible": "très",
+   "cible": "Très",
    "post": "",
    "dit": "très",
    "etapes": [
     {
-     "t": "très",
+     "t": "Très",
      "leurres": [
-      "trè",
-      "trèt",
-      "trèd"
+      "très",
+      "Trè",
+      "Trèt"
      ]
     }
    ],
    "acceptes": [
-    "très"
+    "Très"
    ]
   },
   {
@@ -2727,7 +2732,7 @@
    "liste": 10,
    "niveau": 1,
    "source": "la forêt",
-   "pre": "la",
+   "pre": "La",
    "cible": "forêt",
    "post": "",
    "dit": "la forêt",
@@ -2756,7 +2761,7 @@
    "liste": 10,
    "niveau": 1,
    "source": "un arrêt",
-   "pre": "un",
+   "pre": "Un",
    "cible": "arrêt",
    "post": "",
    "dit": "un arrêt",
@@ -2786,7 +2791,7 @@
    "liste": 10,
    "niveau": 2,
    "source": "même",
-   "pre": "le",
+   "pre": "Le",
    "cible": "même",
    "post": "jour",
    "dit": "le même jour",
@@ -2816,14 +2821,14 @@
    "niveau": 2,
    "source": "voilà",
    "pre": "",
-   "cible": "voilà",
+   "cible": "Voilà",
    "post": "",
    "dit": "voilà",
    "etapes": [
     {
-     "t": "voi",
+     "t": "Voi",
      "leurres": [
-      "Voi"
+      "voi"
      ]
     },
     {
@@ -2836,7 +2841,7 @@
     }
    ],
    "acceptes": [
-    "voilà"
+    "Voilà"
    ]
   },
   {
@@ -2844,7 +2849,7 @@
    "liste": 10,
    "niveau": 2,
    "source": "pédaler",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "pédaler",
    "post": "",
    "dit": "je vais pédaler",
@@ -2875,14 +2880,15 @@
    "niveau": 2,
    "source": "à côté de",
    "pre": "",
-   "cible": "à côté",
+   "cible": "À côté",
    "post": "de",
    "dit": "à côté de",
    "etapes": [
     {
-     "t": "à ",
+     "t": "À ",
      "leurres": [
-      "a "
+      "à ",
+      "A "
      ]
     },
     {
@@ -2901,7 +2907,7 @@
     }
    ],
    "acceptes": [
-    "à côté"
+    "À côté"
    ]
   },
   {
@@ -2909,7 +2915,7 @@
    "liste": 10,
    "niveau": 2,
    "source": "le château",
-   "pre": "le",
+   "pre": "Le",
    "cible": "château",
    "post": "",
    "dit": "le château",
@@ -2938,7 +2944,7 @@
    "liste": 11,
    "niveau": 1,
    "source": "préparer",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "préparer",
    "post": "",
    "dit": "je vais préparer",
@@ -2975,19 +2981,20 @@
    "niveau": 1,
    "source": "son/sa",
    "pre": "",
-   "cible": "son",
+   "cible": "Son",
    "post": "vélo",
    "dit": "son vélo",
    "etapes": [
     {
-     "t": "son",
+     "t": "Son",
      "leurres": [
-      "sont"
+      "son",
+      "Sont"
      ]
     }
    ],
    "acceptes": [
-    "son"
+    "Son"
    ]
   },
   {
@@ -2996,19 +3003,20 @@
    "niveau": 1,
    "source": "son/sa",
    "pre": "",
-   "cible": "sa",
+   "cible": "Sa",
    "post": "maison",
    "dit": "sa maison",
    "etapes": [
     {
-     "t": "sa",
+     "t": "Sa",
      "leurres": [
-      "ça"
+      "sa",
+      "Ça"
      ]
     }
    ],
    "acceptes": [
-    "sa"
+    "Sa"
    ]
   },
   {
@@ -3016,7 +3024,7 @@
    "liste": 11,
    "niveau": 1,
    "source": "le déjeuner",
-   "pre": "le",
+   "pre": "Le",
    "cible": "déjeuner",
    "post": "",
    "dit": "le déjeuner",
@@ -3046,7 +3054,7 @@
    "liste": 11,
    "niveau": 1,
    "source": "la cuisine",
-   "pre": "la",
+   "pre": "La",
    "cible": "cuisine",
    "post": "",
    "dit": "la cuisine",
@@ -3080,7 +3088,7 @@
    "liste": 11,
    "niveau": 1,
    "source": "une surprise",
-   "pre": "une",
+   "pre": "Une",
    "cible": "surprise",
    "post": "",
    "dit": "une surprise",
@@ -3107,7 +3115,7 @@
    "liste": 11,
    "niveau": 2,
    "source": "une tasse",
-   "pre": "une",
+   "pre": "Une",
    "cible": "tasse",
    "post": "",
    "dit": "une tasse",
@@ -3136,7 +3144,7 @@
    "liste": 11,
    "niveau": 2,
    "source": "du jus",
-   "pre": "du",
+   "pre": "Du",
    "cible": "jus",
    "post": "",
    "dit": "du jus",
@@ -3159,7 +3167,7 @@
    "liste": 11,
    "niveau": 2,
    "source": "le chocolat",
-   "pre": "le",
+   "pre": "Le",
    "cible": "chocolat",
    "post": "",
    "dit": "le chocolat",
@@ -3196,7 +3204,7 @@
    "liste": 11,
    "niveau": 2,
    "source": "du raisin",
-   "pre": "du",
+   "pre": "Du",
    "cible": "raisin",
    "post": "",
    "dit": "du raisin",
@@ -3227,7 +3235,7 @@
    "liste": 11,
    "niveau": 2,
    "source": "une biscotte",
-   "pre": "une",
+   "pre": "Une",
    "cible": "biscotte",
    "post": "",
    "dit": "une biscotte",
@@ -3264,7 +3272,7 @@
    "liste": 12,
    "niveau": 1,
    "source": "la soupe",
-   "pre": "la",
+   "pre": "La",
    "cible": "soupe",
    "post": "",
    "dit": "la soupe",
@@ -3291,7 +3299,7 @@
    "liste": 12,
    "niveau": 1,
    "source": "le poivre",
-   "pre": "le",
+   "pre": "Le",
    "cible": "poivre",
    "post": "",
    "dit": "le poivre",
@@ -3318,7 +3326,7 @@
    "liste": 12,
    "niveau": 1,
    "source": "une carotte",
-   "pre": "une",
+   "pre": "Une",
    "cible": "carotte",
    "post": "",
    "dit": "une carotte",
@@ -3355,7 +3363,7 @@
    "liste": 12,
    "niveau": 1,
    "source": "avoir besoin",
-   "pre": "avoir",
+   "pre": "Avoir",
    "cible": "besoin",
    "post": "",
    "dit": "avoir besoin",
@@ -3383,7 +3391,7 @@
    "liste": 12,
    "niveau": 1,
    "source": "un potiron",
-   "pre": "un",
+   "pre": "Un",
    "cible": "potiron",
    "post": "",
    "dit": "un potiron",
@@ -3417,14 +3425,14 @@
    "niveau": 2,
    "source": "souvent",
    "pre": "",
-   "cible": "souvent",
+   "cible": "Souvent",
    "post": "",
    "dit": "souvent",
    "etapes": [
     {
-     "t": "sou",
+     "t": "Sou",
      "leurres": [
-      "Sou"
+      "sou"
      ]
     },
     {
@@ -3437,7 +3445,7 @@
     }
    ],
    "acceptes": [
-    "souvent"
+    "Souvent"
    ]
   },
   {
@@ -3445,7 +3453,7 @@
    "liste": 12,
    "niveau": 2,
    "source": "une soirée",
-   "pre": "une",
+   "pre": "Une",
    "cible": "soirée",
    "post": "",
    "dit": "une soirée",
@@ -3474,7 +3482,7 @@
    "liste": 12,
    "niveau": 2,
    "source": "une sœur",
-   "pre": "une",
+   "pre": "Une",
    "cible": "sœur",
    "post": "",
    "dit": "une sœur",
@@ -3498,7 +3506,7 @@
    "liste": 12,
    "niveau": 2,
    "source": "organiser",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "organiser",
    "post": "",
    "dit": "je vais organiser",
@@ -3533,7 +3541,7 @@
    "liste": 12,
    "niveau": 2,
    "source": "la maison",
-   "pre": "la",
+   "pre": "La",
    "cible": "maison",
    "post": "",
    "dit": "la maison",
@@ -3563,7 +3571,7 @@
    "liste": 13,
    "niveau": 1,
    "source": "marcher",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "marcher",
    "post": "",
    "dit": "je vais marcher",
@@ -3592,7 +3600,7 @@
    "liste": 13,
    "niveau": 1,
    "source": "l'hiver",
-   "pre": "l'",
+   "pre": "L'",
    "cible": "hiver",
    "post": "",
    "dit": "l'hiver",
@@ -3621,14 +3629,14 @@
    "niveau": 1,
    "source": "dehors",
    "pre": "",
-   "cible": "dehors",
+   "cible": "Dehors",
    "post": "",
    "dit": "dehors",
    "etapes": [
     {
-     "t": "de",
+     "t": "De",
      "leurres": [
-      "De"
+      "de"
      ]
     },
     {
@@ -3641,7 +3649,7 @@
     }
    ],
    "acceptes": [
-    "dehors"
+    "Dehors"
    ]
   },
   {
@@ -3649,7 +3657,7 @@
    "liste": 13,
    "niveau": 1,
    "source": "proche",
-   "pre": "tout",
+   "pre": "Tout",
    "cible": "proche",
    "post": "",
    "dit": "tout proche",
@@ -3676,7 +3684,7 @@
    "liste": 13,
    "niveau": 1,
    "source": "les vacances",
-   "pre": "les",
+   "pre": "Les",
    "cible": "vacances",
    "post": "",
    "dit": "les vacances",
@@ -3713,7 +3721,7 @@
    "liste": 13,
    "niveau": 2,
    "source": "une histoire",
-   "pre": "une",
+   "pre": "Une",
    "cible": "histoire",
    "post": "",
    "dit": "une histoire",
@@ -3740,7 +3748,7 @@
    "liste": 13,
    "niveau": 2,
    "source": "heureux",
-   "pre": "il est",
+   "pre": "Il est",
    "cible": "heureux",
    "post": "",
    "dit": "il est heureux",
@@ -3769,7 +3777,7 @@
    "liste": 13,
    "niveau": 2,
    "source": "la neige",
-   "pre": "la",
+   "pre": "La",
    "cible": "neige",
    "post": "",
    "dit": "la neige",
@@ -3793,14 +3801,14 @@
    "niveau": 2,
    "source": "chaque",
    "pre": "",
-   "cible": "chaque",
+   "cible": "Chaque",
    "post": "jour",
    "dit": "chaque jour",
    "etapes": [
     {
-     "t": "cha",
+     "t": "Cha",
      "leurres": [
-      "Cha"
+      "cha"
      ]
     },
     {
@@ -3813,7 +3821,7 @@
     }
    ],
    "acceptes": [
-    "chaque"
+    "Chaque"
    ]
   },
   {
@@ -3821,7 +3829,7 @@
    "liste": 13,
    "niveau": 2,
    "source": "écouter",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "écouter",
    "post": "",
    "dit": "je vais écouter",
@@ -3857,7 +3865,7 @@
    "liste": 14,
    "niveau": 1,
    "source": "un manteau",
-   "pre": "un",
+   "pre": "Un",
    "cible": "manteau",
    "post": "",
    "dit": "un manteau",
@@ -3886,14 +3894,14 @@
    "niveau": 1,
    "source": "dimanche",
    "pre": "",
-   "cible": "dimanche",
+   "cible": "Dimanche",
    "post": "matin",
    "dit": "dimanche matin",
    "etapes": [
     {
-     "t": "di",
+     "t": "Di",
      "leurres": [
-      "Di"
+      "di"
      ]
     },
     {
@@ -3906,7 +3914,7 @@
     }
    ],
    "acceptes": [
-    "dimanche"
+    "Dimanche"
    ]
   },
   {
@@ -3914,7 +3922,7 @@
    "liste": 14,
    "niveau": 1,
    "source": "commencer",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "commencer",
    "post": "",
    "dit": "je vais commencer",
@@ -3951,7 +3959,7 @@
    "liste": 14,
    "niveau": 1,
    "source": "emporter",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "emporter",
    "post": "",
    "dit": "je vais emporter",
@@ -3982,14 +3990,15 @@
    "niveau": 1,
    "source": "comme",
    "pre": "",
-   "cible": "comme",
+   "cible": "Comme",
    "post": "toi",
    "dit": "comme toi",
    "etapes": [
     {
-     "t": "co",
+     "t": "Co",
      "leurres": [
-      "cau"
+      "co",
+      "Cau"
      ]
     },
     {
@@ -4002,7 +4011,7 @@
     }
    ],
    "acceptes": [
-    "comme"
+    "Comme"
    ]
   },
   {
@@ -4010,7 +4019,7 @@
    "liste": 14,
    "niveau": 2,
    "source": "compter",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "compter",
    "post": "",
    "dit": "je vais compter",
@@ -4039,7 +4048,7 @@
    "liste": 14,
    "niveau": 2,
    "source": "manquer",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "manquer",
    "post": "",
    "dit": "je vais manquer",
@@ -4068,7 +4077,7 @@
    "liste": 14,
    "niveau": 2,
    "source": "un vœu",
-   "pre": "un",
+   "pre": "Un",
    "cible": "vœu",
    "post": "",
    "dit": "un vœu",
@@ -4090,7 +4099,7 @@
    "liste": 14,
    "niveau": 2,
    "source": "écrire",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "écrire",
    "post": "",
    "dit": "je vais écrire",
@@ -4118,7 +4127,7 @@
    "liste": 14,
    "niveau": 2,
    "source": "une carte",
-   "pre": "une",
+   "pre": "Une",
    "cible": "carte",
    "post": "",
    "dit": "une carte",
@@ -4146,15 +4155,16 @@
    "niveau": 1,
    "source": "mercredi",
    "pre": "",
-   "cible": "mercredi",
+   "cible": "Mercredi",
    "post": "matin",
    "dit": "mercredi matin",
    "etapes": [
     {
-     "t": "mercre",
+     "t": "Mercre",
      "leurres": [
-      "maircre",
-      "mècre"
+      "mercre",
+      "Maircre",
+      "Mècre"
      ]
     },
     {
@@ -4166,7 +4176,7 @@
     }
    ],
    "acceptes": [
-    "mercredi"
+    "Mercredi"
    ]
   },
   {
@@ -4174,7 +4184,7 @@
    "liste": 15,
    "niveau": 1,
    "source": "un parc",
-   "pre": "un",
+   "pre": "Un",
    "cible": "parc",
    "post": "",
    "dit": "un parc",
@@ -4196,7 +4206,7 @@
    "liste": 15,
    "niveau": 1,
    "source": "une glace",
-   "pre": "une",
+   "pre": "Une",
    "cible": "glace",
    "post": "",
    "dit": "une glace",
@@ -4223,7 +4233,7 @@
    "liste": 15,
    "niveau": 1,
    "source": "jouer",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "jouer",
    "post": "",
    "dit": "je vais jouer",
@@ -4252,7 +4262,7 @@
    "liste": 15,
    "niveau": 1,
    "source": "manger",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "manger",
    "post": "",
    "dit": "je vais manger",
@@ -4281,7 +4291,7 @@
    "liste": 15,
    "niveau": 2,
    "source": "la balançoire",
-   "pre": "la",
+   "pre": "La",
    "cible": "balançoire",
    "post": "",
    "dit": "la balançoire",
@@ -4323,7 +4333,7 @@
    "liste": 15,
    "niveau": 2,
    "source": "un garçon",
-   "pre": "un",
+   "pre": "Un",
    "cible": "garçon",
    "post": "",
    "dit": "un garçon",
@@ -4351,7 +4361,7 @@
    "liste": 15,
    "niveau": 2,
    "source": "un banc",
-   "pre": "un",
+   "pre": "Un",
    "cible": "banc",
    "post": "",
    "dit": "un banc",
@@ -4374,7 +4384,7 @@
    "liste": 15,
    "niveau": 2,
    "source": "un chemin",
-   "pre": "un",
+   "pre": "Un",
    "cible": "chemin",
    "post": "",
    "dit": "un chemin",
@@ -4403,7 +4413,7 @@
    "liste": 15,
    "niveau": 2,
    "source": "la course",
-   "pre": "la",
+   "pre": "La",
    "cible": "course",
    "post": "",
    "dit": "la course",
@@ -4431,14 +4441,15 @@
    "niveau": 1,
    "source": "comment",
    "pre": "",
-   "cible": "comment",
+   "cible": "Comment",
    "post": "",
    "dit": "comment",
    "etapes": [
     {
-     "t": "co",
+     "t": "Co",
      "leurres": [
-      "cau"
+      "co",
+      "Cau"
      ]
     },
     {
@@ -4451,7 +4462,7 @@
     }
    ],
    "acceptes": [
-    "comment"
+    "Comment"
    ]
   },
   {
@@ -4460,14 +4471,15 @@
    "niveau": 1,
    "source": "aussi",
    "pre": "",
-   "cible": "aussi",
+   "cible": "Aussi",
    "post": "",
    "dit": "aussi",
    "etapes": [
     {
-     "t": "au",
+     "t": "Au",
      "leurres": [
-      "o"
+      "au",
+      "O"
      ]
     },
     {
@@ -4479,7 +4491,7 @@
     }
    ],
    "acceptes": [
-    "aussi"
+    "Aussi"
    ]
   },
   {
@@ -4487,7 +4499,7 @@
    "liste": 16,
    "niveau": 1,
    "source": "la grammaire",
-   "pre": "la",
+   "pre": "La",
    "cible": "grammaire",
    "post": "",
    "dit": "la grammaire",
@@ -4522,7 +4534,7 @@
    "liste": 16,
    "niveau": 1,
    "source": "une lettre",
-   "pre": "une",
+   "pre": "Une",
    "cible": "lettre",
    "post": "",
    "dit": "une lettre",
@@ -4545,7 +4557,7 @@
    "liste": 16,
    "niveau": 1,
    "source": "travailler",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "travailler",
    "post": "",
    "dit": "je vais travailler",
@@ -4574,7 +4586,7 @@
    "liste": 16,
    "niveau": 2,
    "source": "le dictionnaire",
-   "pre": "le",
+   "pre": "Le",
    "cible": "dictionnaire",
    "post": "",
    "dit": "le dictionnaire",
@@ -4603,7 +4615,7 @@
    "liste": 16,
    "niveau": 2,
    "source": "expliquer",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "expliquer",
    "post": "",
    "dit": "je vais expliquer",
@@ -4632,7 +4644,7 @@
    "liste": 16,
    "niveau": 2,
    "source": "une voyelle",
-   "pre": "une",
+   "pre": "Une",
    "cible": "voyelle",
    "post": "",
    "dit": "une voyelle",
@@ -4661,7 +4673,7 @@
    "liste": 16,
    "niveau": 2,
    "source": "une consonne",
-   "pre": "une",
+   "pre": "Une",
    "cible": "consonne",
    "post": "",
    "dit": "une consonne",
@@ -4696,7 +4708,7 @@
    "liste": 16,
    "niveau": 2,
    "source": "réciter",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "réciter",
    "post": "",
    "dit": "je vais réciter",
@@ -4733,7 +4745,7 @@
    "liste": 17,
    "niveau": 1,
    "source": "un pigeon",
-   "pre": "un",
+   "pre": "Un",
    "cible": "pigeon",
    "post": "",
    "dit": "un pigeon",
@@ -4760,7 +4772,7 @@
    "liste": 17,
    "niveau": 1,
    "source": "le grenier",
-   "pre": "le",
+   "pre": "Le",
    "cible": "grenier",
    "post": "",
    "dit": "le grenier",
@@ -4795,7 +4807,7 @@
    "liste": 17,
    "niveau": 1,
    "source": "gentil",
-   "pre": "il est",
+   "pre": "Il est",
    "cible": "gentil",
    "post": "",
    "dit": "il est gentil",
@@ -4826,7 +4838,7 @@
    "liste": 17,
    "niveau": 1,
    "source": "courageux",
-   "pre": "il est",
+   "pre": "Il est",
    "cible": "courageux",
    "post": "",
    "dit": "il est courageux",
@@ -4855,7 +4867,7 @@
    "liste": 17,
    "niveau": 1,
    "source": "blessé",
-   "pre": "il est",
+   "pre": "Il est",
    "cible": "blessé",
    "post": "",
    "dit": "il est blessé",
@@ -4884,7 +4896,7 @@
    "liste": 17,
    "niveau": 2,
    "source": "une mangeoire",
-   "pre": "une",
+   "pre": "Une",
    "cible": "mangeoire",
    "post": "",
    "dit": "une mangeoire",
@@ -4911,7 +4923,7 @@
    "liste": 17,
    "niveau": 2,
    "source": "soigner",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "soigner",
    "post": "",
    "dit": "je vais soigner",
@@ -4940,7 +4952,7 @@
    "liste": 17,
    "niveau": 2,
    "source": "le vétérinaire",
-   "pre": "le",
+   "pre": "Le",
    "cible": "vétérinaire",
    "post": "",
    "dit": "le vétérinaire",
@@ -4990,7 +5002,7 @@
    "liste": 17,
    "niveau": 2,
    "source": "le sang",
-   "pre": "le",
+   "pre": "Le",
    "cible": "sang",
    "post": "",
    "dit": "le sang",
@@ -5013,7 +5025,7 @@
    "liste": 17,
    "niveau": 2,
    "source": "fabriquer",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "fabriquer",
    "post": "",
    "dit": "je vais fabriquer",
@@ -5042,7 +5054,7 @@
    "liste": 18,
    "niveau": 1,
    "source": "installer",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "installer",
    "post": "",
    "dit": "je vais installer",
@@ -5072,7 +5084,7 @@
    "liste": 18,
    "niveau": 1,
    "source": "un pot",
-   "pre": "un",
+   "pre": "Un",
    "cible": "pot",
    "post": "",
    "dit": "un pot",
@@ -5095,7 +5107,7 @@
    "liste": 18,
    "niveau": 1,
    "source": "la peinture",
-   "pre": "la",
+   "pre": "La",
    "cible": "peinture",
    "post": "",
    "dit": "la peinture",
@@ -5124,21 +5136,21 @@
    "niveau": 1,
    "source": "vingt",
    "pre": "",
-   "cible": "vingt",
+   "cible": "Vingt",
    "post": "ans",
    "dit": "vingt ans",
    "etapes": [
     {
-     "t": "vingt",
+     "t": "Vingt",
      "leurres": [
-      "vin",
-      "vint",
-      "vind"
+      "vingt",
+      "Vin",
+      "Vint"
      ]
     }
    ],
    "acceptes": [
-    "vingt"
+    "Vingt"
    ]
   },
   {
@@ -5146,7 +5158,7 @@
    "liste": 18,
    "niveau": 1,
    "source": "un pinceau",
-   "pre": "un",
+   "pre": "Un",
    "cible": "pinceau",
    "post": "",
    "dit": "un pinceau",
@@ -5176,7 +5188,7 @@
    "liste": 18,
    "niveau": 2,
    "source": "rincer",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "rincer",
    "post": "",
    "dit": "je vais rincer",
@@ -5206,7 +5218,7 @@
    "liste": 18,
    "niveau": 2,
    "source": "simple",
-   "pre": "un jeu",
+   "pre": "Un jeu",
    "cible": "simple",
    "post": "",
    "dit": "un jeu simple",
@@ -5235,7 +5247,7 @@
    "liste": 18,
    "niveau": 2,
    "source": "une empreinte",
-   "pre": "une",
+   "pre": "Une",
    "cible": "empreinte",
    "post": "",
    "dit": "une empreinte",
@@ -5264,7 +5276,7 @@
    "liste": 18,
    "niveau": 2,
    "source": "dessiner",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "dessiner",
    "post": "",
    "dit": "je vais dessiner",
@@ -5300,7 +5312,7 @@
    "liste": 18,
    "niveau": 2,
    "source": "une main",
-   "pre": "une",
+   "pre": "Une",
    "cible": "main",
    "post": "",
    "dit": "une main",
@@ -5322,7 +5334,7 @@
    "liste": 19,
    "niveau": 1,
    "source": "une feuille",
-   "pre": "une",
+   "pre": "Une",
    "cible": "feuille",
    "post": "",
    "dit": "une feuille",
@@ -5351,7 +5363,7 @@
    "liste": 19,
    "niveau": 1,
    "source": "une abeille",
-   "pre": "une",
+   "pre": "Une",
    "cible": "abeille",
    "post": "",
    "dit": "une abeille",
@@ -5381,7 +5393,7 @@
    "liste": 19,
    "niveau": 1,
    "source": "la citrouille",
-   "pre": "la",
+   "pre": "La",
    "cible": "citrouille",
    "post": "",
    "dit": "la citrouille",
@@ -5411,7 +5423,7 @@
    "liste": 19,
    "niveau": 1,
    "source": "le soleil",
-   "pre": "le",
+   "pre": "Le",
    "cible": "soleil",
    "post": "",
    "dit": "le soleil",
@@ -5440,7 +5452,7 @@
    "liste": 19,
    "niveau": 1,
    "source": "briller",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "briller",
    "post": "",
    "dit": "je vais briller",
@@ -5469,7 +5481,7 @@
    "liste": 19,
    "niveau": 2,
    "source": "le voisin",
-   "pre": "le",
+   "pre": "Le",
    "cible": "voisin",
    "post": "",
    "dit": "le voisin",
@@ -5498,7 +5510,7 @@
    "liste": 19,
    "niveau": 2,
    "source": "vieil",
-   "pre": "un",
+   "pre": "Un",
    "cible": "vieil",
    "post": "arbre",
    "dit": "un vieil arbre",
@@ -5526,7 +5538,7 @@
    "liste": 19,
    "niveau": 2,
    "source": "un épouvantail",
-   "pre": "un",
+   "pre": "Un",
    "cible": "épouvantail",
    "post": "",
    "dit": "un épouvantail",
@@ -5567,7 +5579,7 @@
    "liste": 19,
    "niveau": 2,
    "source": "tailler",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "tailler",
    "post": "",
    "dit": "je vais tailler",
@@ -5596,7 +5608,7 @@
    "liste": 19,
    "niveau": 2,
    "source": "un arbre",
-   "pre": "un",
+   "pre": "Un",
    "cible": "arbre",
    "post": "",
    "dit": "un arbre",
@@ -5624,7 +5636,7 @@
    "liste": 20,
    "niveau": 1,
    "source": "un mois",
-   "pre": "un",
+   "pre": "Un",
    "cible": "mois",
    "post": "",
    "dit": "un mois",
@@ -5647,7 +5659,7 @@
    "liste": 20,
    "niveau": 1,
    "source": "un chiot",
-   "pre": "un",
+   "pre": "Un",
    "cible": "chiot",
    "post": "",
    "dit": "un chiot",
@@ -5676,7 +5688,7 @@
    "liste": 20,
    "niveau": 1,
    "source": "prochain",
-   "pre": "le",
+   "pre": "Le",
    "cible": "prochain",
    "post": "bus",
    "dit": "le prochain bus",
@@ -5705,21 +5717,21 @@
    "niveau": 1,
    "source": "loin",
    "pre": "",
-   "cible": "loin",
+   "cible": "Loin",
    "post": "",
    "dit": "loin",
    "etapes": [
     {
-     "t": "loin",
+     "t": "Loin",
      "leurres": [
-      "loi",
-      "louin",
-      "loint"
+      "loin",
+      "Loi",
+      "Louin"
      ]
     }
    ],
    "acceptes": [
-    "loin"
+    "Loin"
    ]
   },
   {
@@ -5727,7 +5739,7 @@
    "liste": 20,
    "niveau": 1,
    "source": "méfiant",
-   "pre": "il est",
+   "pre": "Il est",
    "cible": "méfiant",
    "post": "",
    "dit": "il est méfiant",
@@ -5764,14 +5776,14 @@
    "niveau": 2,
    "source": "bientôt",
    "pre": "",
-   "cible": "bientôt",
+   "cible": "Bientôt",
    "post": "",
    "dit": "bientôt",
    "etapes": [
     {
-     "t": "bi",
+     "t": "Bi",
      "leurres": [
-      "Bi"
+      "bi"
      ]
     },
     {
@@ -5790,7 +5802,7 @@
     }
    ],
    "acceptes": [
-    "bientôt"
+    "Bientôt"
    ]
   },
   {
@@ -5798,7 +5810,7 @@
    "liste": 20,
    "niveau": 2,
    "source": "un panier",
-   "pre": "un",
+   "pre": "Un",
    "cible": "panier",
    "post": "",
    "dit": "un panier",
@@ -5833,7 +5845,7 @@
    "liste": 20,
    "niveau": 2,
    "source": "un jouet",
-   "pre": "un",
+   "pre": "Un",
    "cible": "jouet",
    "post": "",
    "dit": "un jouet",
@@ -5862,7 +5874,7 @@
    "liste": 20,
    "niveau": 2,
    "source": "acheter",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "acheter",
    "post": "",
    "dit": "je vais acheter",
@@ -5893,7 +5905,7 @@
    "liste": 20,
    "niveau": 2,
    "source": "plein",
-   "pre": "un verre",
+   "pre": "Un verre",
    "cible": "plein",
    "post": "",
    "dit": "un verre plein",
@@ -5915,7 +5927,7 @@
    "liste": 21,
    "niveau": 1,
    "source": "une amie",
-   "pre": "une",
+   "pre": "Une",
    "cible": "amie",
    "post": "",
    "dit": "une amie",
@@ -5945,7 +5957,7 @@
    "liste": 21,
    "niveau": 1,
    "source": "une bougie",
-   "pre": "une",
+   "pre": "Une",
    "cible": "bougie",
    "post": "",
    "dit": "une bougie",
@@ -5974,7 +5986,7 @@
    "liste": 21,
    "niveau": 1,
    "source": "la joie",
-   "pre": "la",
+   "pre": "La",
    "cible": "joie",
    "post": "",
    "dit": "la joie",
@@ -5995,7 +6007,7 @@
    "liste": 21,
    "niveau": 1,
    "source": "fabriquer",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "fabriquer",
    "post": "",
    "dit": "je vais fabriquer",
@@ -6024,7 +6036,7 @@
    "liste": 21,
    "niveau": 1,
    "source": "une invitée",
-   "pre": "une",
+   "pre": "Une",
    "cible": "invitée",
    "post": "",
    "dit": "une invitée",
@@ -6054,7 +6066,7 @@
    "liste": 21,
    "niveau": 2,
    "source": "la venue",
-   "pre": "la",
+   "pre": "La",
    "cible": "venue",
    "post": "",
    "dit": "la venue",
@@ -6083,7 +6095,7 @@
    "liste": 21,
    "niveau": 2,
    "source": "une pâtisserie",
-   "pre": "une",
+   "pre": "Une",
    "cible": "pâtisserie",
    "post": "",
    "dit": "une pâtisserie",
@@ -6125,7 +6137,7 @@
    "liste": 21,
    "niveau": 2,
    "source": "une poupée",
-   "pre": "une",
+   "pre": "Une",
    "cible": "poupée",
    "post": "",
    "dit": "une poupée",
@@ -6154,7 +6166,7 @@
    "liste": 21,
    "niveau": 2,
    "source": "prêter",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "prêter",
    "post": "",
    "dit": "je vais prêter",
@@ -6185,7 +6197,7 @@
    "liste": 21,
    "niveau": 2,
    "source": "la journée",
-   "pre": "la",
+   "pre": "La",
    "cible": "journée",
    "post": "",
    "dit": "la journée",
@@ -6213,7 +6225,7 @@
    "liste": 22,
    "niveau": 1,
    "source": "une infirmière",
-   "pre": "une",
+   "pre": "Une",
    "cible": "infirmière",
    "post": "",
    "dit": "une infirmière",
@@ -6249,7 +6261,7 @@
    "liste": 22,
    "niveau": 1,
    "source": "une boulangère",
-   "pre": "une",
+   "pre": "Une",
    "cible": "boulangère",
    "post": "",
    "dit": "une boulangère",
@@ -6292,7 +6304,7 @@
    "liste": 22,
    "niveau": 1,
    "source": "un métier",
-   "pre": "un",
+   "pre": "Un",
    "cible": "métier",
    "post": "",
    "dit": "un métier",
@@ -6329,19 +6341,20 @@
    "niveau": 1,
    "source": "leur",
    "pre": "",
-   "cible": "leur",
+   "cible": "Leur",
    "post": "maison",
    "dit": "leur maison",
    "etapes": [
     {
-     "t": "leur",
+     "t": "Leur",
      "leurres": [
-      "leure"
+      "leur",
+      "Leure"
      ]
     }
    ],
    "acceptes": [
-    "leur"
+    "Leur"
    ]
   },
   {
@@ -6349,7 +6362,7 @@
    "liste": 22,
    "niveau": 1,
    "source": "la maman",
-   "pre": "la",
+   "pre": "La",
    "cible": "maman",
    "post": "",
    "dit": "la maman",
@@ -6378,7 +6391,7 @@
    "liste": 22,
    "niveau": 2,
    "source": "une boulangerie",
-   "pre": "une",
+   "pre": "Une",
    "cible": "boulangerie",
    "post": "",
    "dit": "une boulangerie",
@@ -6421,7 +6434,7 @@
    "liste": 22,
    "niveau": 2,
    "source": "visiter",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "visiter",
    "post": "",
    "dit": "je vais visiter",
@@ -6457,7 +6470,7 @@
    "liste": 22,
    "niveau": 2,
    "source": "déguster",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "déguster",
    "post": "",
    "dit": "je vais déguster",
@@ -6487,7 +6500,7 @@
    "liste": 22,
    "niveau": 2,
    "source": "une écolière",
-   "pre": "une",
+   "pre": "Une",
    "cible": "écolière",
    "post": "",
    "dit": "une écolière",
@@ -6537,7 +6550,7 @@
    "liste": 22,
    "niveau": 2,
    "source": "fière",
-   "pre": "elle est",
+   "pre": "Elle est",
    "cible": "fière",
    "post": "",
    "dit": "elle est fière",
@@ -6572,7 +6585,7 @@
    "liste": 23,
    "niveau": 1,
    "source": "ancien",
-   "pre": "un",
+   "pre": "Un",
    "cible": "ancien",
    "post": "château",
    "dit": "un ancien château",
@@ -6606,7 +6619,7 @@
    "liste": 23,
    "niveau": 1,
    "source": "un objet",
-   "pre": "un",
+   "pre": "Un",
    "cible": "objet",
    "post": "",
    "dit": "un objet",
@@ -6635,7 +6648,7 @@
    "liste": 23,
    "niveau": 1,
    "source": "une exposition",
-   "pre": "une",
+   "pre": "Une",
    "cible": "exposition",
    "post": "",
    "dit": "une exposition",
@@ -6676,7 +6689,7 @@
    "liste": 23,
    "niveau": 1,
    "source": "beau",
-   "pre": "un",
+   "pre": "Un",
    "cible": "beau",
    "post": "jour",
    "dit": "un beau jour",
@@ -6698,7 +6711,7 @@
    "liste": 23,
    "niveau": 1,
    "source": "heureux",
-   "pre": "il est",
+   "pre": "Il est",
    "cible": "heureux",
    "post": "",
    "dit": "il est heureux",
@@ -6727,7 +6740,7 @@
    "liste": 23,
    "niveau": 2,
    "source": "vieil",
-   "pre": "un",
+   "pre": "Un",
    "cible": "vieil",
    "post": "arbre",
    "dit": "un vieil arbre",
@@ -6755,7 +6768,7 @@
    "liste": 23,
    "niveau": 2,
    "source": "un appareil photo",
-   "pre": "un",
+   "pre": "Un",
    "cible": "appareil photo",
    "post": "",
    "dit": "un appareil photo",
@@ -6791,7 +6804,7 @@
    "liste": 23,
    "niveau": 2,
    "source": "une bille",
-   "pre": "une",
+   "pre": "Une",
    "cible": "bille",
    "post": "",
    "dit": "une bille",
@@ -6820,7 +6833,7 @@
    "liste": 23,
    "niveau": 2,
    "source": "une affaire",
-   "pre": "une",
+   "pre": "Une",
    "cible": "affaire",
    "post": "",
    "dit": "une affaire",
@@ -6856,7 +6869,7 @@
    "liste": 23,
    "niveau": 2,
    "source": "énorme",
-   "pre": "un",
+   "pre": "Un",
    "cible": "énorme",
    "post": "rocher",
    "dit": "un énorme rocher",
@@ -6892,7 +6905,7 @@
    "liste": 24,
    "niveau": 1,
    "source": "gourmand",
-   "pre": "un chat",
+   "pre": "Un chat",
    "cible": "gourmand",
    "post": "",
    "dit": "un chat gourmand",
@@ -6921,7 +6934,7 @@
    "liste": 24,
    "niveau": 1,
    "source": "une surprise",
-   "pre": "une",
+   "pre": "Une",
    "cible": "surprise",
    "post": "",
    "dit": "une surprise",
@@ -6948,7 +6961,7 @@
    "liste": 24,
    "niveau": 1,
    "source": "attraper",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "attraper",
    "post": "",
    "dit": "je vais attraper",
@@ -6977,7 +6990,7 @@
    "liste": 24,
    "niveau": 1,
    "source": "une assiette",
-   "pre": "une",
+   "pre": "Une",
    "cible": "assiette",
    "post": "",
    "dit": "une assiette",
@@ -7014,7 +7027,7 @@
    "liste": 24,
    "niveau": 1,
    "source": "bleu",
-   "pre": "un ciel",
+   "pre": "Un ciel",
    "cible": "bleu",
    "post": "",
    "dit": "un ciel bleu",
@@ -7037,7 +7050,7 @@
    "liste": 24,
    "niveau": 2,
    "source": "un gâteau",
-   "pre": "un",
+   "pre": "Un",
    "cible": "gâteau",
    "post": "",
    "dit": "un gâteau",
@@ -7066,7 +7079,7 @@
    "liste": 24,
    "niveau": 2,
    "source": "sec",
-   "pre": "un temps",
+   "pre": "Un temps",
    "cible": "sec",
    "post": "",
    "dit": "un temps sec",
@@ -7089,7 +7102,7 @@
    "liste": 24,
    "niveau": 2,
    "source": "bon",
-   "pre": "un",
+   "pre": "Un",
    "cible": "bon",
    "post": "gâteau",
    "dit": "un bon gâteau",
@@ -7112,7 +7125,7 @@
    "liste": 24,
    "niveau": 2,
    "source": "partager",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "partager",
    "post": "",
    "dit": "je vais partager",
@@ -7141,7 +7154,7 @@
    "liste": 24,
    "niveau": 2,
    "source": "moelleux",
-   "pre": "un gâteau",
+   "pre": "Un gâteau",
    "cible": "moelleux",
    "post": "",
    "dit": "un gâteau moelleux",
@@ -7170,7 +7183,7 @@
    "liste": 25,
    "niveau": 1,
    "source": "un animal",
-   "pre": "un",
+   "pre": "Un",
    "cible": "animal",
    "post": "",
    "dit": "un animal",
@@ -7206,7 +7219,7 @@
    "liste": 25,
    "niveau": 1,
    "source": "un cheval",
-   "pre": "un",
+   "pre": "Un",
    "cible": "cheval",
    "post": "",
    "dit": "un cheval",
@@ -7234,14 +7247,14 @@
    "niveau": 1,
    "source": "bientôt",
    "pre": "",
-   "cible": "bientôt",
+   "cible": "Bientôt",
    "post": "",
    "dit": "bientôt",
    "etapes": [
     {
-     "t": "bi",
+     "t": "Bi",
      "leurres": [
-      "Bi"
+      "bi"
      ]
     },
     {
@@ -7260,7 +7273,7 @@
     }
    ],
    "acceptes": [
-    "bientôt"
+    "Bientôt"
    ]
   },
   {
@@ -7268,7 +7281,7 @@
    "liste": 25,
    "niveau": 1,
    "source": "la ferme",
-   "pre": "la",
+   "pre": "La",
    "cible": "ferme",
    "post": "",
    "dit": "la ferme",
@@ -7295,7 +7308,7 @@
    "liste": 25,
    "niveau": 1,
    "source": "le journal",
-   "pre": "le",
+   "pre": "Le",
    "cible": "journal",
    "post": "",
    "dit": "le journal",
@@ -7322,7 +7335,7 @@
    "liste": 25,
    "niveau": 2,
    "source": "nombreux",
-   "pre": "ils sont",
+   "pre": "Ils sont",
    "cible": "nombreux",
    "post": "",
    "dit": "ils sont nombreux",
@@ -7351,7 +7364,7 @@
    "liste": 25,
    "niveau": 2,
    "source": "un oiseau",
-   "pre": "un",
+   "pre": "Un",
    "cible": "oiseau",
    "post": "",
    "dit": "un oiseau",
@@ -7381,7 +7394,7 @@
    "liste": 25,
    "niveau": 2,
    "source": "raconter",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "raconter",
    "post": "",
    "dit": "je vais raconter",
@@ -7417,14 +7430,15 @@
    "niveau": 2,
    "source": "à côté de",
    "pre": "",
-   "cible": "à côté",
+   "cible": "À côté",
    "post": "de",
    "dit": "à côté de",
    "etapes": [
     {
-     "t": "à ",
+     "t": "À ",
      "leurres": [
-      "a "
+      "à ",
+      "A "
      ]
     },
     {
@@ -7443,7 +7457,7 @@
     }
    ],
    "acceptes": [
-    "à côté"
+    "À côté"
    ]
   },
   {
@@ -7451,7 +7465,7 @@
    "liste": 25,
    "niveau": 2,
    "source": "un article",
-   "pre": "un",
+   "pre": "Un",
    "cible": "article",
    "post": "",
    "dit": "un article",
@@ -7479,7 +7493,7 @@
    "liste": 26,
    "niveau": 1,
    "source": "un sac",
-   "pre": "un",
+   "pre": "Un",
    "cible": "sac",
    "post": "",
    "dit": "un sac",
@@ -7501,7 +7515,7 @@
    "liste": 26,
    "niveau": 1,
    "source": "vert",
-   "pre": "un arbre",
+   "pre": "Un arbre",
    "cible": "vert",
    "post": "",
    "dit": "un arbre vert",
@@ -7524,7 +7538,7 @@
    "liste": 26,
    "niveau": 1,
    "source": "ranger",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "ranger",
    "post": "",
    "dit": "je vais ranger",
@@ -7553,7 +7567,7 @@
    "liste": 26,
    "niveau": 1,
    "source": "une valise",
-   "pre": "une",
+   "pre": "Une",
    "cible": "valise",
    "post": "",
    "dit": "une valise",
@@ -7586,7 +7600,7 @@
    "liste": 26,
    "niveau": 1,
    "source": "impatient",
-   "pre": "il est",
+   "pre": "Il est",
    "cible": "impatient",
    "post": "",
    "dit": "il est impatient",
@@ -7616,7 +7630,7 @@
    "liste": 26,
    "niveau": 2,
    "source": "la météo",
-   "pre": "la",
+   "pre": "La",
    "cible": "météo",
    "post": "",
    "dit": "la météo",
@@ -7653,7 +7667,7 @@
    "liste": 26,
    "niveau": 2,
    "source": "ensoleillé",
-   "pre": "un jour",
+   "pre": "Un jour",
    "cible": "ensoleillé",
    "post": "",
    "dit": "un jour ensoleillé",
@@ -7694,7 +7708,7 @@
    "liste": 26,
    "niveau": 2,
    "source": "frais",
-   "pre": "un jus",
+   "pre": "Un jus",
    "cible": "frais",
    "post": "",
    "dit": "un jus frais",
@@ -7717,7 +7731,7 @@
    "liste": 26,
    "niveau": 2,
    "source": "chaud",
-   "pre": "il fait",
+   "pre": "Il fait",
    "cible": "chaud",
    "post": "",
    "dit": "il fait chaud",
@@ -7740,7 +7754,7 @@
    "liste": 26,
    "niveau": 2,
    "source": "une chaussette",
-   "pre": "une",
+   "pre": "Une",
    "cible": "chaussette",
    "post": "",
    "dit": "une chaussette",
@@ -7776,7 +7790,7 @@
    "liste": 27,
    "niveau": 1,
    "source": "deuxième",
-   "pre": "le",
+   "pre": "Le",
    "cible": "deuxième",
    "post": "jour",
    "dit": "le deuxième jour",
@@ -7817,7 +7831,7 @@
    "liste": 27,
    "niveau": 1,
    "source": "rédiger",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "rédiger",
    "post": "",
    "dit": "je vais rédiger",
@@ -7847,7 +7861,7 @@
    "liste": 27,
    "niveau": 1,
    "source": "un texte",
-   "pre": "un",
+   "pre": "Un",
    "cible": "texte",
    "post": "",
    "dit": "un texte",
@@ -7874,7 +7888,7 @@
    "liste": 27,
    "niveau": 1,
    "source": "extraordinaire",
-   "pre": "un voyage",
+   "pre": "Un voyage",
    "cible": "extraordinaire",
    "post": "",
    "dit": "un voyage extraordinaire",
@@ -7904,20 +7918,21 @@
    "niveau": 1,
    "source": "six",
    "pre": "",
-   "cible": "six",
+   "cible": "Six",
    "post": "ans",
    "dit": "six ans",
    "etapes": [
     {
-     "t": "six",
+     "t": "Six",
      "leurres": [
-      "sis",
-      "sisse"
+      "six",
+      "Sis",
+      "Sisse"
      ]
     }
    ],
    "acceptes": [
-    "six"
+    "Six"
    ]
   },
   {
@@ -7925,7 +7940,7 @@
    "liste": 27,
    "niveau": 2,
    "source": "excellent",
-   "pre": "un",
+   "pre": "Un",
    "cible": "excellent",
    "post": "gâteau",
    "dit": "un excellent gâteau",
@@ -7962,7 +7977,7 @@
    "liste": 27,
    "niveau": 2,
    "source": "un séjour",
-   "pre": "un",
+   "pre": "Un",
    "cible": "séjour",
    "post": "",
    "dit": "un séjour",
@@ -7990,7 +8005,7 @@
    "liste": 27,
    "niveau": 2,
    "source": "l'extérieur",
-   "pre": "l'",
+   "pre": "L'",
    "cible": "extérieur",
    "post": "",
    "dit": "l'extérieur",
@@ -8030,7 +8045,7 @@
    "liste": 27,
    "niveau": 2,
    "source": "un souvenir",
-   "pre": "un",
+   "pre": "Un",
    "cible": "souvenir",
    "post": "",
    "dit": "un souvenir",
@@ -8059,7 +8074,7 @@
    "liste": 27,
    "niveau": 2,
    "source": "curieux",
-   "pre": "il est",
+   "pre": "Il est",
    "cible": "curieux",
    "post": "",
    "dit": "il est curieux",
@@ -8094,7 +8109,7 @@
    "liste": 28,
    "niveau": 1,
    "source": "la semaine",
-   "pre": "la",
+   "pre": "La",
    "cible": "semaine",
    "post": "",
    "dit": "la semaine",
@@ -8129,7 +8144,7 @@
    "liste": 28,
    "niveau": 1,
    "source": "une laiterie",
-   "pre": "une",
+   "pre": "Une",
    "cible": "laiterie",
    "post": "",
    "dit": "une laiterie",
@@ -8167,14 +8182,15 @@
    "niveau": 1,
    "source": "pendant",
    "pre": "",
-   "cible": "pendant",
+   "cible": "Pendant",
    "post": "",
    "dit": "pendant",
    "etapes": [
     {
-     "t": "pen",
+     "t": "Pen",
      "leurres": [
-      "pan"
+      "pen",
+      "Pan"
      ]
     },
     {
@@ -8187,7 +8203,7 @@
     }
    ],
    "acceptes": [
-    "pendant"
+    "Pendant"
    ]
   },
   {
@@ -8195,7 +8211,7 @@
    "liste": 28,
    "niveau": 1,
    "source": "un fromage",
-   "pre": "un",
+   "pre": "Un",
    "cible": "fromage",
    "post": "",
    "dit": "un fromage",
@@ -8224,7 +8240,7 @@
    "liste": 28,
    "niveau": 1,
    "source": "gouter",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "gouter",
    "post": "",
    "dit": "je vais gouter",
@@ -8254,7 +8270,7 @@
    "liste": 28,
    "niveau": 2,
    "source": "le laitier",
-   "pre": "le",
+   "pre": "Le",
    "cible": "laitier",
    "post": "",
    "dit": "le laitier",
@@ -8291,7 +8307,7 @@
    "liste": 28,
    "niveau": 2,
    "source": "une bouteille",
-   "pre": "une",
+   "pre": "Une",
    "cible": "bouteille",
    "post": "",
    "dit": "une bouteille",
@@ -8326,7 +8342,7 @@
    "liste": 28,
    "niveau": 2,
    "source": "livrer",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "livrer",
    "post": "",
    "dit": "je vais livrer",
@@ -8356,14 +8372,15 @@
    "niveau": 2,
    "source": "autrefois",
    "pre": "",
-   "cible": "autrefois",
+   "cible": "Autrefois",
    "post": "",
    "dit": "autrefois",
    "etapes": [
     {
-     "t": "autre",
+     "t": "Autre",
      "leurres": [
-      "otre"
+      "autre",
+      "Otre"
      ]
     },
     {
@@ -8376,7 +8393,7 @@
     }
    ],
    "acceptes": [
-    "autrefois"
+    "Autrefois"
    ]
   },
   {
@@ -8384,7 +8401,7 @@
    "liste": 28,
    "niveau": 2,
    "source": "une vache",
-   "pre": "une",
+   "pre": "Une",
    "cible": "vache",
    "post": "",
    "dit": "une vache",
@@ -8411,7 +8428,7 @@
    "liste": 29,
    "niveau": 1,
    "source": "une étoile",
-   "pre": "une",
+   "pre": "Une",
    "cible": "étoile",
    "post": "",
    "dit": "une étoile",
@@ -8445,7 +8462,7 @@
    "liste": 29,
    "niveau": 1,
    "source": "filant",
-   "pre": "un",
+   "pre": "Un",
    "cible": "filant",
    "post": "nuage",
    "dit": "un filant nuage",
@@ -8474,7 +8491,7 @@
    "liste": 29,
    "niveau": 1,
    "source": "le jardin",
-   "pre": "le",
+   "pre": "Le",
    "cible": "jardin",
    "post": "",
    "dit": "le jardin",
@@ -8502,7 +8519,7 @@
    "liste": 29,
    "niveau": 1,
    "source": "le ciel",
-   "pre": "le",
+   "pre": "Le",
    "cible": "ciel",
    "post": "",
    "dit": "le ciel",
@@ -8530,7 +8547,7 @@
    "liste": 29,
    "niveau": 1,
    "source": "un vœu",
-   "pre": "un",
+   "pre": "Un",
    "cible": "vœu",
    "post": "",
    "dit": "un vœu",
@@ -8552,7 +8569,7 @@
    "liste": 29,
    "niveau": 2,
    "source": "espérer",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "espérer",
    "post": "",
    "dit": "je vais espérer",
@@ -8590,7 +8607,7 @@
    "liste": 29,
    "niveau": 2,
    "source": "l'espace",
-   "pre": "l'",
+   "pre": "L'",
    "cible": "espace",
    "post": "",
    "dit": "l'espace",
@@ -8617,7 +8634,7 @@
    "liste": 29,
    "niveau": 2,
    "source": "une passion",
-   "pre": "une",
+   "pre": "Une",
    "cible": "passion",
    "post": "",
    "dit": "une passion",
@@ -8645,7 +8662,7 @@
    "liste": 29,
    "niveau": 2,
    "source": "une planète",
-   "pre": "une",
+   "pre": "Une",
    "cible": "planète",
    "post": "",
    "dit": "une planète",
@@ -8680,7 +8697,7 @@
    "liste": 29,
    "niveau": 2,
    "source": "imaginer",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "imaginer",
    "post": "",
    "dit": "je vais imaginer",
@@ -8723,7 +8740,7 @@
    "liste": 30,
    "niveau": 1,
    "source": "une activité",
-   "pre": "une",
+   "pre": "Une",
    "cible": "activité",
    "post": "",
    "dit": "une activité",
@@ -8753,7 +8770,7 @@
    "liste": 30,
    "niveau": 1,
    "source": "dernier",
-   "pre": "le",
+   "pre": "Le",
    "cible": "dernier",
    "post": "jour",
    "dit": "le dernier jour",
@@ -8783,14 +8800,14 @@
    "niveau": 1,
    "source": "avant",
    "pre": "",
-   "cible": "avant",
+   "cible": "Avant",
    "post": "",
    "dit": "avant",
    "etapes": [
     {
-     "t": "a",
+     "t": "A",
      "leurres": [
-      "A"
+      "a"
      ]
     },
     {
@@ -8803,7 +8820,7 @@
     }
    ],
    "acceptes": [
-    "avant"
+    "Avant"
    ]
   },
   {
@@ -8811,7 +8828,7 @@
    "liste": 30,
    "niveau": 1,
    "source": "les vacances",
-   "pre": "les",
+   "pre": "Les",
    "cible": "vacances",
    "post": "",
    "dit": "les vacances",
@@ -8848,7 +8865,7 @@
    "liste": 30,
    "niveau": 1,
    "source": "amusant",
-   "pre": "un jeu",
+   "pre": "Un jeu",
    "cible": "amusant",
    "post": "",
    "dit": "un jeu amusant",
@@ -8883,7 +8900,7 @@
    "liste": 30,
    "niveau": 2,
    "source": "un jeu",
-   "pre": "un",
+   "pre": "Un",
    "cible": "jeu",
    "post": "",
    "dit": "un jeu",
@@ -8905,7 +8922,7 @@
    "liste": 30,
    "niveau": 2,
    "source": "une sortie",
-   "pre": "une",
+   "pre": "Une",
    "cible": "sortie",
    "post": "",
    "dit": "une sortie",
@@ -8932,7 +8949,7 @@
    "liste": 30,
    "niveau": 2,
    "source": "réviser",
-   "pre": "je vais",
+   "pre": "Je vais",
    "cible": "réviser",
    "post": "",
    "dit": "je vais réviser",
@@ -8963,14 +8980,15 @@
    "niveau": 2,
    "source": "ensemble",
    "pre": "",
-   "cible": "ensemble",
+   "cible": "Ensemble",
    "post": "",
    "dit": "ensemble",
    "etapes": [
     {
-     "t": "en",
+     "t": "En",
      "leurres": [
-      "an"
+      "en",
+      "An"
      ]
     },
     {
@@ -8982,7 +9000,7 @@
     }
    ],
    "acceptes": [
-    "ensemble"
+    "Ensemble"
    ]
   },
   {
@@ -8990,7 +9008,7 @@
    "liste": 30,
    "niveau": 2,
    "source": "un pique-nique",
-   "pre": "un",
+   "pre": "Un",
    "cible": "pique-nique",
    "post": "",
    "dit": "un pique-nique",

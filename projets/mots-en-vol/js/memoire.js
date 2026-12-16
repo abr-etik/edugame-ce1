@@ -25,10 +25,11 @@ export function estVu(id) { return !!etats[id] && etats[id].vu > 0; }
  * Ordre (04-analyse-mathisse §3) : mots dus aujourd'hui (les plus fragiles d'abord),
  * nouveaux mots de la liste en cours (montrés avec leur réponse), mots jamais vus des
  * listes déjà étudiées, puis les moins solides.
+ * listes = { actives: [numéros des listes cochées par le parent], enCours: la plus récente }.
  */
-export function preparerFile(mots, listeEnCours) {
+export function preparerFile(mots, { actives, enCours: listeEnCours }) {
   const auj = jour();
-  const actifs = mots.filter(m => m.liste <= listeEnCours);
+  const actifs = mots.filter(m => actives.includes(m.liste));
   const dus = [], nouveaux = [], anciens = [], autres = [];
   for (const m of actifs) {
     const e = etats[m.id];
@@ -95,17 +96,16 @@ export function noter(id, juste, type, rapide) {
   return maitrise;
 }
 
-export function bilan(mots, listeEnCours) {
-  let maitrise = 0, connu = 0, encours = 0, jamais = 0;
-  for (const m of mots) {
-    if (m.liste > listeEnCours) continue;
-    const e = etats[m.id];
-    if (!e || !e.vu) jamais++;
-    else if (e.b >= BOITE_MAITRISE) maitrise++;
-    else if (e.b >= BOITE_CONNU) connu++;
-    else encours++;
-  }
-  return { maitrise, connu, encours, jamais };
+/** Stade d'acquisition d'un mot : "jamais", "encours", "connu" ou "maitrise". */
+export function stade(id) {
+  const e = etats[id];
+  return !e || !e.vu ? "jamais" : e.b >= BOITE_MAITRISE ? "maitrise" : e.b >= BOITE_CONNU ? "connu" : "encours";
+}
+
+export function bilan(mots, actives) {
+  const r = { maitrise: 0, connu: 0, encours: 0, jamais: 0 };
+  for (const m of mots) if (actives.includes(m.liste)) r[stade(m.id)]++;
+  return r;
 }
 
 export function melanger(t) {
