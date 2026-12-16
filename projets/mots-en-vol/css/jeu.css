@@ -326,3 +326,20 @@ img { -webkit-user-drag: none; }
 
 .badge-test { color: #c0392b; }
 #p-test { width: 22px; height: 22px; }
+
+/* Choix du joueur */
+#profils { justify-content: flex-start; gap: 10px; padding-top: max(28px, env(safe-area-inset-top)); overflow-y: auto; }
+.titre-app { font-family: "Ecriture attachee", cursive; font-size: clamp(34px, 11vw, 48px); text-align: center; color: #2f6fb0; margin-top: 6px; }
+.qui { text-align: center; font-size: 24px; font-weight: 700; margin-bottom: 8px; }
+.grille-profils { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; width: 100%; max-width: 440px; margin: 0 auto; }
+.carte-joueur { background: #fff; border-radius: 22px; padding: 10px 8px 12px; box-shadow: 0 5px 0 rgba(0,0,0,.08); display: flex; flex-direction: column; align-items: center; gap: 6px; font: inherit; color: inherit; border: 0; }
+.carte-joueur .portrait { width: 100%; aspect-ratio: 1; border-radius: 16px; overflow: hidden; background: #f6efdf; }
+.carte-joueur .portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
+.carte-joueur .nom-j { font-size: 22px; font-weight: 700; }
+.carte-joueur .info-j { font-size: 14px; color: var(--gris); }
+.carte-joueur.ajout { background: transparent; box-shadow: none; border: 3px dashed #c9b99a; justify-content: center; }
+.carte-joueur.ajout .plus { font-size: 64px; line-height: 1; color: #b09a74; }
+#form-profil { display: flex; flex-direction: column; gap: 14px; text-align: center; font-size: 22px; width: min(340px, 100%); }
+#np-nom { font: inherit; font-size: 24px; padding: 12px; border-radius: 14px; border: 2px solid #c9bcc6; text-align: center; }
+.salut { position: relative; }
+.chip-joueur { position: absolute; top: 12px; right: 12px; font-size: 13px; padding: 6px 10px; border-radius: 999px; background: #eef4ff; color: #2f6fb0; font-weight: 700; }

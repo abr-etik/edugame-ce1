@@ -11,8 +11,24 @@
 <link rel="stylesheet" href="css/jeu.css">
 </head>
 <body>
+<!-- Choix du joueur (premier écran) -->
+<section id="profils" class="ecran">
+  <h1 class="titre-app">Mots en vol</h1>
+  <p class="qui">Qui joue ?</p>
+  <div class="grille-profils" id="grille-profils"></div>
+</section>
+
+<div class="voile" id="nouveau-profil">
+  <form class="carte" id="form-profil">
+    <p>Nouveau joueur</p>
+    <input type="text" id="np-nom" maxlength="20" placeholder="Prénom" autocomplete="off" required>
+    <button class="gros vert" type="submit">C'est parti !</button>
+    <button class="moyen discret" type="button" id="np-annuler">Annuler</button>
+  </form>
+</div>
+
 <!-- Accueil -->
-<section id="accueil" class="ecran actif">
+<section id="accueil" class="ecran">
   <div class="barre-haut">
     <button class="rond" id="btn-son" aria-label="Son"></button>
     <button class="rond discret" id="btn-parent" aria-label="Réglages (parents)"></button>
@@ -21,6 +37,7 @@
     <span class="compteur" id="acc-plumes"></span>
   </div>
   <div class="carte salut" id="salut">
+    <button class="chip-joueur" id="btn-joueur" aria-label="Changer de joueur">Changer de joueur</button>
     <h1 id="salut-titre">Salut !</h1>
     <p id="salut-sous"></p>
     <div class="barre-ligne"><span>Découverts</span><div class="barre"><i id="b-decouverts" class="bleue"></i></div><b id="n-decouverts"></b></div>

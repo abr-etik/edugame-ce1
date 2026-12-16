@@ -5,7 +5,7 @@ import * as memoire from "./memoire.js";
 import { lire, ecrire, effacer } from "./stockage.js";
 import { oeufSVG, ICONE_HP } from "./graphismes.js";
 
-export const echapperHTML = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
+export const echapperHTML = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
 export const DUREE_PARTIE = 90000;          // 1 min 30 (00-contexte-enfant)
 const REPRISE_APRES = 3;                    // un mot raté revient 3 mots plus tard
 const $ = s => document.querySelector(s);

@@ -115,3 +115,9 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 - Stades expliqués dans l'espace parent : un cran par jour au plus ; connu = réussi 2 jours différents ; maîtrisé = 4 jours, sans hésiter.
 - Mode test (espace parent) : sans la limite d'un cran par jour ni l'exigence de rapidité, connu dès 2 bonnes réponses, maîtrisé dès 4. « mode test » s'affiche sur l'accueil tant qu'il est actif.
 - Nouvelles planches : épervier, faucon pèlerin, buse variable, milan royal, busard cendré (le moyen-duc n'a pas de planche de Gould sur Wikimedia).
+
+## Profils (décembre 2026)
+
+- Premier écran : « Qui joue ? ». Une carte par joueur (son compagnon, son prénom, son nombre de rapaces) et une carte « + Nouveau joueur ». L'écran revient à chaque ouverture de l'appli ; sur l'accueil, « Changer de joueur » y ramène.
+- Chaque profil a sa propre progression : clés `motsenvol-<id>-profil`, `-mots`, `-journal`, `-partie`. Communes : `motsenvol-profils`, `motsenvol-actif`, `motsenvol-son`. La progression d'avant les profils devient le profil « p1 », sous le prénom enregistré.
+- Espace parent, bloc « Profil » : renommer, copier la progression d'un autre profil (tout sauf le prénom ; le mode test et le jeu forcé du profil sont gardés ; la partie en cours n'est pas copiée), supprimer le profil. Sauvegarde, restauration et remise à zéro ne touchent que le profil ouvert.

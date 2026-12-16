@@ -1,8 +1,9 @@
 // Mots en vol : navigation, accueil, fin de partie (le nid), couvoir, carte des territoires, espace parent.
 import * as son from "./son.js";
 import * as memoire from "./memoire.js";
-import { lire, ecrire, effacer, toutesLesCles, jour } from "./stockage.js";
-import { Partie } from "./partie.js";
+import { lire, ecrire, effacer, toutesLesCles, jour, listeProfils, profilActif, lireDe, joueurChoisi, oublierJoueur,
+  choisirProfil, creerProfil, renommerProfil, supprimerProfilActif, copierProgression } from "./stockage.js";
+import { Partie, echapperHTML } from "./partie.js";
 import { Chasse } from "./chasse.js";
 import { Fins } from "./fins.js";
 import { RAPACES, TERRITOIRES, RARETES, OFFERT, parId, prix, planche, vignette, territoire } from "./rapaces.js";
@@ -21,6 +22,7 @@ profil = {
 // Listes hebdomadaires cochées par le parent ; la plus récente est « en cours » (ses mots sont présentés).
 if (!Array.isArray(profil.listes)) profil.listes = Array.from({ length: profil.liste }, (_, i) => i + 1);
 const listes = () => ({ actives: profil.listes, enCours: Math.max(0, ...profil.listes) });
+if (profilActif()) profil.prenom = profilActif().nom;   // le prénom vient de la liste des profils
 if (profil.nid !== undefined) { profil.oeufs += profil.nid; delete profil.nid; delete profil.eclos; }  // profil de la V1
 const sauverProfil = () => ecrire("profil", profil);
 
@@ -351,7 +353,12 @@ function espaceParent() {
       <div class="mots-l">${uniques.map(m => `<span class="st-${memoire.stade(m.id)}">${m.pre ? m.cible : m.cible.toLowerCase()}</span>`).join("")}</div></details>`;
   }).join("");
   const journal = lire("journal", []);
+  const autres = listeProfils().filter(p => p.id !== profilActif()?.id);
   $("#parent-corps").innerHTML = `
+  <div class="bloc"><h3>Profil</h3>
+    <div class="ligne"><input type="text" id="p-prenom" value="${echapperHTML(profil.prenom)}" maxlength="20" placeholder="Prénom"><button class="btn-p" id="p-prenom-ok">Renommer</button></div>
+    ${autres.length ? `<p>Copier la progression d'un autre profil dans celui-ci (mots, œufs, rapaces, carte, listes cochées). Le prénom de ce profil est gardé ; sa progression actuelle est remplacée.</p>
+    <div class="ligne"><select id="p-source">${autres.map(p => `<option value="${p.id}">${echapperHTML(p.nom)}</option>`).join("")}</select><button class="btn-p" id="p-copier">Copier</button></div>` : "<p>Pour tester sans toucher à la progression de l'enfant : créez un autre profil depuis l'écran « Qui joue ? ».</p>"}</div>
   <div class="bloc"><h3>Listes de mots</h3>
     <p>Cochez les listes étudiées en classe. La plus récente cochée est « en cours » : ses mots sont d'abord montrés, puis demandés. Les autres passent en révision. Touchez une liste pour voir ses mots.</p>
     <p class="legende"><span class="st-jamais">pas vu</span><span class="st-encours">en cours</span><span class="st-connu">connu</span><span class="st-maitrise">maîtrisé</span></p>
@@ -367,10 +374,8 @@ function espaceParent() {
     <p>Essayer un jeu (rien n'est compté : ni progrès, ni œufs, ni parties du jour) :</p>
     <div class="ligne"><button class="btn-p" id="p-essai-mots">Mot à mot</button><button class="btn-p" id="p-essai-chasse">Chasse aux fautes</button><button class="btn-p" id="p-essai-fins">Ce qu'on n'entend pas</button></div></div>
   <div class="bloc"><h3>Mode test</h3>
-    <p>Pour essayer la progression sans attendre les jours : un mot devient connu dès 2 bonnes réponses, maîtrisé dès 4, même dans la même journée. Les réponses comptent vraiment : pensez à le désactiver.</p>
+    <p>Pour essayer la progression sans attendre les jours : un mot devient connu dès 2 bonnes réponses, maîtrisé dès 4, même dans la même journée. Les réponses comptent vraiment : à utiliser dans un profil de test, pas dans celui de l'enfant.</p>
     <label class="ligne"><input type="checkbox" id="p-test" ${profil.test ? "checked" : ""}> Activer le mode test</label></div>
-  <div class="bloc"><h3>Prénom</h3>
-    <div class="ligne"><input type="text" id="p-prenom" value="${profil.prenom.replace(/"/g, "")}" maxlength="20" placeholder="(facultatif)"><button class="btn-p" id="p-prenom-ok">Enregistrer</button></div></div>
   <div class="bloc"><h3>Aujourd'hui</h3>
     <p>Parties jouées : ${p.n} sur ${PARTIES_PAR_JOUR + p.bonus}.</p>
     <div class="ligne"><button class="btn-p" id="p-bonus">Offrir une partie de plus</button><button class="btn-p" id="p-zero">Remettre à zéro (${PARTIES_PAR_JOUR} parties)</button></div></div>
@@ -387,7 +392,7 @@ function espaceParent() {
     <div class="ligne"><button class="btn-p" id="p-export">Exporter</button>
     <label class="btn-p" style="background:#fff;color:#2b2430;border:1px solid #c9bcc6">Restaurer<input type="file" id="p-import" accept=".json" hidden></label></div></div>
   <div class="bloc"><h3>Images</h3><p>Planches de John Gould, <i>The Birds of Great Britain</i> (1862-1873), domaine public (Wikimedia Commons).</p></div>
-  <div class="bloc"><h3>Tout effacer</h3><div class="ligne"><button class="btn-p" id="p-raz" style="background:#a33">Remettre à zéro</button></div></div>
+  <div class="bloc"><h3>Tout effacer</h3><div class="ligne"><button class="btn-p" id="p-raz" style="background:#a33">Remettre à zéro</button><button class="btn-p" id="p-suppr" style="background:#a33">Supprimer ce profil</button></div></div>
   <button class="btn-p retour-bas" id="p-retour">← Retour à l'accueil</button>`;
   $("#p-listes").onclick = e => { if (e.target.matches("input[type=checkbox]")) e.stopPropagation(); };
   $("#p-listes").onchange = e => {
@@ -405,7 +410,15 @@ function espaceParent() {
   $("#p-essai-fins").onclick = () => essayer("fins");
   $("#p-test").onchange = e => { profil.test = e.target.checked; memoire.activerModeTest(profil.test); sauverProfil(); };
   $("#p-mode").onchange = e => { profil.mode = e.target.value; sauverProfil(); };
-  $("#p-prenom-ok").onclick = () => { profil.prenom = $("#p-prenom").value.trim(); sauverProfil(); $("#p-prenom-ok").textContent = "Enregistré ✓"; };
+  $("#p-prenom-ok").onclick = () => {
+    const nom = $("#p-prenom").value.trim(); if (!nom) return;
+    renommerProfil(nom); profil.prenom = nom; sauverProfil(); $("#p-prenom-ok").textContent = "Renommé ✓";
+  };
+  if ($("#p-copier")) $("#p-copier").onclick = () => {
+    const src = $("#p-source").value, nomSrc = $("#p-source").selectedOptions[0].textContent;
+    if (confirm(`Remplacer la progression de ${profil.prenom} par celle de ${nomSrc} ? (Le prénom ${profil.prenom} est gardé.)`)) copierProgression(src);
+  };
+  $("#p-suppr").onclick = () => { if (confirm(`Supprimer le profil ${profil.prenom} et toute sa progression ?`)) supprimerProfilActif(); };
   $("#p-bonus").onclick = () => { partiesDuJour().bonus++; sauverProfil(); espaceParent(); };
   $("#p-zero").onclick = () => { const j = partiesDuJour(); j.n = 0; j.bonus = 0; sauverProfil(); espaceParent(); };
   $("#p-export").onclick = () => {
@@ -424,9 +437,23 @@ function espaceParent() {
     } catch { alert("Fichier non reconnu."); }
   };
   $("#p-raz").onclick = () => {
-    if (!confirm("Effacer toute la progression ?")) return;
+    if (!confirm(`Effacer toute la progression de ${profil.prenom} ?`)) return;
     toutesLesCles().forEach(effacer); location.reload();
   };
+}
+
+// --- Choix du joueur ---
+function ecranProfils() {
+  montrer("profils");
+  const cartes = listeProfils().map(p => {
+    const pr = lireDe(p.id, "profil", {}) || {};
+    const r = parId[pr.compagnon]?.img ? parId[pr.compagnon] : parId[OFFERT];
+    const n = (pr.possedes || [OFFERT]).length;
+    return `<button class="carte-joueur" data-p="${p.id}"><span class="portrait"><img src="${vignette(r)}" alt=""></span>
+      <span class="nom-j">${echapperHTML(p.nom)}</span><span class="info-j">${n} rapace${n > 1 ? "s" : ""}</span></button>`;
+  });
+  $("#grille-profils").innerHTML = cartes.join("") +
+    `<button class="carte-joueur ajout" id="btn-ajout"><span class="plus">+</span><span class="nom-j">Nouveau joueur</span></button>`;
 }
 
 // --- Démarrage ---
@@ -435,6 +462,17 @@ async function demarrer() {
   donnees = await (await fetch("data/mots.json")).json();
   if (!parId[profil.compagnon]?.img) profil.compagnon = OFFERT;
   $("#btn-jouer").onclick = jouer;
+  $("#grille-profils").onclick = e => {
+    const c = e.target.closest("[data-p]"); if (c) return choisirProfil(c.dataset.p);
+    if (e.target.closest("#btn-ajout")) { $("#np-nom").value = ""; $("#nouveau-profil").classList.add("actif"); $("#np-nom").focus(); }
+  };
+  $("#np-annuler").onclick = () => $("#nouveau-profil").classList.remove("actif");
+  $("#form-profil").onsubmit = e => {
+    e.preventDefault();
+    const nom = $("#np-nom").value.trim(); if (!nom) return;
+    choisirProfil(creerProfil(nom));
+  };
+  $("#btn-joueur").onclick = () => { oublierJoueur(); ecranProfils(); };
   $("#btn-son").onclick = () => { son.deverrouiller(); son.basculerSon(); $("#btn-son").innerHTML = iconeSon(son.sonActif()); };
   $("#btn-couvoir").onclick = () => couvoir();
   $("#btn-territoires").onclick = () => territoires();
@@ -454,14 +492,14 @@ async function demarrer() {
   $("#btn-parent").onclick = barriere;   // protégé par une petite multiplication
   // Le geste retour ne quitte jamais une partie : il la met en pause (03 §10).
   window.addEventListener("popstate", () => {
+    if ($("#profils").classList.contains("actif")) { history.pushState({ ecran: "profils" }, ""); return; }   // pas de retour sans choisir
     if (partie && !partie.fini) { history.pushState({ ecran: "jeu" }, ""); partie.pause(); return; }
     if ($("#eclosion").classList.contains("actif")) { $("#eclosion").classList.remove("actif"); }
     if ($("#fiche-rapace").classList.contains("actif")) { fermerFiche(); if (history.state?.ecran === "couvoir") return; }
     accueil();
   });
   document.addEventListener("pointerdown", () => son.deverrouiller(), { once: true });
-  sauverProfil();
-  accueil();
+  if (joueurChoisi()) { sauverProfil(); accueil(); } else ecranProfils();
   if ("serviceWorker" in navigator && location.protocol !== "file:") navigator.serviceWorker.register("sw.js");
 }
 
