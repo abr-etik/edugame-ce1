@@ -18,6 +18,7 @@ export class Partie {
     this.tousLesMots = mots;
     this.parId = new Map(mots.map(m => [m.id, m]));
     this.surFin = surFin;
+    this.essai = !!opts.essai;   // partie d'essai du parent : rien n'est enregistré
     this.listes = listes;
     if (reprise) Object.assign(this, this.restaurer(reprise));
     else {
@@ -221,9 +222,10 @@ export class Partie {
     const c = this.courant;
     const ms = performance.now() - c.debut;
     const rapide = ms < 2200 + 1800 * c.mot.etapes.length;
-    const maitrise = memoire.noter(c.mot.id, juste, c.type, rapide);
+    const maitrise = this.essai ? false : memoire.noter(c.mot.id, juste, c.type, rapide);
     this.niveau = Math.max(0, Math.min(1, this.niveau + (juste ? (rapide ? .04 : .02) : -.07)));
     this.vus++;
+    if (this.essai) return maitrise;
     const j = lire("journal", []);
     j.push({ t: Date.now(), id: c.mot.id, type: c.type, rep: c.choix.join("|"), ok: juste, ms: Math.round(ms), niveau: +this.niveau.toFixed(3) });
     ecrire("journal", j.slice(-4000));
@@ -338,6 +340,7 @@ export class Partie {
   }
 
   sauverReprise() {
+    if (this.essai) return;
     ecrire("partie", {
       jour: new Date().toDateString(), file: this.file, reprises: this.reprises, temps: this.temps,
       oeufs: this.oeufs, reussis: this.reussis, combo: this.combo, comboMax: this.comboMax, oeufsCombo: this.oeufsCombo,
@@ -357,7 +360,7 @@ export class Partie {
     document.removeEventListener("visibilitychange", this.surVisibilite);
     $("#pause").classList.remove("actif");
     this.zoneBulles.innerHTML = ""; $("#phrase").innerHTML = "";
-    effacer("partie");
+    if (!this.essai) effacer("partie");
     setTimeout(() => this.surFin({
       abandon: !!abandon, reussis: this.reussis, oeufs: this.oeufs, oeufsCombo: this.oeufsCombo, comboMax: this.comboMax,
       aRevoir: this.aRevoir.map(id => this.parId.get(id)).filter(Boolean).slice(0, 8),

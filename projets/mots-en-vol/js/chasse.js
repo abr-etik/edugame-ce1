@@ -183,9 +183,10 @@ export class Chasse extends Partie {
   noterMot(id, juste, f) {
     const ms = performance.now() - this.courant.debut;
     const rapide = ms < 12000;
-    const maitrise = memoire.noter(id, juste, "rappel", rapide);
+    const maitrise = this.essai ? false : memoire.noter(id, juste, "rappel", rapide);
     this.niveau = Math.max(0, Math.min(1, this.niveau + (juste ? (rapide ? .04 : .02) : -.07)));
     this.vus++;
+    if (this.essai) return maitrise;
     const jl = lire("journal", []);
     jl.push({ t: Date.now(), id, mode: "chasse", phrase: this.courant.phrase.id, faux: f.faux, rep: f.choix.join("|"), ok: juste, ms: Math.round(ms), niveau: +this.niveau.toFixed(3) });
     ecrire("journal", jl.slice(-4000));

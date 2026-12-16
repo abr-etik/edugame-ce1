@@ -95,6 +95,18 @@ function jouer() {
   });
 }
 
+// Partie d'essai lancée par le parent : ni statistiques, ni œufs, ni partie du jour décomptée.
+function essayer(mode) {
+  son.deverrouiller();
+  montrer("jeu");
+  son.musique(true);
+  partie = new (mode === "chasse" ? Chasse : Partie)(donnees.mots, {
+    listes: listes(), phrases: donnees.phrases, niveau: profil.niveau, essai: true,
+    compagnon: vignette(parId[profil.compagnon]), fond: planche(parId[profil.compagnon]),
+    surFin: () => { partie = null; son.musique(false); espaceParent(); },
+  });
+}
+
 // L'oiseau dont le nid se remplit : celui choisi au couvoir, sinon le moins cher disponible.
 function cibleCourante() {
   if (profil.cible && !possede(profil.cible)) return parId[profil.cible];
@@ -333,12 +345,14 @@ function espaceParent() {
     <div class="ligne"><select id="p-mode">
       <option value="auto" ${profil.mode === "auto" ? "selected" : ""}>Automatique</option>
       <option value="mots" ${profil.mode === "mots" ? "selected" : ""}>Toujours « Mot à mot »</option>
-      <option value="chasse" ${profil.mode === "chasse" ? "selected" : ""}>Toujours « Chasse aux fautes »</option></select></div></div>
+      <option value="chasse" ${profil.mode === "chasse" ? "selected" : ""}>Toujours « Chasse aux fautes »</option></select></div>
+    <p>Essayer un jeu (rien n'est compté : ni progrès, ni œufs, ni parties du jour) :</p>
+    <div class="ligne"><button class="btn-p" id="p-essai-mots">Mot à mot</button><button class="btn-p" id="p-essai-chasse">Chasse aux fautes</button></div></div>
   <div class="bloc"><h3>Prénom</h3>
     <div class="ligne"><input type="text" id="p-prenom" value="${profil.prenom.replace(/"/g, "")}" maxlength="20" placeholder="(facultatif)"><button class="btn-p" id="p-prenom-ok">Enregistrer</button></div></div>
   <div class="bloc"><h3>Aujourd'hui</h3>
     <p>Parties jouées : ${p.n} sur ${PARTIES_PAR_JOUR + p.bonus}.</p>
-    <div class="ligne"><button class="btn-p" id="p-bonus">Offrir une partie de plus</button></div></div>
+    <div class="ligne"><button class="btn-p" id="p-bonus">Offrir une partie de plus</button><button class="btn-p" id="p-zero">Remettre à zéro (${PARTIES_PAR_JOUR} parties)</button></div></div>
   <div class="bloc"><h3>Progrès (listes cochées)</h3>
     <table><tr><td>Maîtrisés</td><td><b>${bil.maitrise}</b></td></tr><tr><td>Connus</td><td><b>${bil.connu}</b></td></tr>
     <tr><td>En cours</td><td><b>${bil.encours}</b></td></tr><tr><td>Pas encore vus</td><td><b>${bil.jamais}</b></td></tr></table>
@@ -363,9 +377,12 @@ function espaceParent() {
     document.querySelectorAll(".liste-p").forEach((d, i) => d.open = ouverts[i]);
     $("#parent-corps").scrollTop = haut;
   };
+  $("#p-essai-mots").onclick = () => essayer("mots");
+  $("#p-essai-chasse").onclick = () => essayer("chasse");
   $("#p-mode").onchange = e => { profil.mode = e.target.value; sauverProfil(); };
   $("#p-prenom-ok").onclick = () => { profil.prenom = $("#p-prenom").value.trim(); sauverProfil(); $("#p-prenom-ok").textContent = "Enregistré ✓"; };
   $("#p-bonus").onclick = () => { partiesDuJour().bonus++; sauverProfil(); espaceParent(); };
+  $("#p-zero").onclick = () => { const j = partiesDuJour(); j.n = 0; j.bonus = 0; sauverProfil(); espaceParent(); };
   $("#p-export").onclick = () => {
     const tout = Object.fromEntries(toutesLesCles().map(k => [k, lire(k)]));
     const a = document.createElement("a");
