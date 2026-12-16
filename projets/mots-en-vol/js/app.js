@@ -3,6 +3,7 @@ import * as son from "./son.js";
 import * as memoire from "./memoire.js";
 import { lire, ecrire, effacer, toutesLesCles, jour } from "./stockage.js";
 import { Partie } from "./partie.js";
+import { Chasse } from "./chasse.js";
 import { RAPACES, TERRITOIRES, RARETES, OFFERT, parId, prix, planche, vignette, territoire } from "./rapaces.js";
 import { oeufSVG, plumeSVG, nidSVG, silhouette, iconeSon, ICONE_ENGRENAGE } from "./graphismes.js";
 
@@ -14,7 +15,7 @@ let donnees = null, partie = null;
 let profil = lire("profil", null) || {};
 profil = {
   liste: LISTE_PAR_DEFAUT, niveau: .2, oeufs: 0, plumes: 0, possedes: [OFFERT], compagnon: OFFERT,
-  cible: null, territoires: ["jardins"], prenom: "", jours: {}, ...profil,
+  cible: null, territoires: ["jardins"], prenom: "", jours: {}, mode: "auto", ...profil,
 };
 // Listes hebdomadaires cochées par le parent ; la plus récente est « en cours » (ses mots sont présentés).
 if (!Array.isArray(profil.listes)) profil.listes = Array.from({ length: profil.liste }, (_, i) => i + 1);
@@ -62,21 +63,31 @@ function accueil() {
   $("#compagnon").src = planche(parId[profil.compagnon]);
   const reprise = lire("partie", null), reste = partiesRestantes(), b = $("#btn-jouer");
   if (reprise) { $("#btn-jouer-txt").textContent = "Continuer"; $("#btn-jouer-sous").textContent = "ta partie t'attend"; b.disabled = false; }
-  else if (reste > 0) { $("#btn-jouer-txt").textContent = "Jouer"; $("#btn-jouer-sous").textContent = texteParties(reste); b.disabled = false; }
+  else if (reste > 0) { $("#btn-jouer-txt").textContent = "Jouer"; $("#btn-jouer-sous").textContent = modeDuJeu() === "chasse" ? "chasse aux fautes" : texteParties(reste); b.disabled = false; }
   else { $("#btn-jouer-txt").textContent = "À demain !"; $("#btn-jouer-sous").textContent = "tes rapaces se reposent"; b.disabled = true; }
+}
+
+// Jeu de la prochaine partie. Automatique : « Mot à mot » d'abord ; la chasse aux fautes, une partie
+// sur deux, dès que 8 mots des listes cochées sont connus (le parent peut forcer l'un ou l'autre).
+const SEUIL_CHASSE = 8;
+function modeDuJeu() {
+  if (profil.mode === "mots" || profil.mode === "chasse") return profil.mode;
+  const connus = donnees.mots.filter(m => profil.listes.includes(m.liste) && ["connu", "maitrise"].includes(memoire.stade(m.id))).length;
+  return connus >= SEUIL_CHASSE && partiesDuJour().n % 2 === 1 ? "chasse" : "mots";
 }
 
 function jouer() {
   son.deverrouiller();
   const reprise = lire("partie", null);
+  const mode = reprise ? "mots" : modeDuJeu();
   if (!reprise) {
     if (partiesRestantes() <= 0) return accueil();
     partiesDuJour().n++; sauverProfil();
   }
   montrer("jeu");
   son.musique(true);
-  partie = new Partie(donnees.mots, {
-    listes: listes(),
+  partie = new (mode === "chasse" ? Chasse : Partie)(donnees.mots, {
+    listes: listes(), phrases: donnees.phrases,
     niveau: Math.max(0, profil.niveau - .1),   // échauffement : un cran en dessous
     compagnon: vignette(parId[profil.compagnon]),
     fond: planche(parId[profil.compagnon]),
@@ -317,6 +328,12 @@ function espaceParent() {
     <p>Cochez les listes étudiées en classe. La plus récente cochée est « en cours » : ses mots sont d'abord montrés, puis demandés. Les autres passent en révision. Touchez une liste pour voir ses mots.</p>
     <p class="legende"><span class="st-jamais">pas vu</span><span class="st-encours">en cours</span><span class="st-connu">connu</span><span class="st-maitrise">maîtrisé</span></p>
     <div id="p-listes">${blocListes}</div></div>
+  <div class="bloc"><h3>Jeu</h3>
+    <p>Automatique : « Mot à mot » ; la chasse aux fautes s'ajoute une partie sur deux dès que ${SEUIL_CHASSE} mots sont connus.</p>
+    <div class="ligne"><select id="p-mode">
+      <option value="auto" ${profil.mode === "auto" ? "selected" : ""}>Automatique</option>
+      <option value="mots" ${profil.mode === "mots" ? "selected" : ""}>Toujours « Mot à mot »</option>
+      <option value="chasse" ${profil.mode === "chasse" ? "selected" : ""}>Toujours « Chasse aux fautes »</option></select></div></div>
   <div class="bloc"><h3>Prénom</h3>
     <div class="ligne"><input type="text" id="p-prenom" value="${profil.prenom.replace(/"/g, "")}" maxlength="20" placeholder="(facultatif)"><button class="btn-p" id="p-prenom-ok">Enregistrer</button></div></div>
   <div class="bloc"><h3>Aujourd'hui</h3>
@@ -346,6 +363,7 @@ function espaceParent() {
     document.querySelectorAll(".liste-p").forEach((d, i) => d.open = ouverts[i]);
     $("#parent-corps").scrollTop = haut;
   };
+  $("#p-mode").onchange = e => { profil.mode = e.target.value; sauverProfil(); };
   $("#p-prenom-ok").onclick = () => { profil.prenom = $("#p-prenom").value.trim(); sauverProfil(); $("#p-prenom-ok").textContent = "Enregistré ✓"; };
   $("#p-bonus").onclick = () => { partiesDuJour().bonus++; sauverProfil(); espaceParent(); };
   $("#p-export").onclick = () => {

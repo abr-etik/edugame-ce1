@@ -5,6 +5,7 @@ import * as memoire from "./memoire.js";
 import { lire, ecrire, effacer } from "./stockage.js";
 import { oeufSVG, ICONE_HP } from "./graphismes.js";
 
+export const echapperHTML = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
 export const DUREE_PARTIE = 90000;          // 1 min 30 (00-contexte-enfant)
 const REPRISE_APRES = 3;                    // un mot raté revient 3 mots plus tard
 const $ = s => document.querySelector(s);
@@ -12,14 +13,15 @@ const vibrer = ms => { try { navigator.vibrate && navigator.vibrate(ms); } catch
 const echapper = s => s.replace(/&/g, "&amp;").replace(/</g, "&lt;");
 
 export class Partie {
-  constructor(mots, { listes, niveau, reprise, compagnon, fond, surFin }) {
+  constructor(mots, opts) {
+    const { listes, niveau, reprise, compagnon, fond, surFin } = opts;
     this.tousLesMots = mots;
     this.parId = new Map(mots.map(m => [m.id, m]));
     this.surFin = surFin;
     this.listes = listes;
     if (reprise) Object.assign(this, this.restaurer(reprise));
     else {
-      this.file = memoire.preparerFile(mots, listes).map(m => ({ id: m.id, type: m.nouveau ? "copie" : "rappel" }));
+      this.file = this.preparer(mots, opts);
       this.reprises = [];
       this.temps = DUREE_PARTIE;
       this.oeufs = 0; this.reussis = 0; this.combo = 0; this.comboMax = 0; this.oeufsCombo = 0;
@@ -43,6 +45,10 @@ export class Partie {
     son.prechargerVoix(this.file.slice(0, 6).map(e => e.id));
     setTimeout(() => this.suivant(), 400);
     window.__partie = this;   // pour les tests automatiques
+  }
+
+  preparer(mots, { listes }) {
+    return memoire.preparerFile(mots, listes).map(m => ({ id: m.id, type: m.nouveau ? "copie" : "rappel" }));
   }
 
   liaisons() {
@@ -140,12 +146,18 @@ export class Partie {
     const c = this.courant, e = c.mot.etapes[c.etape];
     const nb = Math.min(e.leurres.length, 1 + Math.round(this.niveau * 2.4));
     const choix = memoire.melanger([e.t, ...e.leurres.slice(0, Math.max(1, nb))]);
-    const z = this.zoneBulles.getBoundingClientRect();
-    const n = choix.length;
     // Dernière partie du mot : un point dans chaque bulle, pour que l'enfant sache que le mot s'arrête là
     // (sinon « ren » et « rents » pourraient être justes tous les deux).
-    const fin = c.etape === c.mot.etapes.length - 1;
-    // Une grille (1 ou 2 rangées de 2) ; chaque bulle un peu décalée dans sa case pour un air naturel.
+    this.dessinerBulles(choix, c.etape === c.mot.etapes.length - 1);
+    c.bloque = false;
+    clearTimeout(this.minuteurAide);
+    if (c.type === "copie") this.minuteurAide = setTimeout(() => this.indice(), 4000);
+  }
+
+  // Une grille (1 ou 2 rangées de 2) ; chaque bulle un peu décalée dans sa case pour un air naturel.
+  dessinerBulles(choix, fin, mini = 22) {
+    const z = this.zoneBulles.getBoundingClientRect();
+    const n = choix.length;
     const rangs = n <= 2 ? [n] : n === 3 ? [2, 1] : [2, 2];
     const hCase = z.height / rangs.length;
     const d = Math.round(Math.min(160, z.width / 2 * .88, hCase * .88));
@@ -159,12 +171,9 @@ export class Partie {
     });
     this.zoneBulles.innerHTML = choix.map((t, i) => {
       const [x, y] = cases[i];
-      const taille = Math.max(22, Math.min(46, Math.floor(d * 1.25 / Math.max(3, t.trim().length + (fin ? 2 : 1)))));
+      const taille = Math.max(mini, Math.min(46, Math.floor(d * 1.25 / Math.max(3, t.trim().length + (fin ? 2 : 1)))));
       return `<button class="bulle entre" data-t="${t.replace(/"/g, "&quot;")}" style="--d:${d}px;--retard:${(i * .07).toFixed(2)}s;left:${x}px;top:${y}px;font-size:${taille}px"><span>${echapper(t.trim() || "␣")}${fin ? '<i class="point">.</i>' : ""}</span></button>`;
     }).join("");
-    c.bloque = false;
-    clearTimeout(this.minuteurAide);
-    if (c.type === "copie") this.minuteurAide = setTimeout(() => this.indice(), 4000);
   }
 
   indice() {

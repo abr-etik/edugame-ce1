@@ -156,10 +156,10 @@ img { -webkit-user-drag: none; }
 #pause .moyen.discret { color: #fff; }
 
 /* --- Fin de partie --- */
-.fin-carte { flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center; min-height: 0; padding-top: 18px; }
+.fin-carte { flex: 1; overflow: hidden; display: flex; flex-direction: column; align-items: center; text-align: center; min-height: 0; padding-top: 18px; }
 .fin-carte h2 { font-size: 34px; }
 .fin-sous { color: var(--gris); font-size: 17px; }
-.nid { width: min(86vw, 340px, 46vh); aspect-ratio: 1; margin: 10px auto 4px; }
+.nid { width: min(86vw, 340px, 38vh); aspect-ratio: 1; margin: 10px auto 4px; }
 .nid svg { width: 100%; height: 100%; display: block; }
 .nid .oeuf { opacity: 0; transform-box: fill-box; transform-origin: center; }
 .nid .place.plein .oeuf { opacity: 1; }
@@ -276,3 +276,17 @@ img { -webkit-user-drag: none; }
 .st-encours { background: #ffe9c7; color: #8a5200; }
 .st-connu { background: #dcecff; color: #1f5b99; }
 .st-maitrise { background: #d6f3d6; color: #24702a; }
+
+/* --- Chasse aux fautes --- */
+.chasse .phrase { font-size: clamp(20px, 6.2vw, 30px); line-height: 2.1; column-gap: .28em; row-gap: 0; padding: 4px 34px 4px 8px; }
+.chasse .phrase .groupe { align-items: baseline; }
+.mc { border-radius: 10px; padding: 0 3px; cursor: pointer; transition: background .15s; }
+.mc.choisi { background: #ffe7b0; box-shadow: 0 0 0 3px #ffb43a; }
+.mc.indice { text-decoration: underline wavy #ff9a3c 2px; text-underline-offset: 6px; }
+.mc.corrige { color: var(--juste); }
+.mc.corrige.ok { color: var(--juste); animation: brille .5s; }
+.mc.tremble { animation: tremble .35s; }
+@keyframes tremble { 25% { transform: translateX(-4px) } 75% { transform: translateX(4px) } }
+.phrase .ponct { color: var(--texte); }
+.phrase.finie .mc { cursor: default; }
+.consigne-chasse { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; font-size: 22px; color: #8a6a4c; padding: 0 24px; animation: entre .4s; }

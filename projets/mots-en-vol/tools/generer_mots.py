@@ -533,6 +533,83 @@ def leurres_debut(t, pre):
     return out
 
 
+ELISIONS = ("l'", "d'", "j'", "n'", "s'", "c'", "qu'", "m'", "t'")
+
+
+def decouper_phrase(texte):
+    """Phrase -> jetons {t, colle} ; colle = collé au jeton précédent (après l', avant la ponctuation)."""
+    jetons = []
+    for brut in texte.split():
+        if brut in (":", "?", "!", ";"):
+            jetons.append(dict(t="\u00a0" + brut, colle=True)); continue
+        fin = ""
+        while brut and brut[-1] in ".,!?;:":
+            fin = brut[-1] + fin; brut = brut[:-1]
+        bas = brut.lower()
+        el = next((e for e in ELISIONS if bas.startswith(e) and len(bas) > len(e)), None)
+        if el and bas != "aujourd'hui":
+            jetons.append(dict(t=brut[:len(el)], colle=False))
+            jetons.append(dict(t=brut[len(el):], colle=True))
+        else:
+            jetons.append(dict(t=brut, colle=False))
+        if fin:
+            jetons.append(dict(t=fin, colle=True))
+    return jetons
+
+
+HOMOPHONES = {"à", "a", "au", "est", "et", "ont", "on", "sont", "son", "sa", "vont"}
+
+
+def fautes_mot(mot, interdits):
+    """Le mot entier écrit avec une seule faute plausible (mêmes pièges que le mode Mot à mot).
+    Pas de liaison écrite ni de majuscule ici ; pas de faute qui soit un autre mot des listes
+    (« loup » pour « loupe »), sauf pour les homophones travaillés exprès (à/a, son/sont…)."""
+    et = etapes(mot, "")
+    acc = variantes(mot)
+    out = []
+    for k, e in enumerate(et):
+        for x in e["leurres"]:
+            faux = "".join(x if j == k else o["t"] for j, o in enumerate(et))
+            if faux in acc or faux.lower() == mot.lower() or faux in out:
+                continue
+            if faux != faux.lower() and faux != maj(mot):   # majuscule : seulement « Novembre », « Français »
+                continue
+            if faux.lower() in interdits and mot not in HOMOPHONES:
+                continue
+            out.append(faux)
+    return out
+
+
+def phrases(mots):
+    """Phrases de la chasse aux fautes : chaque mot des listes y est repéré, avec ses fautes possibles."""
+    par_cible = {}
+    for m in mots:
+        if " " not in m["cible"]:
+            par_cible.setdefault(m["cible"].lower(), m)   # la première liste où il apparaît
+    res = []
+    for n, ligne in enumerate((ICI / "tools" / "phrases.txt").read_text().splitlines()):
+        ligne = ligne.strip()
+        if not ligne or ligne.startswith("#"):
+            continue
+        jetons = decouper_phrase(ligne)
+        pieges = []
+        for i, j in enumerate(jetons):
+            m = par_cible.get(j["t"].lower())
+            if not m:
+                continue
+            fs = fautes_mot(j["t"].lower(), par_cible)
+            if i == 0:
+                fs = [maj(f) for f in fs]
+            if fs:
+                j["mot"] = m["id"]; j["fautes"] = fs[:4]
+                pieges.append(m["liste"])
+        if not pieges:
+            print("  phrase sans mot des listes :", ligne)
+            continue
+        res.append(dict(id=f"ph-{len(res) + 1:03d}", texte=ligne, liste=max(pieges), jetons=jetons))
+    return res
+
+
 def maj(t):
     return t[:1].upper() + t[1:]
 
@@ -598,8 +675,9 @@ def main():
                                      etapes=et, acceptes=acc))
     SORTIE.parent.mkdir(parents=True, exist_ok=True)
     titres = {l["numero"]: l["titre"] for l in src["listes"]}
-    SORTIE.write_text(json.dumps(dict(source=src["source"], titres=titres, mots=mots), ensure_ascii=False, indent=1))
-    print(len(mots), "mots ->", SORTIE)
+    ph = phrases(mots)
+    SORTIE.write_text(json.dumps(dict(source=src["source"], titres=titres, mots=mots, phrases=ph), ensure_ascii=False, indent=1))
+    print(len(mots), "mots,", len(ph), "phrases ->", SORTIE)
 
 
 if __name__ == "__main__":

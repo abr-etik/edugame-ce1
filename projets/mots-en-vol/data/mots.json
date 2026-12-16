@@ -9038,5 +9038,6029 @@
     "pique-nique"
    ]
   }
+ ],
+ "phrases": [
+  {
+   "id": "ph-001",
+   "texte": "Voici un élève de mon école.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Voici",
+     "colle": false,
+     "mot": "voici",
+     "fautes": [
+      "Voisi",
+      "Voissi"
+     ]
+    },
+    {
+     "t": "un",
+     "colle": false
+    },
+    {
+     "t": "élève",
+     "colle": false,
+     "mot": "un-eleve",
+     "fautes": [
+      "èlève",
+      "elève",
+      "éllève",
+      "éléve"
+     ]
+    },
+    {
+     "t": "de",
+     "colle": false
+    },
+    {
+     "t": "mon",
+     "colle": false
+    },
+    {
+     "t": "école",
+     "colle": false,
+     "mot": "l-ecole",
+     "fautes": [
+      "ècole",
+      "ecole",
+      "équole",
+      "écaule"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-002",
+   "texte": "La maitresse écrit un mot au tableau.",
+   "liste": 8,
+   "jetons": [
+    {
+     "t": "La",
+     "colle": false
+    },
+    {
+     "t": "maitresse",
+     "colle": false,
+     "mot": "la-maitresse",
+     "fautes": [
+      "mètresse",
+      "métresse",
+      "meitresse",
+      "maitress"
+     ]
+    },
+    {
+     "t": "écrit",
+     "colle": false
+    },
+    {
+     "t": "un",
+     "colle": false
+    },
+    {
+     "t": "mot",
+     "colle": false,
+     "mot": "un-mot",
+     "fautes": [
+      "mo",
+      "mod",
+      "mos",
+      "mau"
+     ]
+    },
+    {
+     "t": "au",
+     "colle": false,
+     "mot": "il-va-au-parc",
+     "fautes": [
+      "o",
+      "aux",
+      "eau"
+     ]
+    },
+    {
+     "t": "tableau",
+     "colle": false,
+     "mot": "un-tableau",
+     "fautes": [
+      "tablo",
+      "tablau"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-003",
+   "texte": "Cette année, je vais noter les mots de français.",
+   "liste": 1,
+   "jetons": [
+    {
+     "t": "Cette",
+     "colle": false
+    },
+    {
+     "t": "année",
+     "colle": false,
+     "mot": "une-annee",
+     "fautes": [
+      "anée",
+      "anné",
+      "anner",
+      "ané"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "noter",
+     "colle": false,
+     "mot": "je-vais-noter",
+     "fautes": [
+      "nauter",
+      "notter",
+      "noté",
+      "notez"
+     ]
+    },
+    {
+     "t": "les",
+     "colle": false
+    },
+    {
+     "t": "mots",
+     "colle": false
+    },
+    {
+     "t": "de",
+     "colle": false
+    },
+    {
+     "t": "français",
+     "colle": false,
+     "mot": "le-francais",
+     "fautes": [
+      "frençais",
+      "francais",
+      "fransais",
+      "françai"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-004",
+   "texte": "Mon copain va arriver dans la cour.",
+   "liste": 2,
+   "jetons": [
+    {
+     "t": "Mon",
+     "colle": false
+    },
+    {
+     "t": "copain",
+     "colle": false,
+     "mot": "un-copain",
+     "fautes": [
+      "caupain",
+      "coppain",
+      "copin",
+      "copein"
+     ]
+    },
+    {
+     "t": "va",
+     "colle": false
+    },
+    {
+     "t": "arriver",
+     "colle": false,
+     "mot": "je-vais-arriver",
+     "fautes": [
+      "ariver",
+      "arrivé",
+      "arrivez",
+      "arrivet"
+     ]
+    },
+    {
+     "t": "dans",
+     "colle": false,
+     "mot": "dans-la-classe",
+     "fautes": [
+      "dan",
+      "dant",
+      "dand",
+      "den"
+     ]
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "cour",
+     "colle": false,
+     "mot": "la-cour",
+     "fautes": [
+      "coure"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-005",
+   "texte": "Je vais découvrir ma nouvelle classe.",
+   "liste": 2,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "découvrir",
+     "colle": false,
+     "mot": "je-vais-decouvrir",
+     "fautes": [
+      "dècouvrir",
+      "decouvrir",
+      "déquouvrir",
+      "découvrire"
+     ]
+    },
+    {
+     "t": "ma",
+     "colle": false
+    },
+    {
+     "t": "nouvelle",
+     "colle": false,
+     "mot": "une-nouvelle-maison",
+     "fautes": [
+      "nouvell",
+      "nouvel",
+      "nouvele"
+     ]
+    },
+    {
+     "t": "classe",
+     "colle": false,
+     "mot": "la-classe",
+     "fautes": [
+      "class",
+      "clas",
+      "clase",
+      "clac"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-006",
+   "texte": "Je vais retrouver la maitresse dans la classe.",
+   "liste": 2,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "retrouver",
+     "colle": false,
+     "mot": "je-vais-retrouver",
+     "fautes": [
+      "retrouvé",
+      "retrouvez",
+      "retrouvet"
+     ]
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "maitresse",
+     "colle": false,
+     "mot": "la-maitresse",
+     "fautes": [
+      "mètresse",
+      "métresse",
+      "meitresse",
+      "maitress"
+     ]
+    },
+    {
+     "t": "dans",
+     "colle": false,
+     "mot": "dans-la-classe",
+     "fautes": [
+      "dan",
+      "dant",
+      "dand",
+      "den"
+     ]
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "classe",
+     "colle": false,
+     "mot": "la-classe",
+     "fautes": [
+      "class",
+      "clas",
+      "clase",
+      "clac"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-007",
+   "texte": "Le petit enfant est toujours content.",
+   "liste": 3,
+   "jetons": [
+    {
+     "t": "Le",
+     "colle": false
+    },
+    {
+     "t": "petit",
+     "colle": false,
+     "mot": "un-petit-chat",
+     "fautes": [
+      "pettit",
+      "peti",
+      "petid",
+      "petis"
+     ]
+    },
+    {
+     "t": "enfant",
+     "colle": false,
+     "mot": "un-enfant",
+     "fautes": [
+      "anfant",
+      "enfan",
+      "enfand",
+      "enfans"
+     ]
+    },
+    {
+     "t": "est",
+     "colle": false,
+     "mot": "il-est-content",
+     "fautes": [
+      "et",
+      "es",
+      "ai",
+      "é"
+     ]
+    },
+    {
+     "t": "toujours",
+     "colle": false,
+     "mot": "toujours",
+     "fautes": [
+      "toujour",
+      "toujourt",
+      "toujourd",
+      "toujoure"
+     ]
+    },
+    {
+     "t": "content",
+     "colle": false,
+     "mot": "il-est-content-2",
+     "fautes": [
+      "conten",
+      "contend",
+      "contens",
+      "contan"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-008",
+   "texte": "Maintenant, il est plus grand.",
+   "liste": 3,
+   "jetons": [
+    {
+     "t": "Maintenant",
+     "colle": false,
+     "mot": "maintenant",
+     "fautes": [
+      "Mintenant",
+      "Meintenant",
+      "Maintennant",
+      "Maintenan"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "il",
+     "colle": false
+    },
+    {
+     "t": "est",
+     "colle": false,
+     "mot": "il-est-content",
+     "fautes": [
+      "et",
+      "es",
+      "ai",
+      "é"
+     ]
+    },
+    {
+     "t": "plus",
+     "colle": false,
+     "mot": "plus-grand",
+     "fautes": [
+      "plu",
+      "plut",
+      "plue"
+     ]
+    },
+    {
+     "t": "grand",
+     "colle": false,
+     "mot": "un-grand-arbre",
+     "fautes": [
+      "gran",
+      "grant",
+      "grans",
+      "gren"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-009",
+   "texte": "J'aime beaucoup mon grand copain.",
+   "liste": 3,
+   "jetons": [
+    {
+     "t": "J'",
+     "colle": false
+    },
+    {
+     "t": "aime",
+     "colle": true
+    },
+    {
+     "t": "beaucoup",
+     "colle": false,
+     "mot": "beaucoup",
+     "fautes": [
+      "bocoup",
+      "baucoup",
+      "beauquoup",
+      "beaucou"
+     ]
+    },
+    {
+     "t": "mon",
+     "colle": false
+    },
+    {
+     "t": "grand",
+     "colle": false,
+     "mot": "un-grand-arbre",
+     "fautes": [
+      "gran",
+      "grant",
+      "grans",
+      "gren"
+     ]
+    },
+    {
+     "t": "copain",
+     "colle": false,
+     "mot": "un-copain",
+     "fautes": [
+      "caupain",
+      "coppain",
+      "copin",
+      "copein"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-010",
+   "texte": "Un gros ver sort de la terre ce matin.",
+   "liste": 4,
+   "jetons": [
+    {
+     "t": "Un",
+     "colle": false
+    },
+    {
+     "t": "gros",
+     "colle": false,
+     "mot": "un-gros-chien",
+     "fautes": [
+      "gro",
+      "grot",
+      "grod",
+      "grau"
+     ]
+    },
+    {
+     "t": "ver",
+     "colle": false,
+     "mot": "un-ver-de-terre",
+     "fautes": [
+      "vers",
+      "verre"
+     ]
+    },
+    {
+     "t": "sort",
+     "colle": false
+    },
+    {
+     "t": "de",
+     "colle": false
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "terre",
+     "colle": false,
+     "mot": "la-terre",
+     "fautes": [
+      "terr",
+      "ter",
+      "tere"
+     ]
+    },
+    {
+     "t": "ce",
+     "colle": false
+    },
+    {
+     "t": "matin",
+     "colle": false,
+     "mot": "un-matin",
+     "fautes": [
+      "mattin",
+      "matain",
+      "matein",
+      "mattain"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-011",
+   "texte": "Monsieur, je vais vous prêter ma loupe.",
+   "liste": 4,
+   "jetons": [
+    {
+     "t": "Monsieur",
+     "colle": false,
+     "mot": "monsieur",
+     "fautes": [
+      "Mesieur",
+      "Mosieur",
+      "Monsieu",
+      "Monsieure"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "vous",
+     "colle": false
+    },
+    {
+     "t": "prêter",
+     "colle": false,
+     "mot": "je-vais-preter",
+     "fautes": [
+      "prèter",
+      "preter",
+      "praiter",
+      "prêtter"
+     ]
+    },
+    {
+     "t": "ma",
+     "colle": false
+    },
+    {
+     "t": "loupe",
+     "colle": false
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-012",
+   "texte": "Je vais observer une rose avec ma loupe.",
+   "liste": 4,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "observer",
+     "colle": false,
+     "mot": "je-vais-observer",
+     "fautes": [
+      "aubserver",
+      "observé",
+      "observez",
+      "observet"
+     ]
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "rose",
+     "colle": false,
+     "mot": "une-rose",
+     "fautes": [
+      "rause",
+      "ros"
+     ]
+    },
+    {
+     "t": "avec",
+     "colle": false
+    },
+    {
+     "t": "ma",
+     "colle": false
+    },
+    {
+     "t": "loupe",
+     "colle": false
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-013",
+   "texte": "Je vais présenter mon exposé devant tout le monde.",
+   "liste": 5,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "présenter",
+     "colle": false,
+     "mot": "je-vais-presenter",
+     "fautes": [
+      "prèsenter",
+      "presenter",
+      "prézenter",
+      "préssenter"
+     ]
+    },
+    {
+     "t": "mon",
+     "colle": false
+    },
+    {
+     "t": "exposé",
+     "colle": false,
+     "mot": "un-expose",
+     "fautes": [
+      "ecsposé",
+      "expausé",
+      "expozé",
+      "expossé"
+     ]
+    },
+    {
+     "t": "devant",
+     "colle": false,
+     "mot": "devant",
+     "fautes": [
+      "devan",
+      "devand",
+      "devans",
+      "deven"
+     ]
+    },
+    {
+     "t": "tout",
+     "colle": false,
+     "mot": "tout-le-monde",
+     "fautes": [
+      "tou",
+      "toud",
+      "tous",
+      "toux"
+     ]
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "monde",
+     "colle": false
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-014",
+   "texte": "Un déchet par terre, c'est de la pollution.",
+   "liste": 5,
+   "jetons": [
+    {
+     "t": "Un",
+     "colle": false
+    },
+    {
+     "t": "déchet",
+     "colle": false,
+     "mot": "le-dechet",
+     "fautes": [
+      "dèchet",
+      "dechet",
+      "déché",
+      "déchai"
+     ]
+    },
+    {
+     "t": "par",
+     "colle": false
+    },
+    {
+     "t": "terre",
+     "colle": false,
+     "mot": "la-terre",
+     "fautes": [
+      "terr",
+      "ter",
+      "tere"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "c'",
+     "colle": false
+    },
+    {
+     "t": "est",
+     "colle": true,
+     "mot": "il-est-content",
+     "fautes": [
+      "et",
+      "es",
+      "ai",
+      "é"
+     ]
+    },
+    {
+     "t": "de",
+     "colle": false
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "pollution",
+     "colle": false,
+     "mot": "la-pollution",
+     "fautes": [
+      "paullution",
+      "polution",
+      "pollusion",
+      "pollussion"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-015",
+   "texte": "Je vais travailler seulement une partie du matin.",
+   "liste": 5,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "travailler",
+     "colle": false,
+     "mot": "je-vais-travailler",
+     "fautes": [
+      "travayer",
+      "travaier",
+      "travaillé",
+      "travaillez"
+     ]
+    },
+    {
+     "t": "seulement",
+     "colle": false,
+     "mot": "seulement",
+     "fautes": [
+      "seulemment",
+      "seulemen",
+      "seulemend",
+      "seulemens"
+     ]
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "partie",
+     "colle": false,
+     "mot": "une-partie",
+     "fautes": [
+      "parti"
+     ]
+    },
+    {
+     "t": "du",
+     "colle": false
+    },
+    {
+     "t": "matin",
+     "colle": false,
+     "mot": "un-matin",
+     "fautes": [
+      "mattin",
+      "matain",
+      "matein",
+      "mattain"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-016",
+   "texte": "Aujourd'hui, je vais regarder un film drôle.",
+   "liste": 6,
+   "jetons": [
+    {
+     "t": "Aujourd'hui",
+     "colle": false,
+     "mot": "aujourd-hui",
+     "fautes": [
+      "Ojourd'hui",
+      "Aujourdhui",
+      "Aujourd'ui"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "regarder",
+     "colle": false,
+     "mot": "je-vais-regarder",
+     "fautes": [
+      "regardé",
+      "regardez",
+      "regardet"
+     ]
+    },
+    {
+     "t": "un",
+     "colle": false
+    },
+    {
+     "t": "film",
+     "colle": false
+    },
+    {
+     "t": "drôle",
+     "colle": false,
+     "mot": "un-film-drole",
+     "fautes": [
+      "drole",
+      "drôl"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-017",
+   "texte": "Madame, je vais vous donner un cadeau.",
+   "liste": 6,
+   "jetons": [
+    {
+     "t": "Madame",
+     "colle": false,
+     "mot": "madame",
+     "fautes": [
+      "Madam"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "vous",
+     "colle": false
+    },
+    {
+     "t": "donner",
+     "colle": false,
+     "mot": "je-vais-donner",
+     "fautes": [
+      "daunner",
+      "doner",
+      "donné",
+      "donnez"
+     ]
+    },
+    {
+     "t": "un",
+     "colle": false
+    },
+    {
+     "t": "cadeau",
+     "colle": false,
+     "mot": "un-cadeau",
+     "fautes": [
+      "cado",
+      "cadau"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-018",
+   "texte": "Je vais demander un livre sur un dragon.",
+   "liste": 6,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "demander",
+     "colle": false,
+     "mot": "je-vais-demander",
+     "fautes": [
+      "demmander",
+      "demender",
+      "demmender",
+      "demandé"
+     ]
+    },
+    {
+     "t": "un",
+     "colle": false
+    },
+    {
+     "t": "livre",
+     "colle": false,
+     "mot": "le-livre",
+     "fautes": [
+      "livr"
+     ]
+    },
+    {
+     "t": "sur",
+     "colle": false
+    },
+    {
+     "t": "un",
+     "colle": false
+    },
+    {
+     "t": "dragon",
+     "colle": false,
+     "mot": "un-dragon",
+     "fautes": [
+      "draguon",
+      "dragont",
+      "dragom",
+      "draguont"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-019",
+   "texte": "Le loup a peur de l'éléphant.",
+   "liste": 7,
+   "jetons": [
+    {
+     "t": "Le",
+     "colle": false
+    },
+    {
+     "t": "loup",
+     "colle": false,
+     "mot": "un-loup",
+     "fautes": [
+      "lou",
+      "lout",
+      "loud",
+      "lous"
+     ]
+    },
+    {
+     "t": "a",
+     "colle": false
+    },
+    {
+     "t": "peur",
+     "colle": false,
+     "mot": "la-peur",
+     "fautes": [
+      "peure"
+     ]
+    },
+    {
+     "t": "de",
+     "colle": false
+    },
+    {
+     "t": "l'",
+     "colle": false
+    },
+    {
+     "t": "éléphant",
+     "colle": true,
+     "mot": "un-elephant",
+     "fautes": [
+      "èléphant",
+      "eléphant",
+      "élléphant",
+      "élèphant"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-020",
+   "texte": "Je vais apporter une photo de ma peluche.",
+   "liste": 7,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "apporter",
+     "colle": false,
+     "mot": "je-vais-apporter",
+     "fautes": [
+      "aporter",
+      "appaurter",
+      "apaurter",
+      "apporté"
+     ]
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "photo",
+     "colle": false,
+     "mot": "une-photo",
+     "fautes": [
+      "foto",
+      "phauto",
+      "fauto",
+      "photto"
+     ]
+    },
+    {
+     "t": "de",
+     "colle": false
+    },
+    {
+     "t": "ma",
+     "colle": false
+    },
+    {
+     "t": "peluche",
+     "colle": false,
+     "mot": "une-peluche",
+     "fautes": [
+      "pelluche",
+      "peluch"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-021",
+   "texte": "Ils ont un chapeau trop grand.",
+   "liste": 7,
+   "jetons": [
+    {
+     "t": "Ils",
+     "colle": false
+    },
+    {
+     "t": "ont",
+     "colle": false,
+     "mot": "ils-ont-faim",
+     "fautes": [
+      "on",
+      "ons"
+     ]
+    },
+    {
+     "t": "un",
+     "colle": false
+    },
+    {
+     "t": "chapeau",
+     "colle": false,
+     "mot": "un-chapeau",
+     "fautes": [
+      "chappeau",
+      "chapo",
+      "chapau",
+      "chappo"
+     ]
+    },
+    {
+     "t": "trop",
+     "colle": false,
+     "mot": "trop-grand",
+     "fautes": [
+      "tro",
+      "trot",
+      "trod",
+      "tros"
+     ]
+    },
+    {
+     "t": "grand",
+     "colle": false,
+     "mot": "un-grand-arbre",
+     "fautes": [
+      "gran",
+      "grant",
+      "grans",
+      "gren"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-022",
+   "texte": "Ils vont à la ferme à la campagne.",
+   "liste": 8,
+   "jetons": [
+    {
+     "t": "Ils",
+     "colle": false
+    },
+    {
+     "t": "vont",
+     "colle": false,
+     "mot": "ils-vont-a-l-ecole",
+     "fautes": [
+      "von",
+      "vons"
+     ]
+    },
+    {
+     "t": "à",
+     "colle": false,
+     "mot": "il-va-a-l-ecole",
+     "fautes": [
+      "a"
+     ]
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "ferme",
+     "colle": false,
+     "mot": "la-ferme",
+     "fautes": [
+      "ferm"
+     ]
+    },
+    {
+     "t": "à",
+     "colle": false,
+     "mot": "il-va-a-l-ecole",
+     "fautes": [
+      "a"
+     ]
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "campagne",
+     "colle": false,
+     "mot": "la-campagne",
+     "fautes": [
+      "canpagne",
+      "cempagne",
+      "campagn",
+      "campagnes"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-023",
+   "texte": "Je vais annoncer la fin du voyage.",
+   "liste": 8,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "annoncer",
+     "colle": false,
+     "mot": "je-vais-annoncer",
+     "fautes": [
+      "anoncer",
+      "annonser",
+      "annonsser",
+      "annoncé"
+     ]
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "fin",
+     "colle": false,
+     "mot": "la-fin",
+     "fautes": [
+      "fain",
+      "fein"
+     ]
+    },
+    {
+     "t": "du",
+     "colle": false
+    },
+    {
+     "t": "voyage",
+     "colle": false,
+     "mot": "un-voyage",
+     "fautes": [
+      "voiage",
+      "voillage",
+      "voyaj"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-024",
+   "texte": "Je vais aimer cet animal pour toujours.",
+   "liste": 8,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "aimer",
+     "colle": false,
+     "mot": "je-vais-aimer",
+     "fautes": [
+      "èmer",
+      "émer",
+      "eimer",
+      "aimmer"
+     ]
+    },
+    {
+     "t": "cet",
+     "colle": false
+    },
+    {
+     "t": "animal",
+     "colle": false,
+     "mot": "un-animal",
+     "fautes": [
+      "annimal",
+      "animmal",
+      "animale",
+      "animmale"
+     ]
+    },
+    {
+     "t": "pour",
+     "colle": false,
+     "mot": "pour-toi",
+     "fautes": [
+      "poure"
+     ]
+    },
+    {
+     "t": "toujours",
+     "colle": false,
+     "mot": "toujours",
+     "fautes": [
+      "toujour",
+      "toujourt",
+      "toujourd",
+      "toujoure"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-025",
+   "texte": "En novembre, les parents vont inviter la classe.",
+   "liste": 9,
+   "jetons": [
+    {
+     "t": "En",
+     "colle": false
+    },
+    {
+     "t": "novembre",
+     "colle": false,
+     "mot": "en-novembre",
+     "fautes": [
+      "nauvembre",
+      "novenbre",
+      "novambre"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "les",
+     "colle": false
+    },
+    {
+     "t": "parents",
+     "colle": false,
+     "mot": "les-parents",
+     "fautes": [
+      "parrents",
+      "paren",
+      "parent",
+      "parend"
+     ]
+    },
+    {
+     "t": "vont",
+     "colle": false,
+     "mot": "ils-vont-a-l-ecole",
+     "fautes": [
+      "von",
+      "vons"
+     ]
+    },
+    {
+     "t": "inviter",
+     "colle": false,
+     "mot": "je-vais-inviter",
+     "fautes": [
+      "ainviter",
+      "einviter",
+      "invitter",
+      "invité"
+     ]
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "classe",
+     "colle": false,
+     "mot": "la-classe",
+     "fautes": [
+      "class",
+      "clas",
+      "clase",
+      "clac"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-026",
+   "texte": "J'ai une idée : proposer une vente au marché.",
+   "liste": 9,
+   "jetons": [
+    {
+     "t": "J'",
+     "colle": false
+    },
+    {
+     "t": "ai",
+     "colle": true
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "idée",
+     "colle": false,
+     "mot": "une-idee",
+     "fautes": [
+      "idé",
+      "ider"
+     ]
+    },
+    {
+     "t": " :",
+     "colle": true
+    },
+    {
+     "t": "proposer",
+     "colle": false,
+     "mot": "je-vais-proposer",
+     "fautes": [
+      "prauposer",
+      "propposer",
+      "propauser",
+      "proppauser"
+     ]
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "vente",
+     "colle": false,
+     "mot": "la-vente",
+     "fautes": [
+      "vante",
+      "vent"
+     ]
+    },
+    {
+     "t": "au",
+     "colle": false,
+     "mot": "il-va-au-parc",
+     "fautes": [
+      "o",
+      "aux",
+      "eau"
+     ]
+    },
+    {
+     "t": "marché",
+     "colle": false,
+     "mot": "un-marche",
+     "fautes": [
+      "marchez",
+      "marchet"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-027",
+   "texte": "La vente va avoir lieu en novembre.",
+   "liste": 9,
+   "jetons": [
+    {
+     "t": "La",
+     "colle": false
+    },
+    {
+     "t": "vente",
+     "colle": false,
+     "mot": "la-vente",
+     "fautes": [
+      "vante",
+      "vent"
+     ]
+    },
+    {
+     "t": "va",
+     "colle": false
+    },
+    {
+     "t": "avoir",
+     "colle": false
+    },
+    {
+     "t": "lieu",
+     "colle": false,
+     "mot": "avoir-lieu",
+     "fautes": [
+      "lieux",
+      "lieut",
+      "lieus"
+     ]
+    },
+    {
+     "t": "en",
+     "colle": false
+    },
+    {
+     "t": "novembre",
+     "colle": false,
+     "mot": "en-novembre",
+     "fautes": [
+      "nauvembre",
+      "novenbre",
+      "novambre"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-028",
+   "texte": "Après la forêt, voilà le château.",
+   "liste": 10,
+   "jetons": [
+    {
+     "t": "Après",
+     "colle": false,
+     "mot": "apres",
+     "fautes": [
+      "Aprè",
+      "Aprèt",
+      "Aprèd",
+      "Apré"
+     ]
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "forêt",
+     "colle": false,
+     "mot": "la-foret",
+     "fautes": [
+      "faurêt",
+      "forrêt",
+      "forê",
+      "forêd"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "voilà",
+     "colle": false,
+     "mot": "voila",
+     "fautes": [
+      "voillà",
+      "voila",
+      "voilla"
+     ]
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "château",
+     "colle": false,
+     "mot": "le-chateau",
+     "fautes": [
+      "chateau",
+      "châtteau",
+      "châto",
+      "châtau"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-029",
+   "texte": "Je vais pédaler très vite sur mon vélo.",
+   "liste": 10,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "pédaler",
+     "colle": false,
+     "mot": "je-vais-pedaler",
+     "fautes": [
+      "pèdaler",
+      "pedaler",
+      "pédaller",
+      "pédalé"
+     ]
+    },
+    {
+     "t": "très",
+     "colle": false,
+     "mot": "tres",
+     "fautes": [
+      "trè",
+      "trèt",
+      "trèd",
+      "tré"
+     ]
+    },
+    {
+     "t": "vite",
+     "colle": false
+    },
+    {
+     "t": "sur",
+     "colle": false
+    },
+    {
+     "t": "mon",
+     "colle": false
+    },
+    {
+     "t": "vélo",
+     "colle": false,
+     "mot": "un-velo",
+     "fautes": [
+      "vèlo",
+      "velo",
+      "véllo",
+      "vélau"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-030",
+   "texte": "Le car fait toujours le même arrêt.",
+   "liste": 10,
+   "jetons": [
+    {
+     "t": "Le",
+     "colle": false
+    },
+    {
+     "t": "car",
+     "colle": false,
+     "mot": "le-car",
+     "fautes": [
+      "care"
+     ]
+    },
+    {
+     "t": "fait",
+     "colle": false
+    },
+    {
+     "t": "toujours",
+     "colle": false,
+     "mot": "toujours",
+     "fautes": [
+      "toujour",
+      "toujourt",
+      "toujourd",
+      "toujoure"
+     ]
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "même",
+     "colle": false,
+     "mot": "le-meme-jour",
+     "fautes": [
+      "mème",
+      "meme",
+      "maime",
+      "mêm"
+     ]
+    },
+    {
+     "t": "arrêt",
+     "colle": false,
+     "mot": "un-arret",
+     "fautes": [
+      "arêt",
+      "arrê",
+      "arrêd",
+      "arrês"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-031",
+   "texte": "Je vais préparer une surprise dans la cuisine.",
+   "liste": 11,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "préparer",
+     "colle": false,
+     "mot": "je-vais-preparer",
+     "fautes": [
+      "prèparer",
+      "preparer",
+      "prépparer",
+      "préparrer"
+     ]
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "surprise",
+     "colle": false,
+     "mot": "une-surprise",
+     "fautes": [
+      "surpris"
+     ]
+    },
+    {
+     "t": "dans",
+     "colle": false,
+     "mot": "dans-la-classe",
+     "fautes": [
+      "dan",
+      "dant",
+      "dand",
+      "den"
+     ]
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "cuisine",
+     "colle": false,
+     "mot": "la-cuisine",
+     "fautes": [
+      "cuizine",
+      "cuissine",
+      "cuisin"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-032",
+   "texte": "Au déjeuner, je bois une tasse de chocolat.",
+   "liste": 11,
+   "jetons": [
+    {
+     "t": "Au",
+     "colle": false,
+     "mot": "il-va-au-parc",
+     "fautes": [
+      "O",
+      "Aux",
+      "Eau"
+     ]
+    },
+    {
+     "t": "déjeuner",
+     "colle": false,
+     "mot": "le-dejeuner",
+     "fautes": [
+      "dèjeuner",
+      "dejeuner",
+      "déjeunner",
+      "déjeuné"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "je",
+     "colle": false
+    },
+    {
+     "t": "bois",
+     "colle": false
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "tasse",
+     "colle": false,
+     "mot": "une-tasse",
+     "fautes": [
+      "tass",
+      "tas",
+      "tase",
+      "tac"
+     ]
+    },
+    {
+     "t": "de",
+     "colle": false
+    },
+    {
+     "t": "chocolat",
+     "colle": false,
+     "mot": "le-chocolat",
+     "fautes": [
+      "chaucolat",
+      "choquolat",
+      "chocaulat",
+      "choquaulat"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-033",
+   "texte": "Il mange son raisin avec du jus et une biscotte.",
+   "liste": 11,
+   "jetons": [
+    {
+     "t": "Il",
+     "colle": false
+    },
+    {
+     "t": "mange",
+     "colle": false
+    },
+    {
+     "t": "son",
+     "colle": false,
+     "mot": "son-velo",
+     "fautes": [
+      "sont"
+     ]
+    },
+    {
+     "t": "raisin",
+     "colle": false,
+     "mot": "du-raisin",
+     "fautes": [
+      "rèsin",
+      "résin",
+      "reisin",
+      "raizin"
+     ]
+    },
+    {
+     "t": "avec",
+     "colle": false
+    },
+    {
+     "t": "du",
+     "colle": false
+    },
+    {
+     "t": "jus",
+     "colle": false,
+     "mot": "du-jus",
+     "fautes": [
+      "ju",
+      "jut",
+      "jud"
+     ]
+    },
+    {
+     "t": "et",
+     "colle": false
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "biscotte",
+     "colle": false,
+     "mot": "une-biscotte",
+     "fautes": [
+      "bisquotte",
+      "biscautte",
+      "bisquautte",
+      "biscott"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-034",
+   "texte": "Ma sœur fait souvent une soupe au potiron.",
+   "liste": 12,
+   "jetons": [
+    {
+     "t": "Ma",
+     "colle": false
+    },
+    {
+     "t": "sœur",
+     "colle": false,
+     "mot": "une-soeur",
+     "fautes": [
+      "seur",
+      "sœure",
+      "seure",
+      "soeure"
+     ]
+    },
+    {
+     "t": "fait",
+     "colle": false
+    },
+    {
+     "t": "souvent",
+     "colle": false,
+     "mot": "souvent",
+     "fautes": [
+      "souven",
+      "souvend",
+      "souvens",
+      "souvan"
+     ]
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "soupe",
+     "colle": false,
+     "mot": "la-soupe",
+     "fautes": [
+      "soup"
+     ]
+    },
+    {
+     "t": "au",
+     "colle": false,
+     "mot": "il-va-au-parc",
+     "fautes": [
+      "o",
+      "aux",
+      "eau"
+     ]
+    },
+    {
+     "t": "potiron",
+     "colle": false,
+     "mot": "un-potiron",
+     "fautes": [
+      "pautiron",
+      "pottiron",
+      "potirron"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-035",
+   "texte": "J'ai besoin d'une carotte et de poivre.",
+   "liste": 12,
+   "jetons": [
+    {
+     "t": "J'",
+     "colle": false
+    },
+    {
+     "t": "ai",
+     "colle": true
+    },
+    {
+     "t": "besoin",
+     "colle": false,
+     "mot": "avoir-besoin",
+     "fautes": [
+      "bezoin",
+      "bessoin"
+     ]
+    },
+    {
+     "t": "d'",
+     "colle": false
+    },
+    {
+     "t": "une",
+     "colle": true
+    },
+    {
+     "t": "carotte",
+     "colle": false,
+     "mot": "une-carotte",
+     "fautes": [
+      "carrotte",
+      "carautte",
+      "carrautte",
+      "carott"
+     ]
+    },
+    {
+     "t": "et",
+     "colle": false
+    },
+    {
+     "t": "de",
+     "colle": false
+    },
+    {
+     "t": "poivre",
+     "colle": false,
+     "mot": "le-poivre",
+     "fautes": [
+      "poivr"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-036",
+   "texte": "Je vais organiser une soirée à la maison.",
+   "liste": 12,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "organiser",
+     "colle": false,
+     "mot": "je-vais-organiser",
+     "fautes": [
+      "aurganiser",
+      "organniser",
+      "organizer",
+      "organisser"
+     ]
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "soirée",
+     "colle": false,
+     "mot": "une-soiree",
+     "fautes": [
+      "soirrée",
+      "soiré",
+      "soirer",
+      "soirré"
+     ]
+    },
+    {
+     "t": "à",
+     "colle": false,
+     "mot": "il-va-a-l-ecole",
+     "fautes": [
+      "a"
+     ]
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "maison",
+     "colle": false,
+     "mot": "la-maison",
+     "fautes": [
+      "mèson",
+      "méson",
+      "meison",
+      "maizon"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-037",
+   "texte": "En hiver, la neige tombe dehors.",
+   "liste": 13,
+   "jetons": [
+    {
+     "t": "En",
+     "colle": false
+    },
+    {
+     "t": "hiver",
+     "colle": false,
+     "mot": "l-hiver",
+     "fautes": [
+      "iver",
+      "hivert",
+      "hivère"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "neige",
+     "colle": false,
+     "mot": "la-neige",
+     "fautes": [
+      "naige",
+      "nège",
+      "neig",
+      "naig"
+     ]
+    },
+    {
+     "t": "tombe",
+     "colle": false
+    },
+    {
+     "t": "dehors",
+     "colle": false,
+     "mot": "dehors",
+     "fautes": [
+      "deors",
+      "dehor",
+      "dehort"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-038",
+   "texte": "Chaque soir, je vais écouter une histoire.",
+   "liste": 13,
+   "jetons": [
+    {
+     "t": "Chaque",
+     "colle": false,
+     "mot": "chaque-jour",
+     "fautes": [
+      "Chak",
+      "Chake",
+      "Chac"
+     ]
+    },
+    {
+     "t": "soir",
+     "colle": false
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "écouter",
+     "colle": false,
+     "mot": "je-vais-ecouter",
+     "fautes": [
+      "ècouter",
+      "ecouter",
+      "équouter",
+      "écoutter"
+     ]
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "histoire",
+     "colle": false,
+     "mot": "une-histoire",
+     "fautes": [
+      "istoire",
+      "histoir"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-039",
+   "texte": "Il est heureux de marcher dans la neige.",
+   "liste": 13,
+   "jetons": [
+    {
+     "t": "Il",
+     "colle": false
+    },
+    {
+     "t": "est",
+     "colle": false,
+     "mot": "il-est-content",
+     "fautes": [
+      "et",
+      "es",
+      "ai",
+      "é"
+     ]
+    },
+    {
+     "t": "heureux",
+     "colle": false,
+     "mot": "il-est-heureux",
+     "fautes": [
+      "eureux",
+      "heurreux",
+      "heureu",
+      "heureus"
+     ]
+    },
+    {
+     "t": "de",
+     "colle": false
+    },
+    {
+     "t": "marcher",
+     "colle": false,
+     "mot": "je-vais-marcher",
+     "fautes": [
+      "marchez",
+      "marchet"
+     ]
+    },
+    {
+     "t": "dans",
+     "colle": false,
+     "mot": "dans-la-classe",
+     "fautes": [
+      "dan",
+      "dant",
+      "dand",
+      "den"
+     ]
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "neige",
+     "colle": false,
+     "mot": "la-neige",
+     "fautes": [
+      "naige",
+      "nège",
+      "neig",
+      "naig"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-040",
+   "texte": "Dimanche, je vais emporter mon manteau.",
+   "liste": 14,
+   "jetons": [
+    {
+     "t": "Dimanche",
+     "colle": false,
+     "mot": "dimanche-matin",
+     "fautes": [
+      "Dimmanche",
+      "Dimenche",
+      "Dimmenche"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "emporter",
+     "colle": false,
+     "mot": "je-vais-emporter",
+     "fautes": [
+      "enporter",
+      "amporter",
+      "emporté",
+      "emportez"
+     ]
+    },
+    {
+     "t": "mon",
+     "colle": false
+    },
+    {
+     "t": "manteau",
+     "colle": false,
+     "mot": "un-manteau",
+     "fautes": [
+      "menteau",
+      "manto",
+      "mantau"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-041",
+   "texte": "Je vais écrire une carte comme toi.",
+   "liste": 14,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "écrire",
+     "colle": false,
+     "mot": "je-vais-ecrire",
+     "fautes": [
+      "ècrire",
+      "ecrire",
+      "écrir"
+     ]
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "carte",
+     "colle": false,
+     "mot": "une-carte",
+     "fautes": [
+      "cart"
+     ]
+    },
+    {
+     "t": "comme",
+     "colle": false,
+     "mot": "comme-toi",
+     "fautes": [
+      "caumme",
+      "comm",
+      "com",
+      "come"
+     ]
+    },
+    {
+     "t": "toi",
+     "colle": false
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-042",
+   "texte": "Mon vœu : ne jamais manquer l'école.",
+   "liste": 14,
+   "jetons": [
+    {
+     "t": "Mon",
+     "colle": false
+    },
+    {
+     "t": "vœu",
+     "colle": false,
+     "mot": "un-voeu",
+     "fautes": [
+      "veu"
+     ]
+    },
+    {
+     "t": " :",
+     "colle": true
+    },
+    {
+     "t": "ne",
+     "colle": false
+    },
+    {
+     "t": "jamais",
+     "colle": false
+    },
+    {
+     "t": "manquer",
+     "colle": false,
+     "mot": "je-vais-manquer",
+     "fautes": [
+      "menquer",
+      "manqué",
+      "manquez",
+      "manquet"
+     ]
+    },
+    {
+     "t": "l'",
+     "colle": false
+    },
+    {
+     "t": "école",
+     "colle": true,
+     "mot": "l-ecole",
+     "fautes": [
+      "ècole",
+      "ecole",
+      "équole",
+      "écaule"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-043",
+   "texte": "Je vais commencer à compter.",
+   "liste": 14,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "commencer",
+     "colle": false,
+     "mot": "je-vais-commencer",
+     "fautes": [
+      "caummencer",
+      "comencer",
+      "commancer",
+      "comancer"
+     ]
+    },
+    {
+     "t": "à",
+     "colle": false,
+     "mot": "il-va-a-l-ecole",
+     "fautes": [
+      "a"
+     ]
+    },
+    {
+     "t": "compter",
+     "colle": false,
+     "mot": "je-vais-compter",
+     "fautes": [
+      "conpter",
+      "compté",
+      "comptez",
+      "comptet"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-044",
+   "texte": "Mercredi, je vais jouer au parc.",
+   "liste": 15,
+   "jetons": [
+    {
+     "t": "Mercredi",
+     "colle": false,
+     "mot": "mercredi-matin",
+     "fautes": [
+      "Maircredi",
+      "Mècredi",
+      "Mercredit",
+      "Mercredie"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "jouer",
+     "colle": false,
+     "mot": "je-vais-jouer",
+     "fautes": [
+      "joué",
+      "jouez"
+     ]
+    },
+    {
+     "t": "au",
+     "colle": false,
+     "mot": "il-va-au-parc",
+     "fautes": [
+      "o",
+      "aux",
+      "eau"
+     ]
+    },
+    {
+     "t": "parc",
+     "colle": false,
+     "mot": "un-parc",
+     "fautes": [
+      "parque",
+      "park"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-045",
+   "texte": "Le garçon fait la course sur le chemin.",
+   "liste": 15,
+   "jetons": [
+    {
+     "t": "Le",
+     "colle": false
+    },
+    {
+     "t": "garçon",
+     "colle": false,
+     "mot": "un-garcon",
+     "fautes": [
+      "garcon",
+      "garson"
+     ]
+    },
+    {
+     "t": "fait",
+     "colle": false
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "course",
+     "colle": false,
+     "mot": "la-course",
+     "fautes": [
+      "cours"
+     ]
+    },
+    {
+     "t": "sur",
+     "colle": false
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "chemin",
+     "colle": false,
+     "mot": "un-chemin",
+     "fautes": [
+      "chemmin",
+      "chemain",
+      "chemein",
+      "chemmain"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-046",
+   "texte": "Je vais manger une glace sur le banc.",
+   "liste": 15,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "manger",
+     "colle": false,
+     "mot": "je-vais-manger",
+     "fautes": [
+      "menger",
+      "manjer",
+      "mangé",
+      "mangez"
+     ]
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "glace",
+     "colle": false,
+     "mot": "une-glace",
+     "fautes": [
+      "glac"
+     ]
+    },
+    {
+     "t": "sur",
+     "colle": false
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "banc",
+     "colle": false,
+     "mot": "un-banc",
+     "fautes": [
+      "ban",
+      "bant",
+      "band",
+      "bans"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-047",
+   "texte": "Il y a une balançoire au parc.",
+   "liste": 15,
+   "jetons": [
+    {
+     "t": "Il",
+     "colle": false
+    },
+    {
+     "t": "y",
+     "colle": false
+    },
+    {
+     "t": "a",
+     "colle": false
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "balançoire",
+     "colle": false,
+     "mot": "la-balancoire",
+     "fautes": [
+      "ballançoire",
+      "balençoire",
+      "ballençoire",
+      "balancoire"
+     ]
+    },
+    {
+     "t": "au",
+     "colle": false,
+     "mot": "il-va-au-parc",
+     "fautes": [
+      "o",
+      "aux",
+      "eau"
+     ]
+    },
+    {
+     "t": "parc",
+     "colle": false,
+     "mot": "un-parc",
+     "fautes": [
+      "parque",
+      "park"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-048",
+   "texte": "Comment écrire cette lettre ?",
+   "liste": 16,
+   "jetons": [
+    {
+     "t": "Comment",
+     "colle": false,
+     "mot": "comment",
+     "fautes": [
+      "Caumment",
+      "Coment",
+      "Commen",
+      "Commend"
+     ]
+    },
+    {
+     "t": "écrire",
+     "colle": false,
+     "mot": "je-vais-ecrire",
+     "fautes": [
+      "ècrire",
+      "ecrire",
+      "écrir"
+     ]
+    },
+    {
+     "t": "cette",
+     "colle": false
+    },
+    {
+     "t": "lettre",
+     "colle": false,
+     "mot": "une-lettre",
+     "fautes": [
+      "letre",
+      "lettr",
+      "letr"
+     ]
+    },
+    {
+     "t": " ?",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-049",
+   "texte": "La maitresse va expliquer la grammaire.",
+   "liste": 16,
+   "jetons": [
+    {
+     "t": "La",
+     "colle": false
+    },
+    {
+     "t": "maitresse",
+     "colle": false,
+     "mot": "la-maitresse",
+     "fautes": [
+      "mètresse",
+      "métresse",
+      "meitresse",
+      "maitress"
+     ]
+    },
+    {
+     "t": "va",
+     "colle": false
+    },
+    {
+     "t": "expliquer",
+     "colle": false,
+     "mot": "je-vais-expliquer",
+     "fautes": [
+      "ecspliquer",
+      "expliqué",
+      "expliquez",
+      "expliquet"
+     ]
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "grammaire",
+     "colle": false,
+     "mot": "la-grammaire",
+     "fautes": [
+      "gramaire",
+      "grammère",
+      "grammére",
+      "grammeire"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-050",
+   "texte": "Je cherche aussi le mot dans le dictionnaire.",
+   "liste": 16,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "cherche",
+     "colle": false
+    },
+    {
+     "t": "aussi",
+     "colle": false,
+     "mot": "aussi",
+     "fautes": [
+      "ossi",
+      "ausi",
+      "auci"
+     ]
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "mot",
+     "colle": false,
+     "mot": "un-mot",
+     "fautes": [
+      "mo",
+      "mod",
+      "mos",
+      "mau"
+     ]
+    },
+    {
+     "t": "dans",
+     "colle": false,
+     "mot": "dans-la-classe",
+     "fautes": [
+      "dan",
+      "dant",
+      "dand",
+      "den"
+     ]
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "dictionnaire",
+     "colle": false,
+     "mot": "le-dictionnaire",
+     "fautes": [
+      "dictionaire",
+      "dictionnère",
+      "dictionnére",
+      "dictionneire"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-051",
+   "texte": "Je vais réciter : une voyelle, une consonne.",
+   "liste": 16,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "réciter",
+     "colle": false,
+     "mot": "je-vais-reciter",
+     "fautes": [
+      "rèciter",
+      "reciter",
+      "résiter",
+      "réssiter"
+     ]
+    },
+    {
+     "t": " :",
+     "colle": true
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "voyelle",
+     "colle": false,
+     "mot": "une-voyelle",
+     "fautes": [
+      "voielle",
+      "voillelle",
+      "voyell",
+      "voyelles"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "consonne",
+     "colle": false,
+     "mot": "une-consonne",
+     "fautes": [
+      "consaunne",
+      "consonn",
+      "conson",
+      "consone"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-052",
+   "texte": "Le pigeon blessé est dans le grenier.",
+   "liste": 17,
+   "jetons": [
+    {
+     "t": "Le",
+     "colle": false
+    },
+    {
+     "t": "pigeon",
+     "colle": false,
+     "mot": "un-pigeon",
+     "fautes": [
+      "pijon"
+     ]
+    },
+    {
+     "t": "blessé",
+     "colle": false,
+     "mot": "il-est-blesse",
+     "fautes": [
+      "blesé",
+      "blecé",
+      "blesser",
+      "blessez"
+     ]
+    },
+    {
+     "t": "est",
+     "colle": false,
+     "mot": "il-est-content",
+     "fautes": [
+      "et",
+      "es",
+      "ai",
+      "é"
+     ]
+    },
+    {
+     "t": "dans",
+     "colle": false,
+     "mot": "dans-la-classe",
+     "fautes": [
+      "dan",
+      "dant",
+      "dand",
+      "den"
+     ]
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "grenier",
+     "colle": false,
+     "mot": "le-grenier",
+     "fautes": [
+      "grennier",
+      "grenié",
+      "greniez",
+      "greniet"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-053",
+   "texte": "Le vétérinaire est gentil et courageux.",
+   "liste": 17,
+   "jetons": [
+    {
+     "t": "Le",
+     "colle": false
+    },
+    {
+     "t": "vétérinaire",
+     "colle": false,
+     "mot": "le-veterinaire",
+     "fautes": [
+      "vètérinaire",
+      "vetérinaire",
+      "véttérinaire",
+      "vétèrinaire"
+     ]
+    },
+    {
+     "t": "est",
+     "colle": false,
+     "mot": "il-est-content",
+     "fautes": [
+      "et",
+      "es",
+      "ai",
+      "é"
+     ]
+    },
+    {
+     "t": "gentil",
+     "colle": false,
+     "mot": "il-est-gentil",
+     "fautes": [
+      "jentil",
+      "gantil",
+      "jantil",
+      "genti"
+     ]
+    },
+    {
+     "t": "et",
+     "colle": false
+    },
+    {
+     "t": "courageux",
+     "colle": false,
+     "mot": "il-est-courageux",
+     "fautes": [
+      "courajux",
+      "couragux",
+      "courageu",
+      "courageus"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-054",
+   "texte": "Je vais fabriquer une mangeoire et soigner le pigeon.",
+   "liste": 17,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "fabriquer",
+     "colle": false,
+     "mot": "je-vais-fabriquer",
+     "fautes": [
+      "fabriqué",
+      "fabriquez",
+      "fabriquet"
+     ]
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "mangeoire",
+     "colle": false,
+     "mot": "une-mangeoire",
+     "fautes": [
+      "mengeoire",
+      "manjoire"
+     ]
+    },
+    {
+     "t": "et",
+     "colle": false
+    },
+    {
+     "t": "soigner",
+     "colle": false,
+     "mot": "je-vais-soigner",
+     "fautes": [
+      "soinier",
+      "soigné",
+      "soignez",
+      "soignet"
+     ]
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "pigeon",
+     "colle": false,
+     "mot": "un-pigeon",
+     "fautes": [
+      "pijon"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-055",
+   "texte": "Je vais rincer le pinceau dans le pot.",
+   "liste": 18,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "rincer",
+     "colle": false,
+     "mot": "je-vais-rincer",
+     "fautes": [
+      "raincer",
+      "reincer",
+      "rinser",
+      "rinsser"
+     ]
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "pinceau",
+     "colle": false,
+     "mot": "un-pinceau",
+     "fautes": [
+      "painceau",
+      "peinceau",
+      "pinseau",
+      "pinsseau"
+     ]
+    },
+    {
+     "t": "dans",
+     "colle": false,
+     "mot": "dans-la-classe",
+     "fautes": [
+      "dan",
+      "dant",
+      "dand",
+      "den"
+     ]
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "pot",
+     "colle": false,
+     "mot": "un-pot",
+     "fautes": [
+      "po",
+      "pod",
+      "pos",
+      "pau"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-056",
+   "texte": "Je vais dessiner une empreinte de main.",
+   "liste": 18,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "dessiner",
+     "colle": false,
+     "mot": "je-vais-dessiner",
+     "fautes": [
+      "desiner",
+      "deciner",
+      "dessinner",
+      "dessiné"
+     ]
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "empreinte",
+     "colle": false,
+     "mot": "une-empreinte",
+     "fautes": [
+      "enpreinte",
+      "ampreinte",
+      "emprainte",
+      "emprinte"
+     ]
+    },
+    {
+     "t": "de",
+     "colle": false
+    },
+    {
+     "t": "main",
+     "colle": false,
+     "mot": "une-main",
+     "fautes": [
+      "min",
+      "mein"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-057",
+   "texte": "Je vais installer la peinture, c'est simple.",
+   "liste": 18,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "installer",
+     "colle": false,
+     "mot": "je-vais-installer",
+     "fautes": [
+      "ainstaller",
+      "einstaller",
+      "instaler",
+      "installé"
+     ]
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "peinture",
+     "colle": false,
+     "mot": "la-peinture",
+     "fautes": [
+      "painture",
+      "pinture",
+      "peintur"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "c'",
+     "colle": false
+    },
+    {
+     "t": "est",
+     "colle": true,
+     "mot": "il-est-content",
+     "fautes": [
+      "et",
+      "es",
+      "ai",
+      "é"
+     ]
+    },
+    {
+     "t": "simple",
+     "colle": false,
+     "mot": "un-jeu-simple",
+     "fautes": [
+      "sinple",
+      "seinple",
+      "simpl",
+      "simples"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-058",
+   "texte": "Une abeille se pose sur une feuille de la citrouille.",
+   "liste": 19,
+   "jetons": [
+    {
+     "t": "Une",
+     "colle": false
+    },
+    {
+     "t": "abeille",
+     "colle": false,
+     "mot": "une-abeille",
+     "fautes": [
+      "abeill",
+      "abey",
+      "abeye",
+      "abei"
+     ]
+    },
+    {
+     "t": "se",
+     "colle": false
+    },
+    {
+     "t": "pose",
+     "colle": false
+    },
+    {
+     "t": "sur",
+     "colle": false
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "feuille",
+     "colle": false,
+     "mot": "une-feuille",
+     "fautes": [
+      "feuill",
+      "feuy",
+      "feuye",
+      "feui"
+     ]
+    },
+    {
+     "t": "de",
+     "colle": false
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "citrouille",
+     "colle": false,
+     "mot": "la-citrouille",
+     "fautes": [
+      "sitrouille",
+      "ssitrouille",
+      "citrouill",
+      "citrouy"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-059",
+   "texte": "Le soleil va briller sur le vieil arbre.",
+   "liste": 19,
+   "jetons": [
+    {
+     "t": "Le",
+     "colle": false
+    },
+    {
+     "t": "soleil",
+     "colle": false,
+     "mot": "le-soleil",
+     "fautes": [
+      "sauleil",
+      "solleil",
+      "soleille",
+      "solail"
+     ]
+    },
+    {
+     "t": "va",
+     "colle": false
+    },
+    {
+     "t": "briller",
+     "colle": false,
+     "mot": "je-vais-briller",
+     "fautes": [
+      "briler",
+      "brillé",
+      "brillez",
+      "brillet"
+     ]
+    },
+    {
+     "t": "sur",
+     "colle": false
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "vieil",
+     "colle": false,
+     "mot": "un-vieil-arbre",
+     "fautes": [
+      "vieille",
+      "viail"
+     ]
+    },
+    {
+     "t": "arbre",
+     "colle": false,
+     "mot": "un-arbre",
+     "fautes": [
+      "arbr"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-060",
+   "texte": "Mon voisin va tailler l'arbre près de l'épouvantail.",
+   "liste": 19,
+   "jetons": [
+    {
+     "t": "Mon",
+     "colle": false
+    },
+    {
+     "t": "voisin",
+     "colle": false,
+     "mot": "le-voisin",
+     "fautes": [
+      "voizin",
+      "voissin",
+      "voisain",
+      "voisein"
+     ]
+    },
+    {
+     "t": "va",
+     "colle": false
+    },
+    {
+     "t": "tailler",
+     "colle": false,
+     "mot": "je-vais-tailler",
+     "fautes": [
+      "tayer",
+      "taier",
+      "taillé",
+      "taillez"
+     ]
+    },
+    {
+     "t": "l'",
+     "colle": false
+    },
+    {
+     "t": "arbre",
+     "colle": true,
+     "mot": "un-arbre",
+     "fautes": [
+      "arbr"
+     ]
+    },
+    {
+     "t": "près",
+     "colle": false
+    },
+    {
+     "t": "de",
+     "colle": false
+    },
+    {
+     "t": "l'",
+     "colle": false
+    },
+    {
+     "t": "épouvantail",
+     "colle": true,
+     "mot": "un-epouvantail",
+     "fautes": [
+      "èpouvantail",
+      "epouvantail",
+      "éppouvantail",
+      "épouventail"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-061",
+   "texte": "Ce mois, je vais acheter un chiot.",
+   "liste": 20,
+   "jetons": [
+    {
+     "t": "Ce",
+     "colle": false
+    },
+    {
+     "t": "mois",
+     "colle": false,
+     "mot": "un-mois",
+     "fautes": [
+      "moi",
+      "moit",
+      "moid"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "acheter",
+     "colle": false,
+     "mot": "je-vais-acheter",
+     "fautes": [
+      "achetter",
+      "acheté",
+      "achetez",
+      "achetet"
+     ]
+    },
+    {
+     "t": "un",
+     "colle": false
+    },
+    {
+     "t": "chiot",
+     "colle": false,
+     "mot": "un-chiot",
+     "fautes": [
+      "chio",
+      "chiod",
+      "chios",
+      "chiau"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-062",
+   "texte": "Le chiot est méfiant, il reste loin.",
+   "liste": 20,
+   "jetons": [
+    {
+     "t": "Le",
+     "colle": false
+    },
+    {
+     "t": "chiot",
+     "colle": false,
+     "mot": "un-chiot",
+     "fautes": [
+      "chio",
+      "chiod",
+      "chios",
+      "chiau"
+     ]
+    },
+    {
+     "t": "est",
+     "colle": false,
+     "mot": "il-est-content",
+     "fautes": [
+      "et",
+      "es",
+      "ai",
+      "é"
+     ]
+    },
+    {
+     "t": "méfiant",
+     "colle": false,
+     "mot": "il-est-mefiant",
+     "fautes": [
+      "mèfiant",
+      "mefiant",
+      "méffiant",
+      "méfian"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "il",
+     "colle": false
+    },
+    {
+     "t": "reste",
+     "colle": false
+    },
+    {
+     "t": "loin",
+     "colle": false,
+     "mot": "loin",
+     "fautes": [
+      "loi",
+      "louin",
+      "loint"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-063",
+   "texte": "Bientôt, le panier sera plein.",
+   "liste": 20,
+   "jetons": [
+    {
+     "t": "Bientôt",
+     "colle": false,
+     "mot": "bientot",
+     "fautes": [
+      "Biantôt",
+      "Bientô",
+      "Bientôd",
+      "Bientôs"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "panier",
+     "colle": false,
+     "mot": "un-panier",
+     "fautes": [
+      "pannier",
+      "panié",
+      "paniez",
+      "paniet"
+     ]
+    },
+    {
+     "t": "sera",
+     "colle": false
+    },
+    {
+     "t": "plein",
+     "colle": false,
+     "mot": "un-verre-plein",
+     "fautes": [
+      "plain",
+      "plin"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-064",
+   "texte": "Mon amie a une poupée et une bougie.",
+   "liste": 21,
+   "jetons": [
+    {
+     "t": "Mon",
+     "colle": false
+    },
+    {
+     "t": "amie",
+     "colle": false,
+     "mot": "une-amie",
+     "fautes": [
+      "ammie",
+      "ami",
+      "ammi"
+     ]
+    },
+    {
+     "t": "a",
+     "colle": false
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "poupée",
+     "colle": false,
+     "mot": "une-poupee",
+     "fautes": [
+      "pouppée",
+      "poupé",
+      "pouper",
+      "pouppé"
+     ]
+    },
+    {
+     "t": "et",
+     "colle": false
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "bougie",
+     "colle": false,
+     "mot": "une-bougie",
+     "fautes": [
+      "boujie",
+      "bougi",
+      "bouji"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-065",
+   "texte": "Quelle joie, cette journée à la pâtisserie !",
+   "liste": 21,
+   "jetons": [
+    {
+     "t": "Quelle",
+     "colle": false
+    },
+    {
+     "t": "joie",
+     "colle": false,
+     "mot": "la-joie",
+     "fautes": [
+      "joi"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "cette",
+     "colle": false
+    },
+    {
+     "t": "journée",
+     "colle": false,
+     "mot": "la-journee",
+     "fautes": [
+      "journé",
+      "journer"
+     ]
+    },
+    {
+     "t": "à",
+     "colle": false,
+     "mot": "il-va-a-l-ecole",
+     "fautes": [
+      "a"
+     ]
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "pâtisserie",
+     "colle": false,
+     "mot": "une-patisserie",
+     "fautes": [
+      "patisserie",
+      "pâttisserie",
+      "pâtiserie",
+      "pâticerie"
+     ]
+    },
+    {
+     "t": " !",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-066",
+   "texte": "Ma maman est infirmière.",
+   "liste": 22,
+   "jetons": [
+    {
+     "t": "Ma",
+     "colle": false
+    },
+    {
+     "t": "maman",
+     "colle": false,
+     "mot": "la-maman",
+     "fautes": [
+      "mamman",
+      "mamen",
+      "mammen"
+     ]
+    },
+    {
+     "t": "est",
+     "colle": false,
+     "mot": "il-est-content",
+     "fautes": [
+      "et",
+      "es",
+      "ai",
+      "é"
+     ]
+    },
+    {
+     "t": "infirmière",
+     "colle": false,
+     "mot": "une-infirmiere",
+     "fautes": [
+      "ainfirmière",
+      "einfirmière",
+      "infirmiére",
+      "infirmiaire"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-067",
+   "texte": "La boulangère est fière de son métier.",
+   "liste": 22,
+   "jetons": [
+    {
+     "t": "La",
+     "colle": false
+    },
+    {
+     "t": "boulangère",
+     "colle": false,
+     "mot": "une-boulangere",
+     "fautes": [
+      "boullangère",
+      "boulengère",
+      "boullengère",
+      "boulanjère"
+     ]
+    },
+    {
+     "t": "est",
+     "colle": false,
+     "mot": "il-est-content",
+     "fautes": [
+      "et",
+      "es",
+      "ai",
+      "é"
+     ]
+    },
+    {
+     "t": "fière",
+     "colle": false,
+     "mot": "elle-est-fiere",
+     "fautes": [
+      "fiére",
+      "fiaire",
+      "fiere",
+      "fièr"
+     ]
+    },
+    {
+     "t": "de",
+     "colle": false
+    },
+    {
+     "t": "son",
+     "colle": false,
+     "mot": "son-velo",
+     "fautes": [
+      "sont"
+     ]
+    },
+    {
+     "t": "métier",
+     "colle": false,
+     "mot": "un-metier",
+     "fautes": [
+      "mètier",
+      "metier",
+      "méttier",
+      "métié"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-068",
+   "texte": "Je vais visiter leur maison.",
+   "liste": 22,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "visiter",
+     "colle": false,
+     "mot": "je-vais-visiter",
+     "fautes": [
+      "viziter",
+      "vissiter",
+      "visitter",
+      "visité"
+     ]
+    },
+    {
+     "t": "leur",
+     "colle": false,
+     "mot": "leur-maison",
+     "fautes": [
+      "leure"
+     ]
+    },
+    {
+     "t": "maison",
+     "colle": false,
+     "mot": "la-maison",
+     "fautes": [
+      "mèson",
+      "méson",
+      "meison",
+      "maizon"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-069",
+   "texte": "Une écolière va déguster un gâteau.",
+   "liste": 24,
+   "jetons": [
+    {
+     "t": "Une",
+     "colle": false
+    },
+    {
+     "t": "écolière",
+     "colle": false,
+     "mot": "une-ecoliere",
+     "fautes": [
+      "ècolière",
+      "ecolière",
+      "équolière",
+      "écaulière"
+     ]
+    },
+    {
+     "t": "va",
+     "colle": false
+    },
+    {
+     "t": "déguster",
+     "colle": false,
+     "mot": "je-vais-deguster",
+     "fautes": [
+      "dèguster",
+      "deguster",
+      "dégusté",
+      "dégustez"
+     ]
+    },
+    {
+     "t": "un",
+     "colle": false
+    },
+    {
+     "t": "gâteau",
+     "colle": false,
+     "mot": "un-gateau",
+     "fautes": [
+      "gateau",
+      "gâtteau",
+      "gâto",
+      "gâtau"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-070",
+   "texte": "Voilà un ancien château.",
+   "liste": 23,
+   "jetons": [
+    {
+     "t": "Voilà",
+     "colle": false,
+     "mot": "voila",
+     "fautes": [
+      "Voillà",
+      "Voila",
+      "Voilla"
+     ]
+    },
+    {
+     "t": "un",
+     "colle": false
+    },
+    {
+     "t": "ancien",
+     "colle": false,
+     "mot": "un-ancien-chateau",
+     "fautes": [
+      "encien",
+      "ansien",
+      "anssien",
+      "ancian"
+     ]
+    },
+    {
+     "t": "château",
+     "colle": false,
+     "mot": "le-chateau",
+     "fautes": [
+      "chateau",
+      "châtteau",
+      "châto",
+      "châtau"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-071",
+   "texte": "Il est heureux de voir l'exposition.",
+   "liste": 23,
+   "jetons": [
+    {
+     "t": "Il",
+     "colle": false
+    },
+    {
+     "t": "est",
+     "colle": false,
+     "mot": "il-est-content",
+     "fautes": [
+      "et",
+      "es",
+      "ai",
+      "é"
+     ]
+    },
+    {
+     "t": "heureux",
+     "colle": false,
+     "mot": "il-est-heureux",
+     "fautes": [
+      "eureux",
+      "heurreux",
+      "heureu",
+      "heureus"
+     ]
+    },
+    {
+     "t": "de",
+     "colle": false
+    },
+    {
+     "t": "voir",
+     "colle": false
+    },
+    {
+     "t": "l'",
+     "colle": false
+    },
+    {
+     "t": "exposition",
+     "colle": true,
+     "mot": "une-exposition",
+     "fautes": [
+      "ecsposition",
+      "expausition",
+      "expozition",
+      "expossition"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-072",
+   "texte": "Un beau jour, j'ai trouvé une bille énorme.",
+   "liste": 23,
+   "jetons": [
+    {
+     "t": "Un",
+     "colle": false
+    },
+    {
+     "t": "beau",
+     "colle": false,
+     "mot": "un-beau-jour",
+     "fautes": [
+      "bo",
+      "bau"
+     ]
+    },
+    {
+     "t": "jour",
+     "colle": false
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "j'",
+     "colle": false
+    },
+    {
+     "t": "ai",
+     "colle": true
+    },
+    {
+     "t": "trouvé",
+     "colle": false
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "bille",
+     "colle": false,
+     "mot": "une-bille",
+     "fautes": [
+      "bill",
+      "bil",
+      "bile"
+     ]
+    },
+    {
+     "t": "énorme",
+     "colle": false,
+     "mot": "un-enorme-rocher",
+     "fautes": [
+      "ènorme",
+      "enorme",
+      "énnorme",
+      "énaurme"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-073",
+   "texte": "Le chat gourmand va attraper le gâteau.",
+   "liste": 24,
+   "jetons": [
+    {
+     "t": "Le",
+     "colle": false
+    },
+    {
+     "t": "chat",
+     "colle": false
+    },
+    {
+     "t": "gourmand",
+     "colle": false,
+     "mot": "un-chat-gourmand",
+     "fautes": [
+      "gourman",
+      "gourmant",
+      "gourmans",
+      "gourmen"
+     ]
+    },
+    {
+     "t": "va",
+     "colle": false
+    },
+    {
+     "t": "attraper",
+     "colle": false,
+     "mot": "je-vais-attraper",
+     "fautes": [
+      "atraper",
+      "attrapper",
+      "attrapé",
+      "attrapez"
+     ]
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "gâteau",
+     "colle": false,
+     "mot": "un-gateau",
+     "fautes": [
+      "gateau",
+      "gâtteau",
+      "gâto",
+      "gâtau"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-074",
+   "texte": "Je vais partager un bon gâteau moelleux.",
+   "liste": 24,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "partager",
+     "colle": false,
+     "mot": "je-vais-partager",
+     "fautes": [
+      "partajer",
+      "partagé",
+      "partagez",
+      "partaget"
+     ]
+    },
+    {
+     "t": "un",
+     "colle": false
+    },
+    {
+     "t": "bon",
+     "colle": false,
+     "mot": "un-bon-gateau",
+     "fautes": [
+      "bom",
+      "bont",
+      "bonne"
+     ]
+    },
+    {
+     "t": "gâteau",
+     "colle": false,
+     "mot": "un-gateau",
+     "fautes": [
+      "gateau",
+      "gâtteau",
+      "gâto",
+      "gâtau"
+     ]
+    },
+    {
+     "t": "moelleux",
+     "colle": false,
+     "mot": "un-gateau-moelleux",
+     "fautes": [
+      "moeleux",
+      "moelleu",
+      "moelleut",
+      "moelleud"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-075",
+   "texte": "Le ciel est bleu et le temps sec.",
+   "liste": 29,
+   "jetons": [
+    {
+     "t": "Le",
+     "colle": false
+    },
+    {
+     "t": "ciel",
+     "colle": false,
+     "mot": "le-ciel",
+     "fautes": [
+      "siel",
+      "ssiel",
+      "ciele"
+     ]
+    },
+    {
+     "t": "est",
+     "colle": false,
+     "mot": "il-est-content",
+     "fautes": [
+      "et",
+      "es",
+      "ai",
+      "é"
+     ]
+    },
+    {
+     "t": "bleu",
+     "colle": false,
+     "mot": "un-ciel-bleu",
+     "fautes": [
+      "bleux",
+      "bleue",
+      "bleut"
+     ]
+    },
+    {
+     "t": "et",
+     "colle": false
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "temps",
+     "colle": false
+    },
+    {
+     "t": "sec",
+     "colle": false,
+     "mot": "un-temps-sec",
+     "fautes": [
+      "sèc",
+      "seque",
+      "sek",
+      "sèque"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-076",
+   "texte": "Pose ton gâteau dans l'assiette.",
+   "liste": 24,
+   "jetons": [
+    {
+     "t": "Pose",
+     "colle": false
+    },
+    {
+     "t": "ton",
+     "colle": false
+    },
+    {
+     "t": "gâteau",
+     "colle": false,
+     "mot": "un-gateau",
+     "fautes": [
+      "gateau",
+      "gâtteau",
+      "gâto",
+      "gâtau"
+     ]
+    },
+    {
+     "t": "dans",
+     "colle": false,
+     "mot": "dans-la-classe",
+     "fautes": [
+      "dan",
+      "dant",
+      "dand",
+      "den"
+     ]
+    },
+    {
+     "t": "l'",
+     "colle": false
+    },
+    {
+     "t": "assiette",
+     "colle": true,
+     "mot": "une-assiette",
+     "fautes": [
+      "asiette",
+      "aciette",
+      "assiett",
+      "assiet"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-077",
+   "texte": "Un oiseau se pose sur le cheval.",
+   "liste": 25,
+   "jetons": [
+    {
+     "t": "Un",
+     "colle": false
+    },
+    {
+     "t": "oiseau",
+     "colle": false,
+     "mot": "un-oiseau",
+     "fautes": [
+      "oizeau",
+      "oisseau",
+      "oiso",
+      "oisau"
+     ]
+    },
+    {
+     "t": "se",
+     "colle": false
+    },
+    {
+     "t": "pose",
+     "colle": false
+    },
+    {
+     "t": "sur",
+     "colle": false
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "cheval",
+     "colle": false,
+     "mot": "un-cheval",
+     "fautes": [
+      "chevale"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-078",
+   "texte": "Dans le journal, il y a un article sur la ferme.",
+   "liste": 25,
+   "jetons": [
+    {
+     "t": "Dans",
+     "colle": false,
+     "mot": "dans-la-classe",
+     "fautes": [
+      "Dan",
+      "Dant",
+      "Dand",
+      "Den"
+     ]
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "journal",
+     "colle": false,
+     "mot": "le-journal",
+     "fautes": [
+      "journale"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "il",
+     "colle": false
+    },
+    {
+     "t": "y",
+     "colle": false
+    },
+    {
+     "t": "a",
+     "colle": false
+    },
+    {
+     "t": "un",
+     "colle": false
+    },
+    {
+     "t": "article",
+     "colle": false,
+     "mot": "un-article",
+     "fautes": [
+      "articl"
+     ]
+    },
+    {
+     "t": "sur",
+     "colle": false
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "ferme",
+     "colle": false,
+     "mot": "la-ferme",
+     "fautes": [
+      "ferm"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-079",
+   "texte": "Ils sont nombreux à la ferme.",
+   "liste": 25,
+   "jetons": [
+    {
+     "t": "Ils",
+     "colle": false
+    },
+    {
+     "t": "sont",
+     "colle": false,
+     "mot": "ils-sont-contents",
+     "fautes": [
+      "son",
+      "sons"
+     ]
+    },
+    {
+     "t": "nombreux",
+     "colle": false,
+     "mot": "ils-sont-nombreux",
+     "fautes": [
+      "nonbreux",
+      "nombreu",
+      "nombreut",
+      "nombreud"
+     ]
+    },
+    {
+     "t": "à",
+     "colle": false,
+     "mot": "il-va-a-l-ecole",
+     "fautes": [
+      "a"
+     ]
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "ferme",
+     "colle": false,
+     "mot": "la-ferme",
+     "fautes": [
+      "ferm"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-080",
+   "texte": "Je vais ranger mon sac et ma valise.",
+   "liste": 26,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "ranger",
+     "colle": false,
+     "mot": "je-vais-ranger",
+     "fautes": [
+      "renger",
+      "ranjer",
+      "rangé",
+      "rangez"
+     ]
+    },
+    {
+     "t": "mon",
+     "colle": false
+    },
+    {
+     "t": "sac",
+     "colle": false,
+     "mot": "un-sac",
+     "fautes": [
+      "saque",
+      "sak"
+     ]
+    },
+    {
+     "t": "et",
+     "colle": false
+    },
+    {
+     "t": "ma",
+     "colle": false
+    },
+    {
+     "t": "valise",
+     "colle": false,
+     "mot": "une-valise",
+     "fautes": [
+      "vallise",
+      "valis"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-081",
+   "texte": "Il fait chaud, le jour est ensoleillé.",
+   "liste": 26,
+   "jetons": [
+    {
+     "t": "Il",
+     "colle": false
+    },
+    {
+     "t": "fait",
+     "colle": false
+    },
+    {
+     "t": "chaud",
+     "colle": false,
+     "mot": "il-fait-chaud",
+     "fautes": [
+      "chau",
+      "chaut",
+      "chaus",
+      "chaux"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "jour",
+     "colle": false
+    },
+    {
+     "t": "est",
+     "colle": false,
+     "mot": "il-est-content",
+     "fautes": [
+      "et",
+      "es",
+      "ai",
+      "é"
+     ]
+    },
+    {
+     "t": "ensoleillé",
+     "colle": false,
+     "mot": "un-jour-ensoleille",
+     "fautes": [
+      "ansoleillé",
+      "ensauleillé",
+      "ensolleillé",
+      "ensoleyé"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-082",
+   "texte": "Selon la météo, le matin sera frais.",
+   "liste": 26,
+   "jetons": [
+    {
+     "t": "Selon",
+     "colle": false
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "météo",
+     "colle": false,
+     "mot": "la-meteo",
+     "fautes": [
+      "mètéo",
+      "metéo",
+      "méttéo",
+      "métèo"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "matin",
+     "colle": false,
+     "mot": "un-matin",
+     "fautes": [
+      "mattin",
+      "matain",
+      "matein",
+      "mattain"
+     ]
+    },
+    {
+     "t": "sera",
+     "colle": false
+    },
+    {
+     "t": "frais",
+     "colle": false,
+     "mot": "un-jus-frais",
+     "fautes": [
+      "frai",
+      "frait",
+      "fraid",
+      "frè"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-083",
+   "texte": "Il est impatient de partir en vacances.",
+   "liste": 26,
+   "jetons": [
+    {
+     "t": "Il",
+     "colle": false
+    },
+    {
+     "t": "est",
+     "colle": false,
+     "mot": "il-est-content",
+     "fautes": [
+      "et",
+      "es",
+      "ai",
+      "é"
+     ]
+    },
+    {
+     "t": "impatient",
+     "colle": false,
+     "mot": "il-est-impatient",
+     "fautes": [
+      "inpatient",
+      "einpatient",
+      "impatien",
+      "impatiend"
+     ]
+    },
+    {
+     "t": "de",
+     "colle": false
+    },
+    {
+     "t": "partir",
+     "colle": false
+    },
+    {
+     "t": "en",
+     "colle": false
+    },
+    {
+     "t": "vacances",
+     "colle": false,
+     "mot": "les-vacances",
+     "fautes": [
+      "vaquances",
+      "vacences",
+      "vaquences",
+      "vacanses"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-084",
+   "texte": "Le deuxième jour du séjour était extraordinaire.",
+   "liste": 27,
+   "jetons": [
+    {
+     "t": "Le",
+     "colle": false
+    },
+    {
+     "t": "deuxième",
+     "colle": false,
+     "mot": "le-deuxieme-jour",
+     "fautes": [
+      "deuzième",
+      "deusième",
+      "deuxiéme",
+      "deuxiaime"
+     ]
+    },
+    {
+     "t": "jour",
+     "colle": false
+    },
+    {
+     "t": "du",
+     "colle": false
+    },
+    {
+     "t": "séjour",
+     "colle": false,
+     "mot": "un-sejour",
+     "fautes": [
+      "sèjour",
+      "sejour",
+      "séjoure"
+     ]
+    },
+    {
+     "t": "était",
+     "colle": false
+    },
+    {
+     "t": "extraordinaire",
+     "colle": false,
+     "mot": "un-voyage-extraordinaire",
+     "fautes": [
+      "ecstraordinaire",
+      "extraordinnaire",
+      "extraordinère",
+      "extraordinére"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-085",
+   "texte": "Je vais rédiger un texte excellent.",
+   "liste": 27,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "rédiger",
+     "colle": false,
+     "mot": "je-vais-rediger",
+     "fautes": [
+      "rèdiger",
+      "rediger",
+      "rédijer",
+      "rédigé"
+     ]
+    },
+    {
+     "t": "un",
+     "colle": false
+    },
+    {
+     "t": "texte",
+     "colle": false,
+     "mot": "un-texte",
+     "fautes": [
+      "tecste",
+      "text"
+     ]
+    },
+    {
+     "t": "excellent",
+     "colle": false,
+     "mot": "un-excellent-gateau",
+     "fautes": [
+      "exellent",
+      "essellent",
+      "excelent",
+      "excellen"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-086",
+   "texte": "À six ans, il est curieux de l'extérieur.",
+   "liste": 27,
+   "jetons": [
+    {
+     "t": "À",
+     "colle": false,
+     "mot": "il-va-a-l-ecole",
+     "fautes": [
+      "A"
+     ]
+    },
+    {
+     "t": "six",
+     "colle": false,
+     "mot": "six-ans",
+     "fautes": [
+      "sis",
+      "sisse"
+     ]
+    },
+    {
+     "t": "ans",
+     "colle": false
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "il",
+     "colle": false
+    },
+    {
+     "t": "est",
+     "colle": false,
+     "mot": "il-est-content",
+     "fautes": [
+      "et",
+      "es",
+      "ai",
+      "é"
+     ]
+    },
+    {
+     "t": "curieux",
+     "colle": false,
+     "mot": "il-est-curieux",
+     "fautes": [
+      "currieux",
+      "curieu",
+      "curieut",
+      "curieud"
+     ]
+    },
+    {
+     "t": "de",
+     "colle": false
+    },
+    {
+     "t": "l'",
+     "colle": false
+    },
+    {
+     "t": "extérieur",
+     "colle": true,
+     "mot": "l-exterieur",
+     "fautes": [
+      "ecstérieur",
+      "extèrieur",
+      "exterieur",
+      "extérrieur"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-087",
+   "texte": "Chaque semaine, le laitier vient livrer une bouteille.",
+   "liste": 28,
+   "jetons": [
+    {
+     "t": "Chaque",
+     "colle": false,
+     "mot": "chaque-jour",
+     "fautes": [
+      "Chak",
+      "Chake",
+      "Chac"
+     ]
+    },
+    {
+     "t": "semaine",
+     "colle": false,
+     "mot": "la-semaine",
+     "fautes": [
+      "semmaine",
+      "semène",
+      "seméne",
+      "semeine"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "laitier",
+     "colle": false,
+     "mot": "le-laitier",
+     "fautes": [
+      "lètier",
+      "létier",
+      "leitier",
+      "laittier"
+     ]
+    },
+    {
+     "t": "vient",
+     "colle": false
+    },
+    {
+     "t": "livrer",
+     "colle": false,
+     "mot": "je-vais-livrer",
+     "fautes": [
+      "livré",
+      "livrez",
+      "livret"
+     ]
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "bouteille",
+     "colle": false,
+     "mot": "une-bouteille",
+     "fautes": [
+      "boutteille",
+      "bouteill",
+      "boutey",
+      "bouteye"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-088",
+   "texte": "Autrefois, la vache allait à la laiterie.",
+   "liste": 28,
+   "jetons": [
+    {
+     "t": "Autrefois",
+     "colle": false,
+     "mot": "autrefois",
+     "fautes": [
+      "Otrefois",
+      "Autreffois",
+      "Autrefoi",
+      "Autrefoit"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "vache",
+     "colle": false,
+     "mot": "une-vache",
+     "fautes": [
+      "vach"
+     ]
+    },
+    {
+     "t": "allait",
+     "colle": false
+    },
+    {
+     "t": "à",
+     "colle": false,
+     "mot": "il-va-a-l-ecole",
+     "fautes": [
+      "a"
+     ]
+    },
+    {
+     "t": "la",
+     "colle": false
+    },
+    {
+     "t": "laiterie",
+     "colle": false,
+     "mot": "une-laiterie",
+     "fautes": [
+      "lèterie",
+      "léterie",
+      "leiterie",
+      "laitterie"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-089",
+   "texte": "Pendant le gouter, je mange du fromage.",
+   "liste": 28,
+   "jetons": [
+    {
+     "t": "Pendant",
+     "colle": false,
+     "mot": "pendant",
+     "fautes": [
+      "Pandant",
+      "Pendan",
+      "Pendand",
+      "Pendans"
+     ]
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "gouter",
+     "colle": false,
+     "mot": "je-vais-gouter",
+     "fautes": [
+      "goutter",
+      "gouté",
+      "goutez",
+      "goutet"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "je",
+     "colle": false
+    },
+    {
+     "t": "mange",
+     "colle": false
+    },
+    {
+     "t": "du",
+     "colle": false
+    },
+    {
+     "t": "fromage",
+     "colle": false,
+     "mot": "un-fromage",
+     "fautes": [
+      "fraumage",
+      "frommage",
+      "fromag",
+      "frommag"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-090",
+   "texte": "Une étoile brille dans le ciel.",
+   "liste": 29,
+   "jetons": [
+    {
+     "t": "Une",
+     "colle": false
+    },
+    {
+     "t": "étoile",
+     "colle": false,
+     "mot": "une-etoile",
+     "fautes": [
+      "ètoile",
+      "etoile",
+      "éttoile",
+      "étoil"
+     ]
+    },
+    {
+     "t": "brille",
+     "colle": false
+    },
+    {
+     "t": "dans",
+     "colle": false,
+     "mot": "dans-la-classe",
+     "fautes": [
+      "dan",
+      "dant",
+      "dand",
+      "den"
+     ]
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "ciel",
+     "colle": false,
+     "mot": "le-ciel",
+     "fautes": [
+      "siel",
+      "ssiel",
+      "ciele"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-091",
+   "texte": "Je vais imaginer une planète dans l'espace.",
+   "liste": 29,
+   "jetons": [
+    {
+     "t": "Je",
+     "colle": false
+    },
+    {
+     "t": "vais",
+     "colle": false
+    },
+    {
+     "t": "imaginer",
+     "colle": false,
+     "mot": "je-vais-imaginer",
+     "fautes": [
+      "immaginer",
+      "imajiner",
+      "imaginner",
+      "imaginé"
+     ]
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "planète",
+     "colle": false,
+     "mot": "une-planete",
+     "fautes": [
+      "plannète",
+      "planéte",
+      "planaite",
+      "planete"
+     ]
+    },
+    {
+     "t": "dans",
+     "colle": false,
+     "mot": "dans-la-classe",
+     "fautes": [
+      "dan",
+      "dant",
+      "dand",
+      "den"
+     ]
+    },
+    {
+     "t": "l'",
+     "colle": false
+    },
+    {
+     "t": "espace",
+     "colle": true,
+     "mot": "l-espace",
+     "fautes": [
+      "espac"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-092",
+   "texte": "Dans le jardin, je fais un vœu.",
+   "liste": 29,
+   "jetons": [
+    {
+     "t": "Dans",
+     "colle": false,
+     "mot": "dans-la-classe",
+     "fautes": [
+      "Dan",
+      "Dant",
+      "Dand",
+      "Den"
+     ]
+    },
+    {
+     "t": "le",
+     "colle": false
+    },
+    {
+     "t": "jardin",
+     "colle": false,
+     "mot": "le-jardin",
+     "fautes": [
+      "jardain",
+      "jardein"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "je",
+     "colle": false
+    },
+    {
+     "t": "fais",
+     "colle": false
+    },
+    {
+     "t": "un",
+     "colle": false
+    },
+    {
+     "t": "vœu",
+     "colle": false,
+     "mot": "un-voeu",
+     "fautes": [
+      "veu"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-093",
+   "texte": "Le dernier jour avant les vacances, on fait une sortie.",
+   "liste": 30,
+   "jetons": [
+    {
+     "t": "Le",
+     "colle": false
+    },
+    {
+     "t": "dernier",
+     "colle": false,
+     "mot": "le-dernier-jour",
+     "fautes": [
+      "dernié",
+      "derniez",
+      "derniet"
+     ]
+    },
+    {
+     "t": "jour",
+     "colle": false
+    },
+    {
+     "t": "avant",
+     "colle": false,
+     "mot": "avant",
+     "fautes": [
+      "avan",
+      "avand",
+      "avans",
+      "aven"
+     ]
+    },
+    {
+     "t": "les",
+     "colle": false
+    },
+    {
+     "t": "vacances",
+     "colle": false,
+     "mot": "les-vacances",
+     "fautes": [
+      "vaquances",
+      "vacences",
+      "vaquences",
+      "vacanses"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "on",
+     "colle": false
+    },
+    {
+     "t": "fait",
+     "colle": false
+    },
+    {
+     "t": "une",
+     "colle": false
+    },
+    {
+     "t": "sortie",
+     "colle": false,
+     "mot": "une-sortie",
+     "fautes": [
+      "saurtie",
+      "sorti"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-094",
+   "texte": "Ce jeu est amusant.",
+   "liste": 30,
+   "jetons": [
+    {
+     "t": "Ce",
+     "colle": false
+    },
+    {
+     "t": "jeu",
+     "colle": false,
+     "mot": "un-jeu",
+     "fautes": [
+      "jeux",
+      "jeut"
+     ]
+    },
+    {
+     "t": "est",
+     "colle": false,
+     "mot": "il-est-content",
+     "fautes": [
+      "et",
+      "es",
+      "ai",
+      "é"
+     ]
+    },
+    {
+     "t": "amusant",
+     "colle": false,
+     "mot": "un-jeu-amusant",
+     "fautes": [
+      "ammusant",
+      "amuzant",
+      "amussant",
+      "amusan"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  },
+  {
+   "id": "ph-095",
+   "texte": "Ensemble, nous allons faire un pique-nique.",
+   "liste": 30,
+   "jetons": [
+    {
+     "t": "Ensemble",
+     "colle": false,
+     "mot": "ensemble",
+     "fautes": [
+      "Ansemble",
+      "Ensenble",
+      "Ensamble"
+     ]
+    },
+    {
+     "t": ",",
+     "colle": true
+    },
+    {
+     "t": "nous",
+     "colle": false
+    },
+    {
+     "t": "allons",
+     "colle": false
+    },
+    {
+     "t": "faire",
+     "colle": false
+    },
+    {
+     "t": "un",
+     "colle": false
+    },
+    {
+     "t": "pique-nique",
+     "colle": false,
+     "mot": "un-pique-nique",
+     "fautes": [
+      "pik-nique",
+      "pike-nique",
+      "pique-nik",
+      "pique-nike"
+     ]
+    },
+    {
+     "t": ".",
+     "colle": true
+    }
+   ]
+  }
  ]
 }

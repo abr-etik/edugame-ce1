@@ -12,7 +12,8 @@ Jeu à part, sur le modèle de Mathisse (`04-analyse-mathisse.md`) : un seul ges
 |---|---|---|
 | 2 « Mot à mot » | La voix dit le mot ; l'enfant le compose avec des touches de morceaux | **Version 1** |
 | 1 « À l'oreille » | La voix dit le mot ; 2 ou 3 bulles portent des orthographes, on touche la bonne | À faire |
-| 3 « Dictée » | 3a : lire la phrase, « Go ! », puis choisir chaque mot dans l'ordre ; 3b : toucher les fautes d'une phrase | À faire |
+| 3a « Dictée » | Lire la phrase, « Go ! », puis choisir chaque mot dans l'ordre | À faire |
+| 3b « Chasse aux fautes » | Une phrase lue par la voix, 1 ou 2 mots des listes mal écrits ; toucher le mot, puis choisir sa bonne écriture parmi 3 ou 4 bulles | **Version 1** |
 
 Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le jour (décision du parent). Proposition à valider : le mode 2 d'abord ; le mode 1 s'ouvre pour les mots « connus » ; le mode 3 s'ouvre quand la liste en cours est connue ; ensuite, le jeu propose en priorité le mode où le taux de réussite est le plus bas. Chaque mode a son décor (aube, nuit, montagne).
 
@@ -80,6 +81,16 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 - Couvoir : une seule page qui défile (la liste seule), une section par territoire ; les rapaces des territoires non découverts restent masqués. Toucher un rapace ouvre sa fiche (planche, rareté, anecdote, action). Choisir un compagnon, ou en faire éclore un, ramène à l'accueil.
 - Majuscule en début de phrase (« Voici », « L'école ») ; quand le mot ouvre la phrase, le piège est l'oubli de la majuscule.
 - Réglages : petite roue crantée pâle sur l'accueil (protégée par une multiplication). Toutes les listes y sont, avec leurs mots colorés par stade (pas vu, en cours, connu, maîtrisé) ; le parent coche les listes étudiées, la plus récente cochée est « en cours ».
+
+## Règles du mode 3b « Chasse aux fautes »
+
+- Phrases écrites à la main (`tools/phrases.txt`) ; les mots des listes y sont repérés automatiquement. Une phrase n'est proposée que si tous ses mots des listes sont déjà étudiés.
+- Fautes : le mot entier avec une seule faute, tirée des mêmes pièges que le mode « Mot à mot » ; pas de liaison écrite, pas de faute qui soit un autre mot des listes (sauf homophones à/a, son/sont, est/et…).
+- 1 faute ; 2 quand le niveau dépasse 0,45 et que la phrase s'y prête. Mots déjà vus en priorité.
+- Toucher un mot juste : il tremble, sans pénalité d'œufs ; au 2e essai, ou après 14 s, les mots faux se soulignent.
+- Toucher le mot faux : 3 ou 4 bulles (la bonne écriture, la fausse affichée, d'autres fautes). Juste : œuf, comme en « Mot à mot ». Faux : la bonne écriture s'allume puis se pose.
+- Phrase terminée : la voix la relit. Même horloge (1 min 30), même nid, même répétition espacée.
+- Ouverture : automatique, une partie sur deux dès que 8 mots des listes cochées sont « connus » ; le parent peut forcer un jeu dans les réglages.
 
 ## Prochaines étapes
 

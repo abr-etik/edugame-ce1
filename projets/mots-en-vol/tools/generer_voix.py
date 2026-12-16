@@ -13,7 +13,9 @@ ICI = pathlib.Path(__file__).resolve().parent.parent
 modele, tout = sys.argv[1], "--tout" in sys.argv
 voix = PiperVoice.load(modele)
 conf = SynthesisConfig(length_scale=1.1)
-mots = json.loads((ICI / "data" / "mots.json").read_text())["mots"]
+donnees = json.loads((ICI / "data" / "mots.json").read_text())
+# Les mots (dits dans leur petite phrase) et les phrases de la chasse aux fautes.
+mots = donnees["mots"] + [dict(id=p["id"], dit=p["texte"].rstrip(".")) for p in donnees.get("phrases", [])]
 dossier = ICI / "audio" / "voix"
 dossier.mkdir(parents=True, exist_ok=True)
 n = 0
@@ -23,7 +25,7 @@ for m in mots:
         continue
     with tempfile.NamedTemporaryFile(suffix=".wav") as t:
         with wave.open(t.name, "wb") as w:
-            voix.synthesize_wav(m["dit"] + ".", w, syn_config=conf)
+            voix.synthesize_wav(m["dit"] if m["dit"][-1] in "?!" else m["dit"] + ".", w, syn_config=conf)
         subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", t.name, "-af",
                         "silenceremove=start_periods=1:start_threshold=-50dB,areverse,silenceremove=start_periods=1:start_threshold=-50dB,areverse",
                         "-ac", "1", "-ar", "22050", "-b:a", "40k", str(sortie)], check=True)
