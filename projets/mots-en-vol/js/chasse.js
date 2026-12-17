@@ -173,11 +173,10 @@ export class Chasse extends Partie {
       if (!this.aRevoir.includes(id)) this.aRevoir.push(id);
     }
     if (this.restantes() > 0) { c.bloque = false; this.consigne(); return; }
-    // Phrase terminée : elle est relue, juste.
+    // Phrase terminée : elle reste un instant à l'écran, juste (pas relue à voix haute, choix du parent).
     clearTimeout(this.minuteurAide);
     $("#phrase").classList.add("finie");
-    setTimeout(() => this.dire(), 300);
-    setTimeout(() => { $("#phrase").classList.remove("finie"); if (!this.fini) { this.courant = null; this.suivant(); } }, juste ? 2200 : 2900);
+    setTimeout(() => { $("#phrase").classList.remove("finie"); if (!this.fini) { this.courant = null; this.suivant(); } }, juste ? 1400 : 2100);
   }
 
   noterMot(id, juste, f) {

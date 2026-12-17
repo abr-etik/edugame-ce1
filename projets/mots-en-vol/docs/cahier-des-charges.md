@@ -90,7 +90,7 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 - 1 faute ; 2 quand le niveau dépasse 0,45 et que la phrase s'y prête. Mots déjà vus en priorité.
 - Toucher un mot juste : il tremble, sans pénalité d'œufs ; au 2e essai, ou après 14 s, les mots faux se soulignent.
 - Toucher le mot faux : 3 ou 4 bulles (la bonne écriture, la fausse affichée, d'autres fautes). Juste : œuf, comme en « Mot à mot ». Faux : la bonne écriture s'allume puis se pose.
-- Phrase terminée : la voix la relit. Même horloge (1 min 30), même nid, même répétition espacée.
+- Phrase terminée : elle reste un instant affichée, juste, sans être relue à voix haute. Même horloge (1 min 30), même nid, même répétition espacée.
 - Ouverture : automatique, une partie sur deux dès que 8 mots des listes cochées sont « connus » ; le parent peut forcer un jeu dans les réglages.
 
 ## Règles du mode « Ce qu'on n'entend pas »
