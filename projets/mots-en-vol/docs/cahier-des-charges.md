@@ -114,7 +114,8 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 - Accueil : « N mots à revoir » est retiré (l'enfant ne peut rien en faire, le jeu ramène ces mots tout seul).
 - Stades expliqués dans l'espace parent : un cran par jour au plus ; connu = réussi 2 jours différents ; maîtrisé = 4 jours, sans hésiter.
 - Mode test (espace parent) : sans la limite d'un cran par jour ni l'exigence de rapidité, connu dès 2 bonnes réponses, maîtrisé dès 4. « mode test » s'affiche sur l'accueil tant qu'il est actif.
-- Nouvelles planches : épervier, faucon pèlerin, buse variable, milan royal, busard cendré (le moyen-duc n'a pas de planche de Gould sur Wikimedia).
+- Nouvelles planches : épervier, faucon pèlerin, buse variable, milan royal, busard cendré, puis milan noir, bondrée, autour, hobereau, busard des roseaux, hibou des marais, balbuzard, grand-duc, Tengmalm, aigle royal, percnoptère, émerillon, pygargue. Les 23 rapaces ont leur planche de Gould.
+- Hibou moyen-duc remplacé par le hibou petit-duc (même territoire, même rareté) : pas de planche de Gould du moyen-duc sur Wikimedia.
 
 ## Profils (décembre 2026)
 

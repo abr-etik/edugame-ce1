@@ -38,8 +38,8 @@ export const RAPACES = [
     fait: "On la voit souvent posée sur un piquet, au bord des routes." },
   { id: "cheveche", nom: "Chevêche d'Athéna", latin: "Athene noctua", t: "campagne", r: "peu", img: true, forme: "chouette",
     fait: "Petite chouette d'environ 22 cm, elle chasse aussi le jour." },
-  { id: "moyenduc", nom: "Hibou moyen-duc", latin: "Asio otus", t: "campagne", r: "peu", img: false, forme: "hibou",
-    fait: "Il a de longues aigrettes et des yeux orange." },
+  { id: "petitduc", nom: "Hibou petit-duc", latin: "Otus scops", t: "campagne", r: "peu", img: true, forme: "hibou",
+    fait: "Pas plus gros qu'un merle. Les nuits d'été, il siffle « tiou… tiou… » toutes les trois secondes." },
   { id: "milan", nom: "Milan royal", latin: "Milvus milvus", t: "campagne", r: "rare", img: true, forme: "planeur",
     fait: "Sa longue queue rousse est fourchue." },
   { id: "busardcendre", nom: "Busard cendré", latin: "Circus pygargus", t: "campagne", r: "rare", img: true, forme: "planeur",
@@ -67,12 +67,12 @@ export const RAPACES = [
     fait: "Elle vit dans les forêts de montagne et niche dans les trous de pics." },
   { id: "aigle", nom: "Aigle royal", latin: "Aquila chrysaetos", t: "montagne", r: "tresrare", img: true, forme: "planeur",
     fait: "Ses ailes ouvertes mesurent plus de 2 mètres." },
-  { id: "percnoptere", nom: "Vautour percnoptère", latin: "Neophron percnopterus", t: "montagne", r: "tresrare", img: false, forme: "planeur",
+  { id: "percnoptere", nom: "Vautour percnoptère", latin: "Neophron percnopterus", t: "montagne", r: "tresrare", img: true, forme: "planeur",
     fait: "Il se sert de cailloux pour casser les œufs." },
   // Bord de mer
-  { id: "emerillon", nom: "Faucon émerillon", latin: "Falco columbarius", t: "littoral", r: "rare", img: false, forme: "faucon",
+  { id: "emerillon", nom: "Faucon émerillon", latin: "Falco columbarius", t: "littoral", r: "rare", img: true, forme: "faucon",
     fait: "C'est le plus petit faucon d'Europe. L'hiver, il chasse sur les côtes." },
-  { id: "pygargue", nom: "Pygargue à queue blanche", latin: "Haliaeetus albicilla", t: "littoral", r: "tresrare", img: false, forme: "planeur",
+  { id: "pygargue", nom: "Pygargue à queue blanche", latin: "Haliaeetus albicilla", t: "littoral", r: "tresrare", img: true, forme: "planeur",
     fait: "Un des plus grands aigles d'Europe. Il pêche des poissons." },
 ];
 

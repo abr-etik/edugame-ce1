@@ -1,6 +1,6 @@
 // Service worker de Mots en vol (généré par tools/generer_sw.py, ne pas modifier à la main).
 // Les caches portent le préfixe « motsenvol- » : on n'efface jamais ceux des autres projets.
-const CACHE = "motsenvol-9001486225";
+const CACHE = "motsenvol-c7f4ace7db";
 const FICHIERS = [
   "./",
   "index.html",
@@ -34,6 +34,7 @@ const FICHIERS = [
   "img/planches/cheveche.webp",
   "img/planches/crecerelle.webp",
   "img/planches/effraie.webp",
+  "img/planches/emerillon.webp",
   "img/planches/epervier.webp",
   "img/planches/grandduc.webp",
   "img/planches/hiboumarais.webp",
@@ -42,6 +43,9 @@ const FICHIERS = [
   "img/planches/milan.webp",
   "img/planches/milannoir.webp",
   "img/planches/pelerin.webp",
+  "img/planches/percnoptere.webp",
+  "img/planches/petitduc.webp",
+  "img/planches/pygargue.webp",
   "img/planches/tengmalm.webp",
   "img/vignettes/aigle.webp",
   "img/vignettes/autour.webp",
@@ -53,6 +57,7 @@ const FICHIERS = [
   "img/vignettes/cheveche.webp",
   "img/vignettes/crecerelle.webp",
   "img/vignettes/effraie.webp",
+  "img/vignettes/emerillon.webp",
   "img/vignettes/epervier.webp",
   "img/vignettes/grandduc.webp",
   "img/vignettes/hiboumarais.webp",
@@ -61,6 +66,9 @@ const FICHIERS = [
   "img/vignettes/milan.webp",
   "img/vignettes/milannoir.webp",
   "img/vignettes/pelerin.webp",
+  "img/vignettes/percnoptere.webp",
+  "img/vignettes/petitduc.webp",
+  "img/vignettes/pygargue.webp",
   "img/vignettes/tengmalm.webp",
   "audio/voix/a-cote-de-2.mp3",
   "audio/voix/a-cote-de.mp3",
