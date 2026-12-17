@@ -97,7 +97,7 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 
 - Phrases écrites à la main (`tools/fins.txt`), 1 ou 2 fins cachées chacune. Deux sortes : accord (« Les élève{s@Les:plusieurs} ») et lettre muette (« gourman{d#gourmande} »).
 - Le trou actif est surligné ; les bulles ne portent que des fins (-s, -x, -nt, -e, -t, -d) ; « rien à ajouter » est une case vide en pointillés, la même que le trou (le mot « rien » se lisait comme 4 lettres à écrire). Aucun mot mal écrit n'est montré.
-- Indice toujours visible : accord, « Qui commande ? » avec les mots qui commandent en bleu ; lettre muette, « Sa famille : gourmande », dit par la voix, sans lettre mise en couleur (le parent veut que l'enfant l'entende et raisonne, pas qu'il recopie).
+- Indice toujours visible : accord, « Qui commande ? » avec les mots qui commandent en bleu ; lettre muette, « Sa famille : gourmande », écrit seulement (dit à voix haute juste après la phrase, il la rendait confuse), sans lettre mise en couleur (l'enfant raisonne, il ne recopie pas).
 - Erreur : la bonne fin s'allume puis se pose ; l'indice reste affiché. Phrase complète : elle reste un instant affichée, sans être relue.
 - Seules les lettres muettes d'un mot des listes comptent pour la mémoire de ce mot. Œufs, nid, horloge : comme les autres jeux.
 - Ouverture automatique : une partie sur deux, en alternance avec la chasse aux fautes selon le jour.

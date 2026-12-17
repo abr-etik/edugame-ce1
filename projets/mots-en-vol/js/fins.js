@@ -1,6 +1,6 @@
 // Mode « Ce qu'on n'entend pas » : la fin muette d'un mot, dans une phrase lue par la voix.
 // Deux sortes de trous : un accord (s, x, nt, e…), avec le mot qui commande en bleu ;
-// une lettre muette (t, d, s…), avec un mot de la même famille pour l'entendre.
+// une lettre muette (t, d, s…), avec un mot de la même famille écrit en indice (pas dit).
 // Les bulles ne portent que des fins de mots : aucun mot mal écrit n'est montré en entier.
 import * as son from "./son.js";
 import * as memoire from "./memoire.js";
@@ -43,8 +43,7 @@ export class Fins extends Partie {
   lancer(phrase) {
     const trous = new Map(phrase.jetons.map((j, i) => [j, i]).filter(([j]) => "fin" in j).map(([, i]) => [i, { fini: false, choix: [] }]));
     this.courant = { phrase, trous, actif: null, debut: performance.now(), bloque: false };
-    const fam = [...trous.keys()].map(i => phrase.jetons[i].famille).filter(Boolean);
-    son.prechargerVoix([phrase.id, ...fam.map(f => "fa-" + this.familles[f])]);
+    son.prechargerVoix([phrase.id]);
     this.activer([...trous.keys()][0], true);
   }
 
@@ -72,20 +71,14 @@ export class Fins extends Partie {
     if (vide) { vide.innerHTML = '<i class="fin-vide"></i>'; vide.parentElement.setAttribute("aria-label", "rien à ajouter"); }
     c.bloque = false;
     if (debut) setTimeout(() => this.dire(), 250);
-    else if (j.famille) this.direFamille();
   }
 
   dire() {
     const c = this.courant; if (!c) return;
     const b = $("#btn-ecouter");
     b.classList.add("parle");
-    son.dire(c.phrase.id, () => { b.classList.remove("parle"); if (this.courant === c) this.direFamille(); });
-  }
-
-  // Indice « Sa famille » : le mot est aussi dit, pour que l'enfant entende la lettre.
-  direFamille() {
-    const c = this.courant, j = c?.phrase.jetons[c.actif];
-    if (j?.famille && !c.trous.get(c.actif).fini) setTimeout(() => { if (this.courant === c) son.dire("fa-" + this.familles[j.famille]); }, 250);
+    // Seule la phrase est lue : l'indice « Sa famille » reste écrit (dit à voix haute, il troublait la phrase).
+    son.dire(c.phrase.id, () => b.classList.remove("parle"));
   }
 
   afficherAide() {
