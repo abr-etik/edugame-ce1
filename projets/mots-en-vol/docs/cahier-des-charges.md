@@ -25,7 +25,7 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 - Pièges : `05-fautes-plausibles.md` §5 (même son, régularités respectées, une seule difficulté). Majuscule fautive seulement pour *novembre* et *français* (02 §7.3).
 - 8 touches au plus (≈ 2 cm de large sur un écran de 360 px). Nombre de pièges : 2 à 5 selon le niveau.
 - Vérification quand toutes les cases sont remplies, ou dès que le mot est juste. Pas de correction lettre par lettre (02 §7.2).
-- Erreur : la saisie fausse est remplacée tout de suite par la bonne forme, partie corrigée en vert (02 §1.6). Le mot revient 3-4 bulles plus tard, puis le lendemain.
+- Erreur (tous les jeux, décision du parent) : la bulle fausse tremble et se ternit, avec le petit bruit ; la bonne n'est pas montrée, l'enfant la cherche parmi les bulles restantes. Trouvée, elle éclate comme d'habitude, mais sans œuf ni combo, et la réponse compte comme une erreur pour la mémoire du mot. En « Mot à mot », le mot fini est ensuite montré en entier et redit. Le mot revient 3-4 bulles plus tard, puis le lendemain.
 - Niveau (0 à 1) : vitesse de montée de 28 s à 15 s, nombre de pièges. +0,03 réponse rapide, +0,015 juste, −0,05 faux, −0,1 bulle échappée. Deux erreurs de suite : un mot connu est redonné.
 - Répétition espacée par boîtes (1, 2, 4, 7, 14, 30 jours) ; erreur = −2 boîtes, jamais retour à zéro ; « maîtrisé » à partir de la boîte 4 (au moins 4 jours de réussite).
 - Ordre : 2 mots connus pour s'échauffer, mots dus, nouveaux de la liste en cours (6 au plus, montrés d'abord), mots jamais vus des listes déjà apprises (4 au plus).
@@ -98,7 +98,7 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 - Phrases écrites à la main (`tools/fins.txt`), 1 ou 2 fins cachées chacune. Deux sortes : accord (« Les élève{s@Les:plusieurs} ») et lettre muette (« gourman{d#gourmande} »).
 - Le trou actif est surligné ; les bulles ne portent que des fins (-s, -x, -nt, -e, -t, -d) ; « rien à ajouter » est une case vide en pointillés, la même que le trou (le mot « rien » se lisait comme 4 lettres à écrire). Aucun mot mal écrit n'est montré.
 - Indice toujours visible : accord, « Qui commande ? » avec les mots qui commandent en bleu ; lettre muette, « Sa famille : gourmande », écrit seulement (dit à voix haute juste après la phrase, il la rendait confuse), sans lettre mise en couleur (l'enfant raisonne, il ne recopie pas).
-- Erreur : la bonne fin s'allume puis se pose ; l'indice reste affiché. Phrase complète : elle reste un instant affichée, sans être relue.
+- Erreur : comme dans les autres jeux, l'enfant cherche lui-même la bonne fin parmi les bulles restantes (pas d'œuf) ; l'indice reste affiché. Phrase complète : elle reste un instant affichée, sans être relue.
 - Seules les lettres muettes d'un mot des listes comptent pour la mémoire de ce mot. Œufs, nid, horloge : comme les autres jeux.
 - Ouverture automatique : une partie sur deux, en alternance avec la chasse aux fautes selon le jour.
 

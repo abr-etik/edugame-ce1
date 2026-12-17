@@ -193,14 +193,13 @@ export class Partie {
       this.avancer();
       return;
     }
-    // Erreur : la bulle fausse se ternit, la bonne s'allume, puis se pose toute seule.
+    // Erreur : la bulle fausse tremble et se ternit. La bonne n'est pas montrée :
+    // l'enfant cherche lui-même parmi les bulles restantes (le mot ne rapportera pas d'œuf).
     c.faute = true; c.bloque = true;
     son.erreur(); vibrer([40, 40, 40]);
     b.classList.add("faux");
     this.penche();
-    const bonne = [...this.zoneBulles.children].find(x => x.dataset.t === e.t);
-    bonne?.classList.add("indice");
-    setTimeout(() => { if (this.fini) return; if (bonne) this.eclater(bonne, 6); this.avancer(); }, 1100);
+    setTimeout(() => { if (!this.fini && this.courant === c) c.bloque = false; }, 450);
   }
 
   avancer() {

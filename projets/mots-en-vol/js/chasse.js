@@ -140,15 +140,15 @@ export class Chasse extends Partie {
     if (b.dataset.t === j.t) {
       son.touche(); vibrer(12);
       this.eclater(b, 12);
-      this.corriger(i, true);
+      this.corriger(i, !f.erreur);   // trouvé après une erreur : bien joué, mais pas d'œuf
       return;
     }
+    // Erreur : la bulle fausse tremble et se ternit ; l'enfant cherche lui-même parmi les autres.
+    f.erreur = true;
     son.erreur(); vibrer([40, 40, 40]);
     b.classList.add("faux");
     this.penche();
-    const bonne = [...this.zoneBulles.children].find(x => x.dataset.t === j.t);
-    bonne?.classList.add("indice");
-    setTimeout(() => { if (this.fini) return; if (bonne) this.eclater(bonne, 6); this.corriger(i, false); }, 1100);
+    setTimeout(() => { if (!this.fini && this.courant === c && c.choisi === i) c.bloque = false; }, 450);
   }
 
   corriger(i, juste) {
@@ -176,7 +176,7 @@ export class Chasse extends Partie {
     // Phrase terminée : elle reste un instant à l'écran, juste (pas relue à voix haute, choix du parent).
     clearTimeout(this.minuteurAide);
     $("#phrase").classList.add("finie");
-    setTimeout(() => { $("#phrase").classList.remove("finie"); if (!this.fini) { this.courant = null; this.suivant(); } }, juste ? 1400 : 2100);
+    setTimeout(() => { $("#phrase").classList.remove("finie"); if (!this.fini) { this.courant = null; this.suivant(); } }, juste ? 1400 : 1800);
   }
 
   noterMot(id, juste, f) {

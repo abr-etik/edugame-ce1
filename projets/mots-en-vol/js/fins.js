@@ -116,16 +116,15 @@ export class Fins extends Partie {
     if (b.dataset.t === bon) {
       son.touche(); vibrer(12);
       this.eclater(b, 12);
-      this.terminerTrou(i, true);
+      this.terminerTrou(i, !t.erreur);   // trouvé après une erreur : bien joué, mais pas d'œuf
       return;
     }
-    // Erreur : la bonne fin s'allume puis se pose ; l'indice reste affiché pour comprendre.
+    // Erreur : la bulle fausse tremble et se ternit ; l'enfant cherche lui-même parmi les autres.
+    t.erreur = true;
     son.erreur(); vibrer([40, 40, 40]);
     b.classList.add("faux");
     this.penche();
-    const bonne = [...this.zoneBulles.children].find(x => x.dataset.t === bon);
-    bonne?.classList.add("indice");
-    setTimeout(() => { if (this.fini) return; if (bonne) this.eclater(bonne, 6); this.terminerTrou(i, false); }, 1300);
+    setTimeout(() => { if (!this.fini && this.courant === c && c.actif === i) c.bloque = false; }, 450);
   }
 
   terminerTrou(i, juste) {
@@ -150,14 +149,14 @@ export class Fins extends Partie {
     const suivant = [...c.trous.entries()].find(([, x]) => !x.fini)?.[0];
     if (suivant !== undefined) {
       c.actif = null; this.afficherPhrase(); this.majEtiquette();
-      setTimeout(() => { if (!this.fini && this.courant === c) this.activer(suivant); }, juste ? 450 : 1400);
+      setTimeout(() => { if (!this.fini && this.courant === c) this.activer(suivant); }, juste ? 450 : 700);
       return;
     }
     // Phrase complète : elle reste un instant à l'écran (pas relue à voix haute, choix du parent).
     const garderAide = !juste;
     c.actif = null; this.afficherPhrase(); this.majEtiquette();
     if (!garderAide) this.afficherAide();
-    setTimeout(() => { $("#aide-fin").innerHTML = ""; if (!this.fini) { this.courant = null; this.suivant(); } }, juste ? 1400 : 2100);
+    setTimeout(() => { $("#aide-fin").innerHTML = ""; if (!this.fini) { this.courant = null; this.suivant(); } }, juste ? 1400 : 1800);
   }
 
   noterMot(id, juste, t) {
