@@ -66,6 +66,10 @@ export class Fins extends Partie {
     const nb = 2 + Math.round(this.niveau * 1.4);   // 3 ou 4 bulles
     const choix = memoire.melanger([j.fin, ...j.choix.slice(1, nb)]);
     this.dessinerBulles(choix.map(etiquetteFin), false, 22);
+    // « Rien » : pas de lettres dans la bulle (on les prendrait pour une fin à écrire),
+    // mais une case vide, la même que le trou de la phrase : on la laisse vide.
+    const vide = this.zoneBulles.querySelector('[data-t="rien"] span');
+    if (vide) { vide.innerHTML = '<i class="fin-vide"></i>'; vide.parentElement.setAttribute("aria-label", "rien à ajouter"); }
     c.bloque = false;
     if (debut) setTimeout(() => this.dire(), 250);
     else if (j.famille) this.direFamille();
@@ -156,12 +160,11 @@ export class Fins extends Partie {
       setTimeout(() => { if (!this.fini && this.courant === c) this.activer(suivant); }, juste ? 450 : 1400);
       return;
     }
-    // Phrase complète : elle est relue.
+    // Phrase complète : elle reste un instant à l'écran (pas relue à voix haute, choix du parent).
     const garderAide = !juste;
     c.actif = null; this.afficherPhrase(); this.majEtiquette();
     if (!garderAide) this.afficherAide();
-    setTimeout(() => { if (this.courant === c) son.dire(c.phrase.id); }, 300);
-    setTimeout(() => { $("#aide-fin").innerHTML = ""; if (!this.fini) { this.courant = null; this.suivant(); } }, juste ? 2200 : 3000);
+    setTimeout(() => { $("#aide-fin").innerHTML = ""; if (!this.fini) { this.courant = null; this.suivant(); } }, juste ? 1400 : 2100);
   }
 
   noterMot(id, juste, t) {

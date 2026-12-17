@@ -316,6 +316,7 @@ img { -webkit-user-drag: none; }
 .fin-trou { display: inline-block; width: 1.1em; height: 1em; border: 2.5px dashed #5a56a8; border-radius: 7px; margin-left: 2px; vertical-align: -.1em; }
 .mc.choisi .fin-trou { border-color: #ff9a1f; background: #fff3d6; }
 .fin-ok { color: var(--juste); }
+.fin-vide { display: inline-block; width: 1.3em; height: 1.3em; border: 3px dashed #5a56a8; border-radius: 9px; vertical-align: middle; background: #fff; }
 .mc.cmd { background: #dcecff; box-shadow: 0 0 0 3px #dcecff; }
 .aide-fin:empty { display: none; }
 .aide-fin { margin-top: 6px; }

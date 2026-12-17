@@ -1,6 +1,6 @@
 // Service worker de Mots en vol (généré par tools/generer_sw.py, ne pas modifier à la main).
 // Les caches portent le préfixe « motsenvol- » : on n'efface jamais ceux des autres projets.
-const CACHE = "motsenvol-c7f4ace7db";
+const CACHE = "motsenvol-1625833585";
 const FICHIERS = [
   "./",
   "index.html",
