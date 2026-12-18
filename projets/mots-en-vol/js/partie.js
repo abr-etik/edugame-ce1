@@ -28,7 +28,6 @@ export class Partie {
       this.oeufs = 0; this.reussis = 0; this.combo = 0; this.comboMax = 0; this.oeufsCombo = 0;
       this.aRevoir = []; this.maitrises = []; this.niveau = niveau; this.vus = 0;
     }
-    this.erreursDeSuite = 0;
     this.enPause = false; this.fini = false; this.courant = null; this.affiches = this.oeufs;
     this.zoneBulles = $("#bulles");
     this.compagnon = $("#compagnon-jeu");
@@ -90,8 +89,7 @@ export class Partie {
     if (i >= 0) return this.reprises.splice(i, 1)[0];
     if (this.file.length) return this.file.shift();
     if (this.reprises.length) return this.reprises.shift();
-    const f = memoire.preparerFile(this.tousLesMots, this.listes).filter(m => !m.nouveau);
-    this.file = f.map(m => ({ id: m.id, type: "rappel" }));
+    this.file = this.preparer(this.tousLesMots, { listes: this.listes });
     return this.file.shift();
   }
 
@@ -221,7 +219,7 @@ export class Partie {
     const c = this.courant;
     const ms = performance.now() - c.debut;
     const rapide = ms < 2200 + 1800 * c.mot.etapes.length;
-    const maitrise = this.essai ? false : memoire.noter(c.mot.id, juste, c.type, rapide);
+    const maitrise = this.essai ? false : memoire.noter(c.mot.id, juste, c.type);
     this.niveau = Math.max(0, Math.min(1, this.niveau + (juste ? (rapide ? .04 : .02) : -.07)));
     this.vus++;
     if (this.essai) return maitrise;
@@ -234,7 +232,7 @@ export class Partie {
   reussir() {
     const c = this.courant;
     const maitrise = this.noter(true);
-    this.reussis++; this.erreursDeSuite = 0;
+    this.reussis++;
     this.combo++; this.comboMax = Math.max(this.comboMax, this.combo);
     let gain = 1;
     if (this.combo >= 5 && this.combo % 5 === 0) { gain += 2; this.oeufsCombo += 2; }
@@ -254,22 +252,12 @@ export class Partie {
     const c = this.courant;
     this.noter(false);
     this.combo = 0; this.afficherCombo();
-    this.erreursDeSuite++;
     if (!this.aRevoir.includes(c.mot.id)) this.aRevoir.push(c.mot.id);
     this.reprises.push({ id: c.mot.id, type: "reprise", dans: REPRISE_APRES + (Math.random() < .5 ? 1 : 0) });
-    if (this.erreursDeSuite >= 2) this.facile();
     // On montre le mot juste en entier, et la voix le redit (02 §1.6).
     this.afficherPhrase("corrige");
     setTimeout(() => this.dire(), 150);
     setTimeout(() => { this.courant = null; this.suivant(); }, 2100);
-  }
-
-  // Deux erreurs de suite : on redonne un mot connu, sans le dire (02 §3.4).
-  facile() {
-    this.niveau = Math.max(0, this.niveau - .1);
-    const i = this.file.findIndex(e => memoire.etat(e.id).b >= memoire.BOITE_CONNU);
-    if (i > 0) this.file.unshift(this.file.splice(i, 1)[0]);
-    this.erreursDeSuite = 0;
   }
 
   afficherCombo() {

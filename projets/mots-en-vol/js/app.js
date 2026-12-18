@@ -360,9 +360,10 @@ function espaceParent() {
     ${autres.length ? `<p>Copier la progression d'un autre profil dans celui-ci (mots, œufs, rapaces, carte, listes cochées). Le prénom de ce profil est gardé ; sa progression actuelle est remplacée.</p>
     <div class="ligne"><select id="p-source">${autres.map(p => `<option value="${p.id}">${echapperHTML(p.nom)}</option>`).join("")}</select><button class="btn-p" id="p-copier">Copier</button></div>` : "<p>Pour tester sans toucher à la progression de l'enfant : créez un autre profil depuis l'écran « Qui joue ? ».</p>"}</div>
   <div class="bloc"><h3>Listes de mots</h3>
-    <p>Cochez les listes étudiées en classe. La plus récente cochée est « en cours » : ses mots sont d'abord montrés, puis demandés. Les autres passent en révision. Touchez une liste pour voir ses mots.</p>
+    <p>Cochez les listes étudiées en classe. Touchez une liste pour voir ses mots.</p>
+    <p>Chaque partie travaille d'abord le « chantier » (mots vus, pas encore maîtrisés), en commençant par les moins avancés. Des mots nouveaux n'entrent que quand la partie a fait le tour du chantier : d'abord ceux de la liste la plus récente, puis de la précédente, etc. Un mot sur 4 est un rappel d'un mot maîtrisé (celui qu'on n'a pas vu depuis le plus longtemps).</p>
     <p class="legende"><span class="st-jamais">pas vu</span><span class="st-encours">en cours</span><span class="st-connu">connu</span><span class="st-maitrise">maîtrisé</span></p>
-    <p class="legende-txt">Un mot ne monte que d'un cran par jour, au plus : on retient mieux en revoyant un mot sur plusieurs jours. <b>Connu</b> : réussi de mémoire 2 jours différents. <b>Maîtrisé</b> : réussi 4 jours différents, sans hésiter. Une erreur le fait redescendre de 2 crans, et il revient dès le lendemain.</p>
+    <p class="legende-txt">Un mot ne monte que d'un cran par jour, au plus : on retient mieux en revoyant un mot sur plusieurs jours. <b>Connu</b> : réussi de mémoire 2 jours différents. <b>Maîtrisé</b> : réussi 4 jours différents. Une erreur le fait redescendre de 2 crans.</p>
     <div id="p-listes">${blocListes}</div></div>
   <div class="bloc"><h3>Jeu</h3>
     <p>Automatique : « Mot à mot » ; une partie sur deux, dès que ${SEUIL_CHASSE} mots sont connus, « Chasse aux fautes » ou « Ce qu'on n'entend pas » (en alternance selon le jour).</p>
@@ -380,6 +381,7 @@ function espaceParent() {
     <p>Parties jouées : ${p.n} sur ${PARTIES_PAR_JOUR + p.bonus}.</p>
     <div class="ligne"><button class="btn-p" id="p-bonus">Offrir une partie de plus</button><button class="btn-p" id="p-zero">Remettre à zéro (${PARTIES_PAR_JOUR} parties)</button></div></div>
   <div class="bloc"><h3>Progrès (listes cochées)</h3>
+    <p>En chantier : <b>${memoire.chantier(donnees.mots, profil.listes).length}</b> mots</p>
     <table><tr><td>Maîtrisés</td><td><b>${bil.maitrise}</b></td></tr><tr><td>Connus</td><td><b>${bil.connu}</b></td></tr>
     <tr><td>En cours</td><td><b>${bil.encours}</b></td></tr><tr><td>Pas encore vus</td><td><b>${bil.jamais}</b></td></tr></table>
     <p>Rapaces : ${profil.possedes.length} sur ${RAPACES.length}. Territoires : ${profil.territoires.length} sur ${TERRITOIRES.length}.

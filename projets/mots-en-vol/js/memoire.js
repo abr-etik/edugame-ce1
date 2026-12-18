@@ -1,103 +1,88 @@
-// Mémoire des mots : répétition espacée simple, par boîtes (02-pedagogie-cognitive §2).
-// Boîte 0 = jamais réussi de mémoire. Chaque réussite (une fois par jour au plus)
-// fait monter d'une boîte ; une erreur fait descendre de 2 boîtes, sans retour à zéro.
+// Mémoire des mots : 6 règles simples (décision du parent, déc. 2026).
+// 1. Chaque mot a un stade : pas vu, en cours (cran 0-1), connu (2-3), maîtrisé (4).
+// 2. Bonne réponse de mémoire : +1 cran, une fois par jour au plus (à chaque fois en mode test).
+//    Erreur : -2 crans (sans retomber à « pas vu »).
+// 3. Une partie prend d'abord le chantier (vus, pas maîtrisés), les plus bas d'abord.
+// 4. Puis des mots nouveaux : liste la plus récente, puis la précédente… montrés avec leur modèle.
+// 5. Un mot sur 4 : un maîtrisé, celui qu'on n'a pas vu depuis le plus longtemps.
+// 6. Un mot raté revient un peu plus tard dans la partie (partie.js).
 import { lire, ecrire, jour } from "./stockage.js";
 
-export const INTERVALLES = [0, 1, 2, 4, 7, 14, 30];   // jours d'attente par boîte
 export const BOITE_CONNU = 2;
 export const BOITE_MAITRISE = 4;
-const MAX_NOUVEAUX = 6;   // mots nouveaux de la liste en cours, par partie
-const MAX_ANCIENS = 4;    // mots jamais vus des listes déjà étudiées en classe, par partie
+const RAPPEL_TOUS_LES = 4;
 
 let etats = lire("mots", {});
+for (const e of Object.values(etats)) if (e.b > BOITE_MAITRISE) e.b = BOITE_MAITRISE;   // anciennes boîtes 5-6
 
 export function etat(id) {
-  return etats[id] || (etats[id] = { b: 0, du: 0, vu: 0, ok: 0, err: 0, j: -1, m: false });
+  return etats[id] || (etats[id] = { b: 0, vu: 0, ok: 0, err: 0, j: -1, le: -1, m: false });
 }
 export function sauver() { ecrire("mots", etats); }
 export function tousLesEtats() { return etats; }
 export function remplacerEtats(e) { etats = e || {}; sauver(); }
 
-// Mode test (espace parent) : plus de limite « un cran par jour », plus d'exigence de rapidité.
+// Mode test (espace parent) : un cran à chaque bonne réponse, sans attendre le lendemain.
 let modeTest = false;
 export function activerModeTest(v) { modeTest = !!v; }
 
 export function estVu(id) { return !!etats[id] && etats[id].vu > 0; }
+const maitrise = e => !!e && e.vu > 0 && e.b >= BOITE_MAITRISE;
+const enChantier = e => !!e && e.vu > 0 && e.b < BOITE_MAITRISE;
 
-/**
- * Prépare l'ordre des mots d'une partie.
- * Ordre (04-analyse-mathisse §3) : mots dus aujourd'hui (les plus fragiles d'abord),
- * nouveaux mots de la liste en cours (montrés avec leur réponse), mots jamais vus des
- * listes déjà étudiées, puis les moins solides.
- * listes = { actives: [numéros des listes cochées par le parent], enCours: la plus récente }.
- */
-export function preparerFile(mots, { actives, enCours: listeEnCours }) {
-  const auj = jour();
+/** Mots en chantier (vus, pas encore maîtrisés) parmi les listes cochées. */
+export function chantier(mots, actives) {
+  return mots.filter(m => actives.includes(m.liste) && enChantier(etats[m.id]));
+}
+
+/** Intérêt d'un mot pour la chasse aux fautes : chantier, puis maîtrisé, puis jamais vu. */
+export function interetChasse(id) {
+  const e = etats[id];
+  return enChantier(e) ? 2 : maitrise(e) ? 1 : 0;
+}
+
+/** Ordre des mots d'une partie (règles 3, 4, 5). listes = { actives: [listes cochées] }. */
+export function preparerFile(mots, { actives }) {
   const actifs = mots.filter(m => actives.includes(m.liste));
-  const dus = [], nouveaux = [], anciens = [], autres = [];
-  for (const m of actifs) {
-    const e = etats[m.id];
-    if (!e || e.vu === 0) (m.liste === listeEnCours ? nouveaux : anciens).push(m);
-    else if (e.du <= auj) dus.push(m);
-    else autres.push(m);
-  }
-  const fragilite = m => { const e = etat(m.id); return e.b * 10 - e.err + (m.liste === listeEnCours ? -5 : 0); };
-  dus.sort((a, b) => fragilite(a) - fragilite(b));
-  autres.sort((a, b) => (etat(a.id).du - etat(b.id).du) || (fragilite(a) - fragilite(b)));
-  melanger(anciens);
-  nouveaux.sort((a, b) => a.niveau - b.niveau);
+  const chantierM = melanger(actifs.filter(m => enChantier(etats[m.id]))).sort((a, b) => etats[a.id].b - etats[b.id].b);
+  const nouveaux = [...new Set(actifs.map(m => m.liste))].sort((a, b) => b - a)
+    .flatMap(n => actifs.filter(m => m.liste === n && !etats[m.id]?.vu).sort((a, b) => a.niveau - b.niveau))
+    .map(m => ({ ...m, nouveau: true }));
+  const rappels = melanger(actifs.filter(m => maitrise(etats[m.id]))).sort((a, b) => (etats[a.id].le ?? -1) - (etats[b.id].le ?? -1));
 
-  // Échauffement : 2 mots déjà connus en premier, s'il y en a.
-  const connus = [...dus, ...autres].filter(m => etat(m.id).b >= BOITE_CONNU);
-  const file = connus.slice(0, 2);
-  const deja = new Set(file.map(m => m.id));
-  const reste = [...dus, ...autres].filter(m => !deja.has(m.id));
-
-  // Mélange : à peu près 1 nouveau pour 3 connus.
-  const nv = nouveaux.slice(0, MAX_NOUVEAUX).map(m => ({ ...m, nouveau: true }));
-  const an = anciens.slice(0, MAX_ANCIENS);
-  let i = 0;
-  while (nv.length || an.length || i < reste.length) {
-    for (let k = 0; k < 2 && i < reste.length; k++) file.push(reste[i++]);
-    if (nv.length) file.push(nv.shift());
-    if (an.length) file.push(an.shift());
-    if (!nv.length && !an.length) while (i < reste.length) file.push(reste[i++]);
+  // Échauffement : 1 ou 2 mots connus d'abord.
+  const echauffement = [...chantierM.filter(m => etats[m.id].b >= BOITE_CONNU), ...rappels].slice(0, 2);
+  const pris = new Set(echauffement.map(m => m.id));
+  const file = [...echauffement];
+  const autres = rappels.filter(m => !pris.has(m.id));
+  for (const m of [...chantierM, ...nouveaux]) {
+    if (pris.has(m.id)) continue;
+    file.push(m);
+    if (file.length % RAPPEL_TOUS_LES === RAPPEL_TOUS_LES - 1 && autres.length) file.push(autres.shift());
   }
-  return file;
+  return [...file, ...autres];   // tout est vu : le reste de la partie révise les maîtrisés
 }
 
 /**
- * Enregistre une réponse.
- * type : "copie" (mot nouveau recopié avec son modèle), "rappel" (de mémoire),
- *        "reprise" (retour du mot dans la même partie après une erreur).
+ * Enregistre une réponse (règle 2). type : "copie" (mot nouveau, recopié avec son modèle),
+ * "rappel" (de mémoire), "reprise" (retour dans la partie après une erreur).
  * Renvoie true si le mot vient de passer « maîtrisé ».
  */
-export function noter(id, juste, type, rapide) {
-  const auj = jour();
-  const e = etat(id);
-  e.vu++;
-  if (type === "copie") { e.du = auj; return false; }
-  if (type === "reprise" && !juste) { e.err++; sauver(); return false; }   // déjà pénalisé aujourd'hui
-  const avant = e.b;
+export function noter(id, juste, type) {
+  const auj = jour(), e = etat(id);
+  e.vu++; e.le = auj;
+  if (type === "copie") { sauver(); return false; }
   if (juste) {
     e.ok++;
-    if (type === "rappel" && (e.j !== auj || modeTest)) {
-      // Juste et rapide : on monte. Juste mais lent : on monte seulement tant que le mot
-      // n'est pas encore « connu » (une réponse lente signale un mot fragile, 02 §2.2).
-      if (rapide || modeTest || e.b < BOITE_CONNU) e.b = Math.min(INTERVALLES.length - 1, e.b + 1);
-      e.j = auj;
-    }
-    e.du = auj + INTERVALLES[e.b];
+    if (type === "rappel" && (e.j !== auj || modeTest)) { e.b = Math.min(BOITE_MAITRISE, e.b + 1); e.j = auj; }
   } else {
     e.err++;
-    e.b = Math.max(avant > 0 ? 1 : 0, e.b - 2);
-    e.du = auj + 1;   // revu dès demain
-    e.j = auj;
+    if (type !== "reprise") { e.b = Math.max(e.b > 0 ? 1 : 0, e.b - 2); e.j = auj; }   // une reprise ratée : déjà pénalisé
   }
-  const maitrise = e.b >= BOITE_MAITRISE && !e.m;
-  if (maitrise) e.m = true;
+  const nouveauMaitrise = e.b >= BOITE_MAITRISE && !e.m;
+  if (nouveauMaitrise) e.m = true;
   sauver();
-  return maitrise;
+  return nouveauMaitrise;
 }
 
 /** Stade d'acquisition d'un mot : "jamais", "encours", "connu" ou "maitrise". */

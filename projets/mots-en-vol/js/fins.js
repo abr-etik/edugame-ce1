@@ -161,7 +161,7 @@ export class Fins extends Partie {
 
   noterMot(id, juste, t) {
     const ms = performance.now() - this.courant.debut;
-    const maitrise = this.essai ? false : memoire.noter(id, juste, "rappel", ms < 9000);
+    const maitrise = this.essai ? false : memoire.noter(id, juste, "rappel");
     this.majNiveau(juste, ms);
     this.journal(this.courant.phrase.jetons[this.courant.actif ?? 0], juste, t, id, ms);
     return maitrise;

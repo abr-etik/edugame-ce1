@@ -28,11 +28,9 @@ export class Chasse extends Partie {
     this.listesActives = listes.actives;
     const pieges = p => p.jetons.map((j, i) => i).filter(i => p.jetons[i].mot && listes.actives.includes(this.parId.get(p.jetons[i].mot)?.liste));
     const jouables = phrases.filter(p => p.liste <= listes.enCours && pieges(p).length);
-    // D'abord les phrases qui contiennent des mots déjà vus (et dus), puis les autres, au hasard.
-    const poids = p => pieges(p).reduce((s, i) => {
-      const id = p.jetons[i].mot, e = memoire.tousLesEtats()[id];
-      return s + (e?.vu ? 2 + (e.du <= 0 || e.err > 0 ? 1 : 0) : 0);
-    }, 0) + Math.random() * 3;
+    // D'abord les phrases qui contiennent des mots du chantier (surtout ceux qui ont eu des erreurs récentes),
+    // puis celles avec des mots maîtrisés (rappel) ; les mots jamais vus ne comptent pas.
+    const poids = p => pieges(p).reduce((s, i) => s + memoire.interetChasse(p.jetons[i].mot), 0) + Math.random() * 2;
     return memoire.melanger(jouables).sort((a, b) => poids(b) - poids(a)).map(p => ({ id: p.id, type: "rappel" }));
   }
 
@@ -51,9 +49,9 @@ export class Chasse extends Partie {
       const m = this.parId.get(phrase.jetons[i].mot);
       return m && this.listesActives.includes(m.liste);
     });
-    // Mots déjà vus en priorité ; 2 fautes quand l'enfant est à l'aise et que la phrase s'y prête.
+    // Fautes sur les mots du chantier en priorité, puis les maîtrisés ; 2 fautes quand l'enfant est à l'aise.
     const vus = actifs.filter(i => memoire.estVu(phrase.jetons[i].mot));
-    const pool = memoire.melanger(vus.length ? vus : actifs);
+    const pool = memoire.melanger(vus.length ? vus : actifs).sort((a, b) => memoire.interetChasse(phrase.jetons[b].mot) - memoire.interetChasse(phrase.jetons[a].mot));
     const nb = this.niveau >= .45 && actifs.length >= 3 && pool.length >= 2 ? 2 : 1;
     const fautes = new Map(pool.slice(0, nb).map(i => {
       const fs = phrase.jetons[i].fautes;
@@ -182,7 +180,7 @@ export class Chasse extends Partie {
   noterMot(id, juste, f) {
     const ms = performance.now() - this.courant.debut;
     const rapide = ms < 12000;
-    const maitrise = this.essai ? false : memoire.noter(id, juste, "rappel", rapide);
+    const maitrise = this.essai ? false : memoire.noter(id, juste, "rappel");
     this.niveau = Math.max(0, Math.min(1, this.niveau + (juste ? (rapide ? .04 : .02) : -.07)));
     this.vus++;
     if (this.essai) return maitrise;

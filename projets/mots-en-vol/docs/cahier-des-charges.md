@@ -25,10 +25,16 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 - Pièges : `05-fautes-plausibles.md` §5 (même son, régularités respectées, une seule difficulté). Majuscule fautive seulement pour *novembre* et *français* (02 §7.3).
 - 8 touches au plus (≈ 2 cm de large sur un écran de 360 px). Nombre de pièges : 2 à 5 selon le niveau.
 - Vérification quand toutes les cases sont remplies, ou dès que le mot est juste. Pas de correction lettre par lettre (02 §7.2).
-- Erreur (tous les jeux, décision du parent) : la bulle fausse tremble et se ternit, avec le petit bruit ; la bonne n'est pas montrée, l'enfant la cherche parmi les bulles restantes. Trouvée, elle éclate comme d'habitude, mais sans œuf ni combo, et la réponse compte comme une erreur pour la mémoire du mot. En « Mot à mot », le mot fini est ensuite montré en entier et redit. Le mot revient 3-4 bulles plus tard, puis le lendemain.
-- Niveau (0 à 1) : vitesse de montée de 28 s à 15 s, nombre de pièges. +0,03 réponse rapide, +0,015 juste, −0,05 faux, −0,1 bulle échappée. Deux erreurs de suite : un mot connu est redonné.
-- Répétition espacée par boîtes (1, 2, 4, 7, 14, 30 jours) ; erreur = −2 boîtes, jamais retour à zéro ; « maîtrisé » à partir de la boîte 4 (au moins 4 jours de réussite).
-- Ordre : 2 mots connus pour s'échauffer, mots dus, nouveaux de la liste en cours (6 au plus, montrés d'abord), mots jamais vus des listes déjà apprises (4 au plus).
+- Erreur (tous les jeux, décision du parent) : la bulle fausse tremble et se ternit, avec le petit bruit ; la bonne n'est pas montrée, l'enfant la cherche parmi les bulles restantes. Trouvée, elle éclate comme d'habitude, mais sans œuf ni combo, et la réponse compte comme une erreur pour la mémoire du mot. En « Mot à mot », le mot fini est ensuite montré en entier et redit. Le mot revient 3-4 mots plus tard dans la partie.
+- Niveau (0 à 1) : vitesse de montée de 28 s à 15 s, nombre de pièges. +0,03 réponse rapide, +0,015 juste, −0,05 faux, −0,1 bulle échappée. (Il règle la difficulté du jeu, pas le choix des mots.)
+- Choix des mots : 6 règles (décision du parent, déc. 2026, pour rester simple) :
+  1. Chaque mot a un stade : pas vu, en cours, connu, maîtrisé.
+  2. Bonne réponse de mémoire : +1 cran, une fois par jour au plus (connu après 2 jours réussis, maîtrisé après 4) ; à chaque bonne réponse en mode test. Erreur : −2 crans.
+  3. Une partie prend d'abord le chantier (vus, pas maîtrisés), les moins avancés d'abord, après 1-2 mots connus pour s'échauffer.
+  4. Quand la partie a fait le tour du chantier : des mots nouveaux, liste la plus récente puis la précédente, etc., montrés avec leur modèle. Pas de plafond : le chantier reste à peu près à la taille d'une partie.
+  5. Un mot sur 4 : un mot maîtrisé, celui qu'on n'a pas vu depuis le plus longtemps.
+  6. Un mot raté revient 3-4 mots plus tard dans la partie.
+- Chasse aux fautes : phrases et fautes choisies d'abord sur les mots du chantier, puis sur les maîtrisés.
 
 ## Récompenses
 
@@ -112,7 +118,7 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 
 - Espace parent : la barrière est un clavier numérique (taper le résultat de la multiplication), et un bouton « Retour à l'accueil » est placé en bas de page, sous « Tout effacer ».
 - Accueil : « N mots à revoir » est retiré (l'enfant ne peut rien en faire, le jeu ramène ces mots tout seul).
-- Stades expliqués dans l'espace parent : un cran par jour au plus ; connu = réussi 2 jours différents ; maîtrisé = 4 jours, sans hésiter.
+- Stades expliqués dans l'espace parent : un cran par jour au plus ; connu = réussi 2 jours différents ; maîtrisé = 4 jours.
 - Mode test (espace parent) : sans la limite d'un cran par jour ni l'exigence de rapidité, connu dès 2 bonnes réponses, maîtrisé dès 4. « mode test » s'affiche sur l'accueil tant qu'il est actif.
 - Nouvelles planches : épervier, faucon pèlerin, buse variable, milan royal, busard cendré, puis milan noir, bondrée, autour, hobereau, busard des roseaux, hibou des marais, balbuzard, grand-duc, Tengmalm, aigle royal, percnoptère, émerillon, pygargue. Les 23 rapaces ont leur planche de Gould.
 - Hibou moyen-duc remplacé par le hibou petit-duc (même territoire, même rareté) : pas de planche de Gould du moyen-duc sur Wikimedia.
