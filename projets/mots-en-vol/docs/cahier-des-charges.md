@@ -148,3 +148,8 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 - neige : pièges nège, naige, neig.
 - Pièges tirés au hasard : le 1er piège de la syllabe (le plus typique) est toujours proposé, les autres sont tirés au hasard parmi les pièges prévus (avant : toujours les premiers de la liste).
 
+
+## Couvoir et territoires (décembre 2026)
+
+- Couvoir : en haut, « Mes rapaces » (N / 23). Le compagnon en grande carte dorée « ⭐ Mon compagnon », puis les autres rapaces éclos, cadre vert, « ✔ éclos ». Ensuite, une section par territoire avec les rapaces qui restent à faire éclore (images un peu ternies, prix en œufs) ; « Tous éclos ✔ » quand il n'en reste plus.
+- Territoires : dès qu'il y a assez de plumes, le territoire suivant s'ouvre tout seul (les plumes sont dépensées). Annonce plein écran « Nouveau territoire : … ! » avec ses rapaces, « Voir ses rapaces » (couvoir, à la section du territoire) ou « Plus tard ». L'annonce vient en fin de partie, après les œufs, sinon à l'accueil.

@@ -68,6 +68,7 @@ function montrer(id) {
 
 function accueil() {
   montrer("accueil");
+  if (aAnnoncer.length) setTimeout(() => { if ($("#accueil").classList.contains("actif")) annoncerTerritoires(); }, 400);
   $("#btn-son").innerHTML = iconeSon(son.sonActif());
   $("#btn-parent").innerHTML = ICONE_ENGRENAGE;
   $("#acc-oeufs").innerHTML = compteur(oeufSVG("a"), profil.oeufs);
@@ -160,6 +161,7 @@ function fin(r) {
   const plumes = Math.floor(r.reussis / 5) + 3 * r.maitrises.length;
   const avant = profil.oeufs;
   profil.oeufs += r.oeufs; profil.plumes += plumes;
+  aAnnoncer.push(...debloquerTerritoires());
   sauverProfil();
   montrer("fin");
   const cible = cibleCourante();
@@ -183,6 +185,9 @@ function fin(r) {
     if (plein) son.fanfare();
   };
   if (!neufs) etatDuNid();
+  // Nouveau territoire : annoncé une fois les œufs posés dans le nid (ou plus tard, à l'accueil).
+  if (aAnnoncer.length) setTimeout(() => { if ($("#fin").classList.contains("actif")) annoncerTerritoires(); },
+    700 + neufs * Math.max(90, Math.min(220, 2400 / Math.max(1, neufs))) + 1200);
   $("#puces").innerHTML = [
     `<span class="puce">✅ ${r.reussis} mot${r.reussis > 1 ? "s" : ""}</span>`,
     `<span class="puce oeufs">${oeufSVG("p1")} +${r.oeufs}</span>`,
@@ -208,11 +213,12 @@ function fin(r) {
 let selection = null;
 const cache = x => !ouvert(x.t) && !possede(x.id);   // territoire pas encore découvert : rapace masqué
 
-function couvoir(id, ouvrir = true) {
+function couvoir(id, ouvrir = true, terr = null) {
   montrer("couvoir");
   dessinerCouvoir();
-  const f = $(`#grille [data-id="${id || profil.compagnon}"]`);
-  if (f) f.scrollIntoView({ block: "center" });
+  if (terr) $(`#grille [data-sec="${terr}"]`)?.scrollIntoView({ block: "start" });
+  else if (id) $(`#grille [data-id="${id}"]`)?.scrollIntoView({ block: "center" });
+  else $("#grille").scrollTop = 0;
   if (id && ouvrir) ouvrirFiche(id);
 }
 
@@ -222,20 +228,31 @@ function vignetteHTML(r, ombre) {
 
 function dessinerCouvoir() {
   $("#couv-oeufs").innerHTML = compteur(oeufSVG("k"), profil.oeufs);
-  // Une seule page qui défile, une section par territoire.
+  // En haut, « Mes rapaces » : le compagnon en grand, puis les autres rapaces éclos.
+  // Ensuite, une section par territoire avec les rapaces qui restent à faire éclore.
   const g = $("#grille"), haut = g.scrollTop;
-  g.innerHTML = TERRITOIRES.map(t => {
-    const fiches = RAPACES.filter(x => x.t === t.id).map(x => {
+  const comp = parId[profil.compagnon];
+  const miens = RAPACES.filter(x => possede(x.id) && x.id !== comp.id);
+  const voliere = `<h3 class="section-terr section-miens">🪺 Mes rapaces <small>${profil.possedes.length} / ${RAPACES.length}</small></h3>
+    <button class="fiche-compagnon" data-id="${comp.id}"><span class="vignette"><img src="${vignette(comp)}" alt=""></span>
+      <span class="txt"><span class="titre-comp">⭐ Mon compagnon</span><b>${comp.nom}</b><small>il joue avec toi</small></span></button>
+    ${miens.length ? `<div class="grille-terr">${miens.map(x => `<button class="fiche a-moi" data-id="${x.id}">
+      <span class="gemme" style="background:${RARETES[x.r].couleur}"></span><span class="vignette">${vignetteHTML(x)}</span>
+      <span class="nom">${x.nom}</span><span class="prix">✔ éclos</span></button>`).join("")}</div>`
+      : `<p class="couv-vide">Fais éclore un œuf pour agrandir ta famille de rapaces !</p>`}`;
+  g.innerHTML = voliere + TERRITOIRES.map(t => {
+    const restants = RAPACES.filter(x => x.t === t.id && !possede(x.id));
+    const fiches = restants.map(x => {
       const c = cache(x);
-      const badge = x.id === profil.compagnon ? "Compagnon" : possede(x.id) ? "À toi" : x.id === profil.cible ? "Je le couve" : "";
-      return `<button class="fiche ${x.id === profil.compagnon ? "choisie" : ""} ${x.img || c ? "" : "bientot"} ${c ? "masquee" : ""}" data-id="${x.id}">
-        ${c ? "" : `<span class="gemme" style="background:${RARETES[x.r].couleur}"></span>`}${badge ? `<span class="badge ${x.id === profil.cible && !possede(x.id) ? "couve" : ""}">${badge}</span>` : ""}
+      const badge = x.id === profil.cible ? "Je le couve" : "";
+      return `<button class="fiche a-eclore ${x.img || c ? "" : "bientot"} ${c ? "masquee" : ""}" data-id="${x.id}">
+        ${c ? "" : `<span class="gemme" style="background:${RARETES[x.r].couleur}"></span>`}${badge ? `<span class="badge couve">${badge}</span>` : ""}
         <span class="vignette">${vignetteHTML(x, c)}</span><span class="nom">${c ? "?" : x.nom}</span>
-        <span class="prix">${c ? "🔒" : possede(x.id) ? "✔" : x.img ? oeufSVG("f" + x.id) + (x.id === profil.cible ? `${Math.min(profil.oeufs, prix(x))}/${prix(x)}` : prix(x)) : "bientôt"}</span></button>`;
+        <span class="prix">${c ? "🔒" : x.img ? oeufSVG("f" + x.id) + (x.id === profil.cible ? `${Math.min(profil.oeufs, prix(x))}/${prix(x)}` : prix(x)) : "bientôt"}</span></button>`;
     }).join("");
     const ferme = !ouvert(t.id);
-    return `<h3 class="section-terr ${ferme ? "ferme" : ""}" ${ferme ? `data-t="${t.id}"` : ""}><span>${ferme ? "🔒" : t.ico}</span> ${t.nom}${ferme ? ` <small>${t.prix} ${plumeSVG()}</small>` : ""}</h3>
-      <div class="grille-terr">${fiches}</div>`;
+    return `<h3 class="section-terr ${ferme ? "ferme" : ""}" data-sec="${t.id}" ${ferme ? `data-t="${t.id}"` : ""}><span>${ferme ? "🔒" : t.ico}</span> ${t.nom}${ferme ? ` <small>${t.prix} ${plumeSVG()}</small>` : ""}</h3>
+      ${restants.length ? `<div class="grille-terr">${fiches}</div>` : `<p class="couv-vide">Tous éclos ✔</p>`}`;
   }).join("");
   g.scrollTop = haut;
 }
@@ -301,6 +318,31 @@ let terrChoisi = null;
 
 const prochainTerritoire = () => TERRITOIRES.filter(t => !ouvert(t.id)).sort((a, b) => a.prix - b.prix)[0];
 
+// Assez de plumes : le territoire suivant s'ouvre tout seul (les plumes sont dépensées).
+let aAnnoncer = [];
+function debloquerTerritoires() {
+  const neufs = [];
+  for (let t = prochainTerritoire(); t && profil.plumes >= t.prix; t = prochainTerritoire()) {
+    profil.plumes -= t.prix; profil.territoires.push(t.id); neufs.push(t);
+  }
+  if (neufs.length) sauverProfil();
+  return neufs;
+}
+function annoncerTerritoires() {
+  const t = aAnnoncer.shift();
+  if (!t) return;
+  const v = $("#eclosion"), especes = RAPACES.filter(r => r.t === t.id);
+  v.innerHTML = `<div class="annonce-ico">${t.ico}</div><h2>Nouveau territoire :<br>${t.nom} !</h2>
+    <p style="text-align:center">${especes.length} rapaces vivent ici. À toi de les faire éclore !</p>
+    <div class="especes">${especes.map(r => vignetteHTML(r)).join("")}</div>
+    <button class="gros vert" id="btn-voir-terr">Voir ses rapaces<small>au couvoir</small></button>
+    <button class="moyen discret" id="btn-plus-tard">Plus tard</button>`;
+  v.classList.add("actif");
+  son.fanfare();
+  $("#btn-voir-terr").onclick = () => { aAnnoncer = []; v.classList.remove("actif"); couvoir(null, false, t.id); };
+  $("#btn-plus-tard").onclick = () => { v.classList.remove("actif"); annoncerTerritoires(); };
+}
+
 function territoires(id) {
   montrer("territoires");
   terrChoisi = id || prochainTerritoire()?.id || "jardins";
@@ -330,12 +372,12 @@ function dessinerTerritoires() {
   else {
     const ok = profil.plumes >= t.prix;
     bas = `<div class="ligne-prix"><div class="barre"><i class="bleue" style="width:${Math.min(100, profil.plumes / t.prix * 100)}%"></i></div>${plumeSVG()} ${Math.min(profil.plumes, t.prix)} / ${t.prix}</div>
-      <button class="gros ${ok ? "vert" : "bleue"}" id="btn-terr" ${ok ? "" : "disabled"}>${ok ? "Découvrir !" : "Gagne des plumes"}<small>${ok ? `${t.prix} plumes` : "1 plume tous les 5 mots justes"}</small></button>`;
+      <button class="gros ${ok ? "vert" : "bleue"}" id="btn-terr" ${ok ? "" : "disabled"}>${ok ? "Découvrir !" : "Gagne des plumes"}<small>${ok ? `${t.prix} plumes` : `il s'ouvre tout seul à ${t.prix} plumes`}</small></button>`;
   }
   $("#terr-fiche").innerHTML = `<h3>${o ? t.ico : "🔒"} ${t.nom}</h3><p>${especes.map(r => r.nom).join(", ")}</p>
     <div class="especes">${especes.map(r => vignetteHTML(r, !o)).join("")}</div>${bas}`;
   $("#btn-terr").onclick = () => {
-    if (o) return couvoir(especes.find(r => r.img)?.id || especes[0].id, false);
+    if (o) return couvoir(null, false, t.id);
     profil.plumes -= t.prix; profil.territoires.push(t.id); sauverProfil();
     son.fanfare();
     dessinerTerritoires();
@@ -510,6 +552,7 @@ async function demarrer() {
   memoire.definirSeance(seance().debut);
   donnees = await (await fetch("data/mots.json")).json();
   if (!parId[profil.compagnon]?.img) profil.compagnon = OFFERT;
+  aAnnoncer.push(...debloquerTerritoires());   // plumes gagnées avant cette version
   $("#btn-jouer").onclick = jouer;
   $("#grille-profils").onclick = e => {
     const c = e.target.closest("[data-p]"); if (c) return choisirProfil(c.dataset.p);
