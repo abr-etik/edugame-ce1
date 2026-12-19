@@ -601,7 +601,11 @@ async function demarrer() {
   });
   document.addEventListener("pointerdown", () => son.deverrouiller(), { once: true });
   if (joueurChoisi()) { sauverProfil(); accueil(); } else ecranProfils();
-  if ("serviceWorker" in navigator && location.protocol !== "file:") navigator.serviceWorker.register("sw.js");
+  if ("serviceWorker" in navigator && location.protocol !== "file:") {
+    navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).catch(() => {});
+    // Planches et voix : téléchargées en arrière-plan pour jouer hors ligne.
+    navigator.serviceWorker.ready.then(r => r.active?.postMessage("medias"));
+  }
 }
 
 demarrer();
