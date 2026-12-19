@@ -1,6 +1,6 @@
 // Mémoire des mots : 6 règles simples (décision du parent, déc. 2026).
 // 1. Chaque mot a un stade : pas vu, en cours (cran 0-1), connu (2-3), maîtrisé (4).
-// 2. Bonne réponse de mémoire : +1 cran, une fois par jour au plus (à chaque fois en mode test).
+// 2. Bonne réponse de mémoire : +1 cran, une fois par séance au plus (à chaque fois en mode test).
 //    Erreur : -2 crans (sans retomber à « pas vu »).
 // 3. Une partie prend d'abord le chantier (vus, pas maîtrisés), les plus bas d'abord.
 // 4. Puis des mots nouveaux : liste la plus récente, puis la précédente… montrés avec leur modèle.
@@ -24,6 +24,9 @@ export function remplacerEtats(e) { etats = e || {}; sauver(); }
 
 // Mode test (espace parent) : un cran à chaque bonne réponse, sans attendre le lendemain.
 let modeTest = false;
+// Séance en cours (heure de sa 1re partie) : un mot monte d'un cran par séance au plus.
+let seance = null;
+export function definirSeance(id) { seance = id; }
 export function activerModeTest(v) { modeTest = !!v; }
 
 export function estVu(id) { return !!etats[id] && etats[id].vu > 0; }
@@ -78,15 +81,15 @@ export function preparerFile(mots, { actives }) {
  * Renvoie true si le mot vient de passer « maîtrisé ».
  */
 export function noter(id, juste, type) {
-  const auj = jour(), e = etat(id);
+  const auj = jour(), e = etat(id), s = seance ?? auj;
   e.vu++; e.le = auj;
   if (type === "copie") { sauver(); return false; }
   if (juste) {
     e.ok++;
-    if (type === "rappel" && (e.j !== auj || modeTest)) { e.b = Math.min(BOITE_MAITRISE, e.b + 1); e.j = auj; }
+    if (type === "rappel" && (e.j !== s || modeTest)) { e.b = Math.min(BOITE_MAITRISE, e.b + 1); e.j = s; }
   } else {
     e.err++;
-    if (type !== "reprise") { e.b = Math.max(e.b > 0 ? 1 : 0, e.b - 2); e.j = auj; }   // une reprise ratée : déjà pénalisé
+    if (type !== "reprise") { e.b = Math.max(e.b > 0 ? 1 : 0, e.b - 2); e.j = s; }   // une reprise ratée : déjà pénalisé
   }
   const nouveauMaitrise = e.b >= BOITE_MAITRISE && !e.m;
   if (nouveauMaitrise) e.m = true;

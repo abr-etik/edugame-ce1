@@ -29,7 +29,7 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 - Niveau (0 à 1) : vitesse de montée de 28 s à 15 s, nombre de pièges. +0,03 réponse rapide, +0,015 juste, −0,05 faux, −0,1 bulle échappée. (Il règle la difficulté du jeu, pas le choix des mots.)
 - Choix des mots : 6 règles (décision du parent, déc. 2026, pour rester simple) :
   1. Chaque mot a un stade : pas vu, en cours, connu, maîtrisé.
-  2. Bonne réponse de mémoire : +1 cran, une fois par jour au plus (connu après 2 jours réussis, maîtrisé après 4) ; à chaque bonne réponse en mode test. Erreur : −2 crans.
+  2. Bonne réponse de mémoire : +1 cran, une fois par séance au plus (connu après 2 séances réussies, maîtrisé après 4) ; à chaque bonne réponse en mode test. Erreur : −2 crans.
   3. Une partie prend d'abord le chantier (vus, pas maîtrisés), les moins avancés d'abord, après 1-2 mots connus pour s'échauffer.
   4. Quand la partie a fait le tour du chantier : des mots nouveaux, liste la plus récente puis la précédente, etc., montrés avec leur modèle. Pas de plafond : le chantier reste à peu près à la taille d'une partie.
   5. Un mot sur 4 : un mot maîtrisé, celui qu'on n'a pas vu depuis le plus longtemps.
@@ -106,7 +106,7 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 - Indice toujours visible : accord, « Qui commande ? » avec les mots qui commandent en bleu ; lettre muette, « Sa famille : gourmande », écrit seulement (dit à voix haute juste après la phrase, il la rendait confuse), sans lettre mise en couleur (l'enfant raisonne, il ne recopie pas).
 - Erreur : comme dans les autres jeux, l'enfant cherche lui-même la bonne fin parmi les bulles restantes (pas d'œuf) ; l'indice reste affiché. Phrase complète : elle reste un instant affichée, sans être relue.
 - Seules les lettres muettes d'un mot des listes comptent pour la mémoire de ce mot. Œufs, nid, horloge : comme les autres jeux.
-- Ouverture automatique : une partie sur deux, en alternance avec la chasse aux fautes selon le jour.
+- Ouverture automatique : une partie sur deux, en alternance avec la chasse aux fautes (une séance l'un, une séance l'autre).
 
 ## Prochaines étapes
 
@@ -118,8 +118,8 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 
 - Espace parent : la barrière est un clavier numérique (taper le résultat de la multiplication), et un bouton « Retour à l'accueil » est placé en bas de page, sous « Tout effacer ».
 - Accueil : « N mots à revoir » est retiré (l'enfant ne peut rien en faire, le jeu ramène ces mots tout seul).
-- Stades expliqués dans l'espace parent : un cran par jour au plus ; connu = réussi 2 jours différents ; maîtrisé = 4 jours.
-- Mode test (espace parent) : sans la limite d'un cran par jour ni l'exigence de rapidité, connu dès 2 bonnes réponses, maîtrisé dès 4. « mode test » s'affiche sur l'accueil tant qu'il est actif.
+- Stades expliqués dans l'espace parent : un cran par séance au plus ; connu = réussi lors de 2 séances différentes ; maîtrisé = 4 séances.
+- Mode test (espace parent) : sans la limite d'un cran par séance ni l'exigence de rapidité, connu dès 2 bonnes réponses, maîtrisé dès 4. « mode test » s'affiche sur l'accueil tant qu'il est actif.
 - Nouvelles planches : épervier, faucon pèlerin, buse variable, milan royal, busard cendré, puis milan noir, bondrée, autour, hobereau, busard des roseaux, hibou des marais, balbuzard, grand-duc, Tengmalm, aigle royal, percnoptère, émerillon, pygargue. Les 23 rapaces ont leur planche de Gould.
 - Hibou moyen-duc remplacé par le hibou petit-duc (même territoire, même rareté) : pas de planche de Gould du moyen-duc sur Wikimedia.
 
@@ -133,3 +133,18 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 
 - Tuile « Réviser » sur l'accueil. La page montre les 6 mots du chantier les moins avancés (puis ceux qui ont eu le plus d'erreurs), en cursive, la partie à apprendre en bleu, avec 4 points de progression jusqu'à « maîtrisé ».
 - Toucher un mot le fait dire par la voix. Consigne : l'écrire sur une feuille, sans regarder. Rien n'est compté : c'est une aide, pas un jeu.
+- Les mots s'affichent avec leur majuscule, comme dans le jeu (« Je vais marcher », « Souvent »).
+
+## Séances (décembre 2026)
+
+- 2 parties par séance (au lieu de 2 par jour). À la fin de la 2e partie, le bouton dit « Reviens dans 5 h » et le compte à rebours démarre : l'enfant ne peut pas enchaîner, et il a envie de revenir. L'accueil affiche ensuite « Reviens dans 3 h » (ou « dans 40 min ») ; le bouton se réactive tout seul. Une séance laissée après 1 partie se ferme 5 h après son début.
+- Progression : chaque séance compte à part. Un mot peut monter d'un cran par séance (avant : par jour). Deux séances le même jour, à 5 h d'écart, comptent donc comme deux révisions.
+- Espace parent : « Offrir une partie de plus » et « Nouvelle séance maintenant ».
+
+## Découpage et pièges (décembre 2026)
+
+- Coupures revues : on coupe à l'oral (maî|tresse, infir|mière, va|cances, é|lève). Une syllabe muette finale (« -tresse », « -ge ») reste collée à la précédente : les mots d'une syllabe à l'oral (classe, terre, livre, arbre…) se tapent d'un bloc. Pas de coupure entre i et la voyelle suivante (fière, ciel).
+- Liaisons : la première partie du mot propose toujours, en premier, la liaison écrite fautive (« je vais a… » → sa, za ; « un a… » → na ; « il est » → lest).
+- neige : pièges nège, naige, neig.
+- Pièges tirés au hasard : le 1er piège de la syllabe (le plus typique) est toujours proposé, les autres sont tirés au hasard parmi les pièges prévus (avant : toujours les premiers de la liste).
+

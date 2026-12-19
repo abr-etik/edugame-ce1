@@ -144,7 +144,10 @@ export class Partie {
   poserBulles() {
     const c = this.courant, e = c.mot.etapes[c.etape];
     const nb = Math.min(e.leurres.length, 1 + Math.round(this.niveau * 2.4));
-    const choix = memoire.melanger([e.t, ...e.leurres.slice(0, Math.max(1, nb))]);
+    // Le 1er piège (le plus typique : liaison, majuscule…) est toujours là ; les autres sont tirés au hasard.
+    const [premier, ...autres] = e.leurres;
+    const pieges = premier === undefined ? [] : [premier, ...memoire.melanger(autres.slice())].slice(0, Math.max(1, nb));
+    const choix = memoire.melanger([e.t, ...pieges]);
     // Dernière partie du mot : un point dans chaque bulle, pour que l'enfant sache que le mot s'arrête là
     // (sinon « ren » et « rents » pourraient être justes tous les deux).
     this.dessinerBulles(choix, c.etape === c.mot.etapes.length - 1);

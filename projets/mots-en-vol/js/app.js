@@ -10,14 +10,15 @@ import { RAPACES, TERRITOIRES, RARETES, OFFERT, parId, prix, planche, vignette, 
 import { oeufSVG, plumeSVG, nidSVG, silhouette, iconeSon, ICONE_ENGRENAGE } from "./graphismes.js";
 
 const $ = s => document.querySelector(s);
-const PARTIES_PAR_JOUR = 2;
+const PARTIES_PAR_SEANCE = 2;
+const DUREE_SEANCE = 5 * 3600 * 1000;   // 2 parties toutes les 5 heures
 const LISTE_PAR_DEFAUT = 13;   // listes 1 à 12 apprises, la 13 en cours (décembre 2026)
 
 let donnees = null, partie = null;
 let profil = lire("profil", null) || {};
 profil = {
   liste: LISTE_PAR_DEFAUT, niveau: .2, oeufs: 0, plumes: 0, possedes: [OFFERT], compagnon: OFFERT,
-  cible: null, territoires: ["jardins"], prenom: "", jours: {}, mode: "auto", ...profil,
+  cible: null, territoires: ["jardins"], prenom: "", mode: "auto", nbSeances: 0, ...profil,
 };
 // Listes hebdomadaires cochées par le parent ; la plus récente est « en cours » (ses mots sont présentés).
 if (!Array.isArray(profil.listes)) profil.listes = Array.from({ length: profil.liste }, (_, i) => i + 1);
@@ -26,13 +27,35 @@ if (profilActif()) profil.prenom = profilActif().nom;   // le prénom vient de l
 if (profil.nid !== undefined) { profil.oeufs += profil.nid; delete profil.nid; delete profil.eclos; }  // profil de la V1
 const sauverProfil = () => ecrire("profil", profil);
 
-function partiesDuJour() {
-  const j = jour();
-  if (!profil.jours[j]) profil.jours = { [j]: { n: 0, bonus: 0 } };
-  return profil.jours[j];
+// Séance : 2 parties, puis 5 h de repos comptées à partir de la fin de la 2e partie (« repos »).
+// Une séance laissée en plan (1 seule partie jouée) se ferme 5 h après son début.
+// Chaque séance compte à part pour la progression (un mot monte d'un cran par séance au plus).
+delete profil.jours;
+function seance() {
+  const s = profil.seance, depuis = s && (s.repos || s.debut);
+  if (!s || (depuis && Date.now() - depuis >= DUREE_SEANCE)) profil.seance = { debut: null, repos: null, n: 0, bonus: 0 };
+  return profil.seance;
 }
-const partiesRestantes = () => { const p = partiesDuJour(); return Math.max(0, PARTIES_PAR_JOUR + p.bonus - p.n); };
-const texteParties = n => n === 0 ? "c'était la dernière pour aujourd'hui" : n === 1 ? "encore 1 partie aujourd'hui" : `encore ${n} parties aujourd'hui`;
+// Fin d'une partie : si c'était la dernière de la séance, le compte à rebours de 5 h démarre.
+function finirPartieSeance() {
+  const s = seance();
+  if (partiesRestantes() === 0) { s.repos = Date.now(); sauverProfil(); }
+}
+function commencerSeance() {
+  const s = seance();
+  if (!s.debut) { s.debut = Date.now(); profil.nbSeances = (profil.nbSeances || 0) + 1; }
+  memoire.definirSeance(s.debut);
+}
+const partiesRestantes = () => { const p = seance(); return Math.max(0, PARTIES_PAR_SEANCE + p.bonus - p.n); };
+const texteParties = n => n === 0 ? "c'était la dernière pour l'instant" : n === 1 ? "encore 1 partie" : `encore ${n} parties`;
+// « dans 3 h », « dans 40 min » : temps avant la prochaine séance.
+function attente() {
+  const s = seance();
+  if (!s.repos) { s.repos = Date.now(); sauverProfil(); }   // dernière partie abandonnée en route
+  const ms = Math.max(0, s.repos + DUREE_SEANCE - Date.now()), min = Math.ceil(ms / 60000);
+  return { ms, txt: min > 60 ? `dans ${Math.ceil(min / 60)} h` : `dans ${min} min` };
+}
+let minuteur = null;
 const compteur = (svg, n) => `${svg}<span>${n}</span>`;
 const possede = id => profil.possedes.includes(id);
 const ouvert = t => profil.territoires.includes(t);
@@ -70,20 +93,25 @@ function accueil() {
   const reprise = lire("partie", null), reste = partiesRestantes(), b = $("#btn-jouer");
   if (reprise) { $("#btn-jouer-txt").textContent = "Continuer"; $("#btn-jouer-sous").textContent = "ta partie t'attend"; b.disabled = false; }
   else if (reste > 0) { $("#btn-jouer-txt").textContent = "Jouer"; $("#btn-jouer-sous").textContent = modeDuJeu() === "mots" ? texteParties(reste) : NOMS_JEUX[modeDuJeu()].toLowerCase(); b.disabled = false; }
-  else { $("#btn-jouer-txt").textContent = "À demain !"; $("#btn-jouer-sous").textContent = "tes rapaces se reposent"; b.disabled = true; }
+  else {
+    const a = attente();
+    $("#btn-jouer-txt").textContent = "Reviens " + a.txt; $("#btn-jouer-sous").textContent = "tes rapaces se reposent"; b.disabled = true;
+    clearTimeout(minuteur);   // réactive le bouton tout seul, à la minute près
+    minuteur = setTimeout(() => { if ($("#accueil").classList.contains("actif")) accueil(); }, Math.min(a.ms, 60000) + 500);
+  }
 }
 
 // Jeu de la prochaine partie. Automatique : « Mot à mot » d'abord ; une partie sur deux, dès que
-// 8 mots des listes cochées sont connus, la chasse aux fautes ou « Ce qu'on n'entend pas » (un jour l'un,
-// un jour l'autre). Le parent peut forcer un jeu.
+// 8 mots des listes cochées sont connus, la chasse aux fautes ou « Ce qu'on n'entend pas » (une séance l'un,
+// une séance l'autre). Le parent peut forcer un jeu.
 const SEUIL_CHASSE = 8;
 const JEUX = { mots: Partie, chasse: Chasse, fins: Fins };
 const NOMS_JEUX = { mots: "Mot à mot", chasse: "Chasse aux fautes", fins: "Ce qu'on n'entend pas" };
 function modeDuJeu() {
   if (JEUX[profil.mode]) return profil.mode;
   const connus = donnees.mots.filter(m => profil.listes.includes(m.liste) && ["connu", "maitrise"].includes(memoire.stade(m.id))).length;
-  if (connus < SEUIL_CHASSE || partiesDuJour().n % 2 === 0) return "mots";
-  return jour() % 2 ? "chasse" : "fins";
+  if (connus < SEUIL_CHASSE || seance().n % 2 === 0) return "mots";
+  return profil.nbSeances % 2 ? "chasse" : "fins";
 }
 
 function jouer() {
@@ -92,8 +120,8 @@ function jouer() {
   const mode = reprise ? "mots" : modeDuJeu();
   if (!reprise) {
     if (partiesRestantes() <= 0) return accueil();
-    partiesDuJour().n++; sauverProfil();
-  }
+    commencerSeance(); seance().n++; sauverProfil();
+  } else commencerSeance();
   montrer("jeu");
   son.musique(true);
   partie = new JEUX[mode](donnees.mots, {
@@ -105,7 +133,7 @@ function jouer() {
   });
 }
 
-// Partie d'essai lancée par le parent : ni statistiques, ni œufs, ni partie du jour décomptée.
+// Partie d'essai lancée par le parent : ni statistiques, ni œufs, ni partie de la séance décomptée.
 function essayer(mode) {
   son.deverrouiller();
   montrer("jeu");
@@ -161,6 +189,7 @@ function fin(r) {
     `<span class="puce plumes">${plumeSVG()} +${plumes}</span>`,
     r.maitrises.length ? `<span class="puce">⭐ ${r.maitrises.length} maîtrisé${r.maitrises.length > 1 ? "s" : ""}</span>` : "",
   ].join("");
+  finirPartieSeance();
   const reste = partiesRestantes();
   if (plein) {
     $("#btn-fin-txt").textContent = "Faire éclore !"; $("#btn-fin-sous").textContent = cible.nom;
@@ -169,7 +198,7 @@ function fin(r) {
     $("#btn-fin-txt").textContent = "Rejouer"; $("#btn-fin-sous").textContent = texteParties(reste);
     $("#btn-fin").onclick = jouer;
   } else {
-    $("#btn-fin-txt").textContent = "Accueil"; $("#btn-fin-sous").textContent = "à demain pour d'autres œufs";
+    $("#btn-fin-txt").textContent = "Reviens dans 5 h"; $("#btn-fin-sous").textContent = "tes rapaces vont se reposer";
     $("#btn-fin").onclick = () => history.back();
   }
   $("#btn-fin-accueil").style.display = plein || reste > 0 ? "" : "none";
@@ -337,7 +366,7 @@ function espaceParent() {
   montrer("parent");
   const mots = donnees.mots, etats = memoire.tousLesEtats();
   const bil = memoire.bilan(mots, profil.listes);
-  const p = partiesDuJour();
+  const p = seance();
   const fragiles = mots.filter(m => etats[m.id]?.err > 0 && profil.listes.includes(m.liste))
     .sort((a, b) => (etats[b.id].err - etats[b.id].b) - (etats[a.id].err - etats[a.id].b)).slice(0, 15);
   // Toutes les listes, chacune avec ses mots colorés selon leur stade d'acquisition.
@@ -363,23 +392,23 @@ function espaceParent() {
     <p>Cochez les listes étudiées en classe. Touchez une liste pour voir ses mots.</p>
     <p>Chaque partie travaille d'abord le « chantier » (mots vus, pas encore maîtrisés), en commençant par les moins avancés. Des mots nouveaux n'entrent que quand la partie a fait le tour du chantier : d'abord ceux de la liste la plus récente, puis de la précédente, etc. Un mot sur 4 est un rappel d'un mot maîtrisé (celui qu'on n'a pas vu depuis le plus longtemps).</p>
     <p class="legende"><span class="st-jamais">pas vu</span><span class="st-encours">en cours</span><span class="st-connu">connu</span><span class="st-maitrise">maîtrisé</span></p>
-    <p class="legende-txt">Un mot ne monte que d'un cran par jour, au plus : on retient mieux en revoyant un mot sur plusieurs jours. <b>Connu</b> : réussi de mémoire 2 jours différents. <b>Maîtrisé</b> : réussi 4 jours différents. Une erreur le fait redescendre de 2 crans.</p>
+    <p class="legende-txt">Une séance = 2 parties, puis 5 h de repos à partir de la fin de la 2e. Un mot ne monte que d'un cran par séance, au plus : on retient mieux en revoyant un mot à plusieurs moments. <b>Connu</b> : réussi de mémoire lors de 2 séances différentes. <b>Maîtrisé</b> : 4 séances différentes. Une erreur le fait redescendre de 2 crans.</p>
     <div id="p-listes">${blocListes}</div></div>
   <div class="bloc"><h3>Jeu</h3>
-    <p>Automatique : « Mot à mot » ; une partie sur deux, dès que ${SEUIL_CHASSE} mots sont connus, « Chasse aux fautes » ou « Ce qu'on n'entend pas » (en alternance selon le jour).</p>
+    <p>Automatique : « Mot à mot » ; une partie sur deux, dès que ${SEUIL_CHASSE} mots sont connus, « Chasse aux fautes » ou « Ce qu'on n'entend pas » (une séance l’un, une séance l’autre).</p>
     <div class="ligne"><select id="p-mode">
       <option value="auto" ${profil.mode === "auto" ? "selected" : ""}>Automatique</option>
       <option value="mots" ${profil.mode === "mots" ? "selected" : ""}>Toujours « Mot à mot »</option>
       <option value="chasse" ${profil.mode === "chasse" ? "selected" : ""}>Toujours « Chasse aux fautes »</option>
       <option value="fins" ${profil.mode === "fins" ? "selected" : ""}>Toujours « Ce qu'on n'entend pas »</option></select></div>
-    <p>Essayer un jeu (rien n'est compté : ni progrès, ni œufs, ni parties du jour) :</p>
+    <p>Essayer un jeu (rien n'est compté : ni progrès, ni œufs, ni parties de la séance) :</p>
     <div class="ligne"><button class="btn-p" id="p-essai-mots">Mot à mot</button><button class="btn-p" id="p-essai-chasse">Chasse aux fautes</button><button class="btn-p" id="p-essai-fins">Ce qu'on n'entend pas</button></div></div>
   <div class="bloc"><h3>Mode test</h3>
-    <p>Pour essayer la progression sans attendre les jours : un mot devient connu dès 2 bonnes réponses, maîtrisé dès 4, même dans la même journée. Les réponses comptent vraiment : à utiliser dans un profil de test, pas dans celui de l'enfant.</p>
+    <p>Pour essayer la progression sans attendre : un mot devient connu dès 2 bonnes réponses, maîtrisé dès 4, même dans la même séance. Les réponses comptent vraiment : à utiliser dans un profil de test, pas dans celui de l'enfant.</p>
     <label class="ligne"><input type="checkbox" id="p-test" ${profil.test ? "checked" : ""}> Activer le mode test</label></div>
-  <div class="bloc"><h3>Aujourd'hui</h3>
-    <p>Parties jouées : ${p.n} sur ${PARTIES_PAR_JOUR + p.bonus}.</p>
-    <div class="ligne"><button class="btn-p" id="p-bonus">Offrir une partie de plus</button><button class="btn-p" id="p-zero">Remettre à zéro (${PARTIES_PAR_JOUR} parties)</button></div></div>
+  <div class="bloc"><h3>Séance en cours (2 parties toutes les 5 h)</h3>
+    <p>Parties jouées : ${p.n} sur ${PARTIES_PAR_SEANCE + p.bonus}${p.debut && partiesRestantes() === 0 ? ` (prochaine séance ${attente().txt})` : ""}.</p>
+    <div class="ligne"><button class="btn-p" id="p-bonus">Offrir une partie de plus</button><button class="btn-p" id="p-zero">Nouvelle séance maintenant</button></div></div>
   <div class="bloc"><h3>Progrès (listes cochées)</h3>
     <p>En chantier : <b>${memoire.chantier(donnees.mots, profil.listes).length}</b> mots</p>
     <table><tr><td>Maîtrisés</td><td><b>${bil.maitrise}</b></td></tr><tr><td>Connus</td><td><b>${bil.connu}</b></td></tr>
@@ -421,8 +450,8 @@ function espaceParent() {
     if (confirm(`Remplacer la progression de ${profil.prenom} par celle de ${nomSrc} ? (Le prénom ${profil.prenom} est gardé.)`)) copierProgression(src);
   };
   $("#p-suppr").onclick = () => { if (confirm(`Supprimer le profil ${profil.prenom} et toute sa progression ?`)) supprimerProfilActif(); };
-  $("#p-bonus").onclick = () => { partiesDuJour().bonus++; sauverProfil(); espaceParent(); };
-  $("#p-zero").onclick = () => { const j = partiesDuJour(); j.n = 0; j.bonus = 0; sauverProfil(); espaceParent(); };
+  $("#p-bonus").onclick = () => { seance().bonus++; sauverProfil(); espaceParent(); };
+  $("#p-zero").onclick = () => { profil.seance = null; seance(); sauverProfil(); espaceParent(); };
   $("#p-export").onclick = () => {
     const tout = Object.fromEntries(toutesLesCles().map(k => [k, lire(k)]));
     const a = document.createElement("a");
@@ -453,8 +482,9 @@ function revision() {
     : "Rien à réviser pour l'instant. Bravo !";
   $("#liste-rev").innerHTML = mots.map(m => {
     const b = memoire.etat(m.id).b;
-    const debut = m.pre ? echapperHTML(m.pre.toLowerCase()) + " " : "";
-    const cible = echapperHTML(m.pre ? m.cible : m.cible.toLowerCase());
+    // Comme dans le jeu : majuscule au début (« Je vais marcher », « Souvent »).
+    const debut = m.pre ? echapperHTML(m.pre) + " " : "";
+    const cible = echapperHTML(m.cible);
     return `<button class="carte-rev" data-id="${m.id}"><span class="ecriture">${debut}<b>${cible}</b>${m.post ? " " + echapperHTML(m.post) : ""}</span>
       <span class="crans" aria-label="${b} sur ${memoire.BOITE_MAITRISE}">${"<i class=\"plein\"></i>".repeat(b)}${"<i></i>".repeat(memoire.BOITE_MAITRISE - b)}</span></button>`;
   }).join("");
@@ -477,6 +507,7 @@ function ecranProfils() {
 // --- Démarrage ---
 async function demarrer() {
   memoire.activerModeTest(profil.test);
+  memoire.definirSeance(seance().debut);
   donnees = await (await fetch("data/mots.json")).json();
   if (!parId[profil.compagnon]?.img) profil.compagnon = OFFERT;
   $("#btn-jouer").onclick = jouer;

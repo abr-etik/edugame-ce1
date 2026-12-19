@@ -17,6 +17,7 @@ SOURCE = ICI.parent.parent / "ressources" / "donnees" / "listes-graphemo-theme1.
 SORTIE = ICI / "data" / "mots.json"
 
 VOY = set("aeiouyéèêëàâîïôûùœ")
+MUETTE = re.compile(r"^[^aeiouyéèêëàâîïôûùœ]+es?$", re.I)   # « sse », « tte », « ces » (pas « -ent » : con-tent)
 DETS = ["un ", "une ", "le ", "la ", "les ", "du ", "des ", "l'"]
 
 # Formes à part : homophones dits dans un contexte, verbes avec leur pronom, locutions.
@@ -123,6 +124,7 @@ MANUEL = {
     "parc": [("parc", ["parque", "park"])],
     "sec": [("s", []), ("e", ["è"]), ("c", ["que", "k"])],
     "sac": [("sac", ["saque", "sak"])],
+    "neige": [("neige", ["nège", "naige", "neig"])],   # « nège » d'abord (demande du parent)
     "six": [("six", ["sis", "sisse"])],
     "plus": [("pl", []), ("us", ["u", "ut", "ue"])],
     "aujourd'hui": [("au", ["o"]), ("jour", []), ("d'", ["d"]), ("hui", ["ui"])],
@@ -435,6 +437,9 @@ def syllabes(us):
             coupes.append(a + 1)
             continue
         if not cons:
+            # « i » devant une voyelle se dit avec elle (fière, infirmière, assiette, impatient) : pas de coupe
+            if us[a].lower() == "i" and a > 0 and not est_voyelle(us[a - 1]):
+                continue
             coupes.append(b)
         elif us[b][:1].lower() not in VOY:
             coupes.append(b)   # « tio » commence déjà par sa consonne : dic-tio
@@ -481,6 +486,17 @@ def etapes(mot, pre=""):
             groupes[i:i + 2] = [groupes[i] + groupes[i + 1]]
         else:
             i += 1
+    # Une dernière syllabe muette (« sse », « tte », « ve », « ces ») se dit avec la précédente :
+    # on coupe comme à l'oral, mai|tresse, ca|rotte, é|lève (et non maitre|sse).
+    i = 1
+    while i < len(groupes):
+        t = "".join(us[j] for j in groupes[i])
+        fin_de_mot = i == len(groupes) - 1 or t.endswith((" ", "-"))
+        prec = "".join(us[j] for j in groupes[i - 1])
+        if fin_de_mot and MUETTE.match(t.strip(" -")) and not prec.endswith((" ", "-", "'")):
+            groupes[i - 1:i + 1] = [groupes[i - 1] + groupes[i]]
+        else:
+            i += 1
     # Syllabe par syllabe : la première reste seule même sans piège (elle reçoit une majuscule
     # ou une liaison fautive, voir leurres_debut) ; une autre syllabe sans piège se colle à la précédente.
     fus = []
@@ -503,6 +519,9 @@ def etapes(mot, pre=""):
         lr = leurres(us, alts, g)
         if not lr:
             lr = leurres_debut(t, pre) if k == 0 else leurres_fin(t)
+        elif k == 0:
+            # Piège de liaison toujours proposé, en tête (« je vais arriver » → sarriver)
+            lr = [x for x in liaisons(t, pre) if x not in lr] + lr
         res.append(dict(t=t, leurres=lr))
     assert "".join(e["t"] for e in res) == mot, (mot, res)
     return res
@@ -515,22 +534,26 @@ def leurres_fin(t):
     return [t + "e"] + ([t + "s"] if not t.endswith(("s", "x")) else [])
 
 
+def liaisons(t, pre):
+    """Liaison ou enchaînement écrits avec le mot : « je vais arriver » → sa, za ; « une amie » → na."""
+    if not (pre and not pre.endswith("'") and t and (t[0] in VOY or (t[0] == "h" and len(t) > 1 and t[1] in VOY))):
+        return []
+    w = pre.split()[-1].lower()
+    if w.endswith(("s", "x", "z")):
+        return ["s" + t, "z" + t]
+    if w.endswith(("t", "d")):
+        return ["t" + t]
+    if w.endswith("ne") or w in ("un", "mon", "ton", "son", "en", "on", "bien", "rien", "aucun"):
+        return ["n" + t]
+    if w.endswith("le") or w in ("il",):
+        return ["l" + t]
+    return []
+
+
 def leurres_debut(t, pre):
-    """Première syllabe sans piège : majuscule fautive, et liaison ou enchaînement écrits
-    avec le mot (« tu es arrivé » → A, sa, za ; « une amie » → na)."""
-    out = [t[0].upper() + t[1:]]
-    voyelle = t[0] in VOY or (t[0] == "h" and len(t) > 1 and t[1] in VOY)
-    if voyelle and pre and not pre.endswith("'"):
-        w = pre.split()[-1]
-        if w.endswith(("s", "x", "z")):
-            out += ["z" + t, "s" + t]
-        elif w.endswith(("t", "d")):
-            out += ["t" + t]
-        elif w.endswith("ne") or w in ("un", "mon", "ton", "son", "en", "on", "bien", "rien", "aucun"):
-            out += ["n" + t]
-        elif w.endswith("le") or w in ("il",):
-            out += ["l" + t]
-    return out
+    """Première syllabe sans piège : liaison ou enchaînement écrits avec le mot, puis majuscule fautive
+    (« tu es arrivé » → sa, za, A ; « une amie » → na, A)."""
+    return liaisons(t, pre) + [t[0].upper() + t[1:]]
 
 
 ELISIONS = ("l'", "d'", "j'", "n'", "s'", "c'", "qu'", "m'", "t'")

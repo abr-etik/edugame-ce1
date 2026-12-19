@@ -97,22 +97,17 @@
     {
      "t": "é",
      "leurres": [
+      "né",
       "è",
       "e"
      ]
     },
     {
-     "t": "lè",
+     "t": "lève",
      "leurres": [
-      "llè",
-      "lé",
-      "lai"
-     ]
-    },
-    {
-     "t": "ve",
-     "leurres": [
-      "v"
+      "llève",
+      "léve",
+      "laive"
      ]
     }
    ],
@@ -133,8 +128,8 @@
     {
      "t": "a",
      "leurres": [
-      "A",
-      "na"
+      "na",
+      "A"
      ]
     },
     {
@@ -168,17 +163,11 @@
      ]
     },
     {
-     "t": "co",
+     "t": "cole",
      "leurres": [
-      "quo",
-      "cau",
-      "quau"
-     ]
-    },
-    {
-     "t": "le",
-     "leurres": [
-      "l"
+      "quole",
+      "caule",
+      "col"
      ]
     }
    ],
@@ -225,19 +214,19 @@
    "dit": "la maitresse",
    "etapes": [
     {
-     "t": "maitre",
+     "t": "mai",
      "leurres": [
-      "mètre",
-      "métre",
-      "meitre"
+      "mè",
+      "mé",
+      "mei"
      ]
     },
     {
-     "t": "sse",
+     "t": "tresse",
      "leurres": [
-      "ss",
-      "s",
-      "se"
+      "tress",
+      "tres",
+      "trese"
      ]
     }
    ],
@@ -374,19 +363,19 @@
    "dit": "la maitresse",
    "etapes": [
     {
-     "t": "maitre",
+     "t": "mai",
      "leurres": [
-      "mètre",
-      "métre",
-      "meitre"
+      "mè",
+      "mé",
+      "mei"
      ]
     },
     {
-     "t": "sse",
+     "t": "tresse",
      "leurres": [
-      "ss",
-      "s",
-      "se"
+      "tress",
+      "tres",
+      "trese"
      ]
     }
    ],
@@ -406,17 +395,17 @@
    "dit": "une nouvelle maison",
    "etapes": [
     {
-     "t": "nouve",
+     "t": "nou",
      "leurres": [
-      "Nouve"
+      "Nou"
      ]
     },
     {
-     "t": "lle",
+     "t": "velle",
      "leurres": [
-      "ll",
-      "l",
-      "le"
+      "vell",
+      "vel",
+      "vele"
      ]
     }
    ],
@@ -435,17 +424,11 @@
    "dit": "la classe",
    "etapes": [
     {
-     "t": "cla",
+     "t": "classe",
      "leurres": [
-      "Cla"
-     ]
-    },
-    {
-     "t": "sse",
-     "leurres": [
-      "ss",
-      "s",
-      "se"
+      "class",
+      "clas",
+      "clase"
      ]
     }
    ],
@@ -466,9 +449,9 @@
     {
      "t": "a",
      "leurres": [
-      "A",
+      "sa",
       "za",
-      "sa"
+      "A"
      ]
     },
     {
@@ -678,6 +661,7 @@
     {
      "t": "en",
      "leurres": [
+      "nen",
       "an"
      ]
     },
@@ -730,9 +714,9 @@
     {
      "t": "est",
      "leurres": [
+      "lest",
       "et",
-      "es",
-      "ai"
+      "es"
      ]
     }
    ],
@@ -893,15 +877,11 @@
    "dit": "une rose",
    "etapes": [
     {
-     "t": "ro",
+     "t": "rose",
      "leurres": [
-      "rau"
-     ]
-    },
-    {
-     "t": "se",
-     "leurres": [
-      "s"
+      "rause",
+      "ros",
+      "raus"
      ]
     }
    ],
@@ -943,17 +923,11 @@
    "dit": "la terre",
    "etapes": [
     {
-     "t": "te",
+     "t": "terre",
      "leurres": [
-      "Te"
-     ]
-    },
-    {
-     "t": "rre",
-     "leurres": [
-      "rr",
-      "r",
-      "re"
+      "terr",
+      "ter",
+      "tere"
      ]
     }
    ],
@@ -1107,15 +1081,9 @@
    "dit": "une loupe",
    "etapes": [
     {
-     "t": "lou",
+     "t": "loupe",
      "leurres": [
-      "Lou"
-     ]
-    },
-    {
-     "t": "pe",
-     "leurres": [
-      "p"
+      "loup"
      ]
     }
    ],
@@ -1136,6 +1104,8 @@
     {
      "t": "obser",
      "leurres": [
+      "sobser",
+      "zobser",
       "aubser"
      ]
     },
@@ -1249,6 +1219,7 @@
     {
      "t": "ex",
      "leurres": [
+      "nex",
       "ecs"
      ]
     },
@@ -1483,15 +1454,11 @@
    "dit": "un film drôle",
    "etapes": [
     {
-     "t": "drô",
+     "t": "drôle",
      "leurres": [
-      "dro"
-     ]
-    },
-    {
-     "t": "le",
-     "leurres": [
-      "l"
+      "drole",
+      "drôl",
+      "drol"
      ]
     }
    ],
@@ -1633,15 +1600,9 @@
    "dit": "le livre",
    "etapes": [
     {
-     "t": "liv",
+     "t": "livre",
      "leurres": [
-      "Liv"
-     ]
-    },
-    {
-     "t": "re",
-     "leurres": [
-      "r"
+      "livr"
      ]
     }
    ],
@@ -1723,15 +1684,15 @@
    "dit": "madame",
    "etapes": [
     {
-     "t": "Mada",
+     "t": "Ma",
      "leurres": [
-      "mada"
+      "ma"
      ]
     },
     {
-     "t": "me",
+     "t": "dame",
      "leurres": [
-      "m"
+      "dam"
      ]
     }
    ],
@@ -1752,9 +1713,9 @@
     {
      "t": "a",
      "leurres": [
-      "A",
+      "sa",
       "za",
-      "sa"
+      "A"
      ]
     },
     {
@@ -1826,18 +1787,11 @@
      ]
     },
     {
-     "t": "si",
+     "t": "sieurs",
      "leurres": [
-      "zi",
-      "ssi"
-     ]
-    },
-    {
-     "t": "eurs",
-     "leurres": [
-      "eur",
-      "eurt",
-      "eurd"
+      "zieurs",
+      "ssieurs",
+      "sieur"
      ]
     }
    ],
@@ -1902,6 +1856,7 @@
     {
      "t": "é",
      "leurres": [
+      "né",
       "è",
       "e"
      ]
@@ -1992,8 +1947,9 @@
     {
      "t": "ont",
      "leurres": [
-      "on",
-      "ons"
+      "sont",
+      "zont",
+      "on"
      ]
     }
    ],
@@ -2018,15 +1974,11 @@
      ]
     },
     {
-     "t": "lu",
+     "t": "luche",
      "leurres": [
-      "llu"
-     ]
-    },
-    {
-     "t": "che",
-     "leurres": [
-      "ch"
+      "lluche",
+      "luch",
+      "lluch"
      ]
     }
    ],
@@ -2047,9 +1999,9 @@
     {
      "t": "a",
      "leurres": [
-      "A",
+      "sa",
       "za",
-      "sa"
+      "A"
      ]
     },
     {
@@ -2178,9 +2130,9 @@
     {
      "t": "ai",
      "leurres": [
-      "è",
-      "é",
-      "ei"
+      "sai",
+      "zai",
+      "è"
      ]
     },
     {
@@ -2258,15 +2210,9 @@
    "dit": "la ferme",
    "etapes": [
     {
-     "t": "fer",
+     "t": "ferme",
      "leurres": [
-      "Fer"
-     ]
-    },
-    {
-     "t": "me",
-     "leurres": [
-      "m"
+      "ferm"
      ]
     }
    ],
@@ -2287,8 +2233,8 @@
     {
      "t": "a",
      "leurres": [
-      "A",
-      "na"
+      "na",
+      "A"
      ]
     },
     {
@@ -2418,8 +2364,9 @@
     {
      "t": "invi",
      "leurres": [
-      "ainvi",
-      "einvi"
+      "sinvi",
+      "zinvi",
+      "ainvi"
      ]
     },
     {
@@ -2512,15 +2459,11 @@
    "dit": "la vente",
    "etapes": [
     {
-     "t": "ven",
+     "t": "vente",
      "leurres": [
-      "van"
-     ]
-    },
-    {
-     "t": "te",
-     "leurres": [
-      "t"
+      "vante",
+      "vent",
+      "vant"
      ]
     }
    ],
@@ -2600,8 +2543,8 @@
     {
      "t": "i",
      "leurres": [
-      "I",
-      "ni"
+      "ni",
+      "I"
      ]
     },
     {
@@ -2769,8 +2712,8 @@
     {
      "t": "a",
      "leurres": [
-      "A",
-      "na"
+      "na",
+      "A"
      ]
     },
     {
@@ -2797,17 +2740,11 @@
    "dit": "le même jour",
    "etapes": [
     {
-     "t": "mê",
+     "t": "même",
      "leurres": [
-      "mè",
-      "me",
-      "mai"
-     ]
-    },
-    {
-     "t": "me",
-     "leurres": [
-      "m"
+      "mème",
+      "meme",
+      "maime"
      ]
     }
    ],
@@ -3066,16 +3003,11 @@
      ]
     },
     {
-     "t": "si",
+     "t": "sine",
      "leurres": [
-      "zi",
-      "ssi"
-     ]
-    },
-    {
-     "t": "ne",
-     "leurres": [
-      "n"
+      "zine",
+      "ssine",
+      "sin"
      ]
     }
    ],
@@ -3094,15 +3026,15 @@
    "dit": "une surprise",
    "etapes": [
     {
-     "t": "surpri",
+     "t": "sur",
      "leurres": [
-      "Surpri"
+      "Sur"
      ]
     },
     {
-     "t": "se",
+     "t": "prise",
      "leurres": [
-      "s"
+      "pris"
      ]
     }
    ],
@@ -3121,17 +3053,11 @@
    "dit": "une tasse",
    "etapes": [
     {
-     "t": "ta",
+     "t": "tasse",
      "leurres": [
-      "Ta"
-     ]
-    },
-    {
-     "t": "sse",
-     "leurres": [
-      "ss",
-      "s",
-      "se"
+      "tass",
+      "tas",
+      "tase"
      ]
     }
    ],
@@ -3247,19 +3173,11 @@
      ]
     },
     {
-     "t": "co",
+     "t": "cotte",
      "leurres": [
-      "quo",
-      "cau",
-      "quau"
-     ]
-    },
-    {
-     "t": "tte",
-     "leurres": [
-      "tt",
-      "t",
-      "te"
+      "quotte",
+      "cautte",
+      "cott"
      ]
     }
    ],
@@ -3278,15 +3196,9 @@
    "dit": "la soupe",
    "etapes": [
     {
-     "t": "sou",
+     "t": "soupe",
      "leurres": [
-      "Sou"
-     ]
-    },
-    {
-     "t": "pe",
-     "leurres": [
-      "p"
+      "soup"
      ]
     }
    ],
@@ -3305,15 +3217,9 @@
    "dit": "le poivre",
    "etapes": [
     {
-     "t": "poiv",
+     "t": "poivre",
      "leurres": [
-      "Poiv"
-     ]
-    },
-    {
-     "t": "re",
-     "leurres": [
-      "r"
+      "poivr"
      ]
     }
    ],
@@ -3338,19 +3244,11 @@
      ]
     },
     {
-     "t": "ro",
+     "t": "rotte",
      "leurres": [
-      "rro",
-      "rau",
-      "rrau"
-     ]
-    },
-    {
-     "t": "tte",
-     "leurres": [
-      "tt",
-      "t",
-      "te"
+      "rrotte",
+      "rautte",
+      "rott"
      ]
     }
    ],
@@ -3514,6 +3412,8 @@
     {
      "t": "orga",
      "leurres": [
+      "sorga",
+      "zorga",
       "aurga"
      ]
     },
@@ -3663,15 +3563,11 @@
    "dit": "tout proche",
    "etapes": [
     {
-     "t": "pro",
+     "t": "proche",
      "leurres": [
-      "prau"
-     ]
-    },
-    {
-     "t": "che",
-     "leurres": [
-      "ch"
+      "prauche",
+      "proch",
+      "prauch"
      ]
     }
    ],
@@ -3696,19 +3592,11 @@
      ]
     },
     {
-     "t": "can",
+     "t": "cances",
      "leurres": [
-      "quan",
-      "cen",
-      "quen"
-     ]
-    },
-    {
-     "t": "ces",
-     "leurres": [
-      "ses",
-      "sses",
-      "ce"
+      "quances",
+      "cences",
+      "canses"
      ]
     }
    ],
@@ -3727,15 +3615,16 @@
    "dit": "une histoire",
    "etapes": [
     {
-     "t": "histoi",
+     "t": "his",
      "leurres": [
-      "istoi"
+      "nhis",
+      "is"
      ]
     },
     {
-     "t": "re",
+     "t": "toire",
      "leurres": [
-      "r"
+      "toir"
      ]
     }
    ],
@@ -3756,6 +3645,7 @@
     {
      "t": "heu",
      "leurres": [
+      "theu",
       "eu"
      ]
     },
@@ -3785,8 +3675,8 @@
     {
      "t": "neige",
      "leurres": [
-      "naige",
       "nège",
+      "naige",
       "neig"
      ]
     }
@@ -3837,8 +3727,9 @@
     {
      "t": "é",
      "leurres": [
-      "è",
-      "e"
+      "sé",
+      "zé",
+      "è"
      ]
     },
     {
@@ -3967,8 +3858,9 @@
     {
      "t": "empor",
      "leurres": [
-      "enpor",
-      "ampor"
+      "sempor",
+      "zempor",
+      "enpor"
      ]
     },
     {
@@ -3995,18 +3887,11 @@
    "dit": "comme toi",
    "etapes": [
     {
-     "t": "Co",
+     "t": "Comme",
      "leurres": [
-      "co",
-      "Cau"
-     ]
-    },
-    {
-     "t": "mme",
-     "leurres": [
-      "mm",
-      "m",
-      "me"
+      "comme",
+      "Caumme",
+      "Comm"
      ]
     }
    ],
@@ -4105,16 +3990,17 @@
    "dit": "je vais écrire",
    "etapes": [
     {
-     "t": "écri",
+     "t": "é",
      "leurres": [
-      "ècri",
-      "ecri"
+      "sé",
+      "zé",
+      "è"
      ]
     },
     {
-     "t": "re",
+     "t": "crire",
      "leurres": [
-      "r"
+      "crir"
      ]
     }
    ],
@@ -4133,15 +4019,9 @@
    "dit": "une carte",
    "etapes": [
     {
-     "t": "car",
+     "t": "carte",
      "leurres": [
-      "Car"
-     ]
-    },
-    {
-     "t": "te",
-     "leurres": [
-      "t"
+      "cart"
      ]
     }
    ],
@@ -4212,15 +4092,9 @@
    "dit": "une glace",
    "etapes": [
     {
-     "t": "gla",
+     "t": "glace",
      "leurres": [
-      "Gla"
-     ]
-    },
-    {
-     "t": "ce",
-     "leurres": [
-      "c"
+      "glac"
      ]
     }
    ],
@@ -4311,16 +4185,11 @@
      ]
     },
     {
-     "t": "çoi",
+     "t": "çoire",
      "leurres": [
-      "coi",
-      "soi"
-     ]
-    },
-    {
-     "t": "re",
-     "leurres": [
-      "r"
+      "coire",
+      "soire",
+      "çoir"
      ]
     }
    ],
@@ -4419,15 +4288,9 @@
    "dit": "la course",
    "etapes": [
     {
-     "t": "cour",
+     "t": "course",
      "leurres": [
-      "Cour"
-     ]
-    },
-    {
-     "t": "se",
-     "leurres": [
-      "s"
+      "cours"
      ]
     }
    ],
@@ -4511,17 +4374,11 @@
      ]
     },
     {
-     "t": "mmai",
+     "t": "mmaire",
      "leurres": [
-      "mai",
-      "mmè",
-      "mmé"
-     ]
-    },
-    {
-     "t": "re",
-     "leurres": [
-      "r"
+      "maire",
+      "mmère",
+      "mmére"
      ]
     }
    ],
@@ -4623,6 +4480,8 @@
     {
      "t": "expli",
      "leurres": [
+      "sexpli",
+      "zexpli",
       "ecspli"
      ]
     },
@@ -4685,17 +4544,11 @@
      ]
     },
     {
-     "t": "so",
+     "t": "sonne",
      "leurres": [
-      "sau"
-     ]
-    },
-    {
-     "t": "nne",
-     "leurres": [
-      "nn",
-      "n",
-      "ne"
+      "saunne",
+      "sonn",
+      "son"
      ]
     }
    ],
@@ -4784,17 +4637,11 @@
      ]
     },
     {
-     "t": "ni",
+     "t": "nier",
      "leurres": [
-      "nni"
-     ]
-    },
-    {
-     "t": "er",
-     "leurres": [
-      "é",
-      "ez",
-      "et"
+      "nnier",
+      "nié",
+      "niez"
      ]
     }
    ],
@@ -4979,17 +4826,11 @@
      ]
     },
     {
-     "t": "nai",
+     "t": "naire",
      "leurres": [
-      "nnai",
-      "nè",
-      "né"
-     ]
-    },
-    {
-     "t": "re",
-     "leurres": [
-      "r"
+      "nnaire",
+      "nère",
+      "nére"
      ]
     }
    ],
@@ -5062,8 +4903,9 @@
     {
      "t": "insta",
      "leurres": [
-      "ainsta",
-      "einsta"
+      "sinsta",
+      "zinsta",
+      "ainsta"
      ]
     },
     {
@@ -5113,16 +4955,16 @@
    "dit": "la peinture",
    "etapes": [
     {
-     "t": "peintu",
+     "t": "pein",
      "leurres": [
-      "paintu",
-      "pintu"
+      "pain",
+      "pin"
      ]
     },
     {
-     "t": "re",
+     "t": "ture",
      "leurres": [
-      "r"
+      "tur"
      ]
     }
    ],
@@ -5224,17 +5066,10 @@
    "dit": "un jeu simple",
    "etapes": [
     {
-     "t": "sim",
+     "t": "simple",
      "leurres": [
-      "sin",
-      "sein"
-     ]
-    },
-    {
-     "t": "ple",
-     "leurres": [
-      "pl",
-      "ples"
+      "sinple",
+      "seinple"
      ]
     }
    ],
@@ -5255,6 +5090,7 @@
     {
      "t": "em",
      "leurres": [
+      "nem",
       "en",
       "am"
      ]
@@ -5371,8 +5207,8 @@
     {
      "t": "abe",
      "leurres": [
-      "Abe",
-      "nabe"
+      "nabe",
+      "Abe"
      ]
     },
     {
@@ -5516,16 +5352,10 @@
    "dit": "un vieil arbre",
    "etapes": [
     {
-     "t": "vi",
+     "t": "vieil",
      "leurres": [
-      "Vi"
-     ]
-    },
-    {
-     "t": "eil",
-     "leurres": [
-      "eille",
-      "ail"
+      "vieille",
+      "viail"
      ]
     }
    ],
@@ -5546,6 +5376,7 @@
     {
      "t": "é",
      "leurres": [
+      "né",
       "è",
       "e"
      ]
@@ -5614,16 +5445,10 @@
    "dit": "un arbre",
    "etapes": [
     {
-     "t": "arb",
+     "t": "arbre",
      "leurres": [
-      "Arb",
-      "narb"
-     ]
-    },
-    {
-     "t": "re",
-     "leurres": [
-      "r"
+      "narbre",
+      "arbr"
      ]
     }
    ],
@@ -5665,17 +5490,11 @@
    "dit": "un chiot",
    "etapes": [
     {
-     "t": "chi",
+     "t": "chiot",
      "leurres": [
-      "Chi"
-     ]
-    },
-    {
-     "t": "ot",
-     "leurres": [
-      "o",
-      "od",
-      "os"
+      "chio",
+      "chiod",
+      "chios"
      ]
     }
    ],
@@ -5752,17 +5571,11 @@
      ]
     },
     {
-     "t": "fi",
+     "t": "fiant",
      "leurres": [
-      "ffi"
-     ]
-    },
-    {
-     "t": "ant",
-     "leurres": [
-      "an",
-      "and",
-      "ans"
+      "ffiant",
+      "fian",
+      "fiand"
      ]
     }
    ],
@@ -5781,15 +5594,10 @@
    "dit": "bientôt",
    "etapes": [
     {
-     "t": "Bi",
+     "t": "Bien",
      "leurres": [
-      "bi"
-     ]
-    },
-    {
-     "t": "en",
-     "leurres": [
-      "an"
+      "bien",
+      "Bian"
      ]
     },
     {
@@ -5822,17 +5630,11 @@
      ]
     },
     {
-     "t": "ni",
+     "t": "nier",
      "leurres": [
-      "nni"
-     ]
-    },
-    {
-     "t": "er",
-     "leurres": [
-      "é",
-      "ez",
-      "et"
+      "nnier",
+      "nié",
+      "niez"
      ]
     }
    ],
@@ -5882,9 +5684,9 @@
     {
      "t": "ache",
      "leurres": [
-      "Ache",
+      "sache",
       "zache",
-      "sache"
+      "Ache"
      ]
     },
     {
@@ -5935,8 +5737,8 @@
     {
      "t": "a",
      "leurres": [
-      "A",
-      "na"
+      "na",
+      "A"
      ]
     },
     {
@@ -6044,6 +5846,7 @@
     {
      "t": "invi",
      "leurres": [
+      "ninvi",
       "ainvi",
       "einvi"
      ]
@@ -6231,24 +6034,19 @@
    "dit": "une infirmière",
    "etapes": [
     {
-     "t": "infirmi",
+     "t": "infir",
      "leurres": [
-      "ainfirmi",
-      "einfirmi"
+      "ninfir",
+      "ainfir",
+      "einfir"
      ]
     },
     {
-     "t": "è",
+     "t": "mière",
      "leurres": [
-      "é",
-      "ai",
-      "e"
-     ]
-    },
-    {
-     "t": "re",
-     "leurres": [
-      "r"
+      "miére",
+      "miaire",
+      "miere"
      ]
     }
    ],
@@ -6281,17 +6079,11 @@
      ]
     },
     {
-     "t": "gè",
+     "t": "gère",
      "leurres": [
-      "jè",
-      "gé",
-      "gai"
-     ]
-    },
-    {
-     "t": "re",
-     "leurres": [
-      "r"
+      "jère",
+      "gére",
+      "gaire"
      ]
     }
    ],
@@ -6317,17 +6109,11 @@
      ]
     },
     {
-     "t": "ti",
+     "t": "tier",
      "leurres": [
-      "tti"
-     ]
-    },
-    {
-     "t": "er",
-     "leurres": [
-      "é",
-      "ez",
-      "et"
+      "ttier",
+      "tié",
+      "tiez"
      ]
     }
    ],
@@ -6508,6 +6294,7 @@
     {
      "t": "é",
      "leurres": [
+      "né",
       "è",
       "e"
      ]
@@ -6521,23 +6308,11 @@
      ]
     },
     {
-     "t": "li",
+     "t": "lière",
      "leurres": [
-      "lli"
-     ]
-    },
-    {
-     "t": "è",
-     "leurres": [
-      "é",
-      "ai",
-      "e"
-     ]
-    },
-    {
-     "t": "re",
-     "leurres": [
-      "r"
+      "llière",
+      "liére",
+      "liaire"
      ]
     }
    ],
@@ -6556,23 +6331,11 @@
    "dit": "elle est fière",
    "etapes": [
     {
-     "t": "fi",
+     "t": "fière",
      "leurres": [
-      "Fi"
-     ]
-    },
-    {
-     "t": "è",
-     "leurres": [
-      "é",
-      "ai",
-      "e"
-     ]
-    },
-    {
-     "t": "re",
-     "leurres": [
-      "r"
+      "fiére",
+      "fiaire",
+      "fiere"
      ]
     }
    ],
@@ -6593,20 +6356,16 @@
     {
      "t": "an",
      "leurres": [
+      "nan",
       "en"
      ]
     },
     {
-     "t": "ci",
+     "t": "cien",
      "leurres": [
-      "si",
-      "ssi"
-     ]
-    },
-    {
-     "t": "en",
-     "leurres": [
-      "an"
+      "sien",
+      "ssien",
+      "cian"
      ]
     }
    ],
@@ -6627,6 +6386,7 @@
     {
      "t": "ob",
      "leurres": [
+      "nob",
       "aub"
      ]
     },
@@ -6656,6 +6416,7 @@
     {
      "t": "ex",
      "leurres": [
+      "nex",
       "ecs"
      ]
     },
@@ -6666,17 +6427,11 @@
      ]
     },
     {
-     "t": "si",
+     "t": "sition",
      "leurres": [
-      "zi",
-      "ssi"
-     ]
-    },
-    {
-     "t": "tion",
-     "leurres": [
-      "sion",
-      "ssion"
+      "zition",
+      "ssition",
+      "sision"
      ]
     }
    ],
@@ -6719,6 +6474,7 @@
     {
      "t": "heu",
      "leurres": [
+      "theu",
       "eu"
      ]
     },
@@ -6746,16 +6502,10 @@
    "dit": "un vieil arbre",
    "etapes": [
     {
-     "t": "vi",
+     "t": "vieil",
      "leurres": [
-      "Vi"
-     ]
-    },
-    {
-     "t": "eil",
-     "leurres": [
-      "eille",
-      "ail"
+      "vieille",
+      "viail"
      ]
     }
    ],
@@ -6776,8 +6526,8 @@
     {
      "t": "a",
      "leurres": [
-      "A",
-      "na"
+      "na",
+      "A"
      ]
     },
     {
@@ -6810,17 +6560,11 @@
    "dit": "une bille",
    "etapes": [
     {
-     "t": "bi",
+     "t": "bille",
      "leurres": [
-      "Bi"
-     ]
-    },
-    {
-     "t": "lle",
-     "leurres": [
-      "ll",
-      "l",
-      "le"
+      "bill",
+      "bil",
+      "bile"
      ]
     }
    ],
@@ -6841,22 +6585,16 @@
     {
      "t": "a",
      "leurres": [
-      "A",
-      "na"
+      "na",
+      "A"
      ]
     },
     {
-     "t": "ffai",
+     "t": "ffaire",
      "leurres": [
-      "fai",
-      "ffè",
-      "ffé"
-     ]
-    },
-    {
-     "t": "re",
-     "leurres": [
-      "r"
+      "faire",
+      "ffère",
+      "ffére"
      ]
     }
    ],
@@ -6877,22 +6615,17 @@
     {
      "t": "é",
      "leurres": [
+      "né",
       "è",
       "e"
      ]
     },
     {
-     "t": "nor",
+     "t": "norme",
      "leurres": [
-      "nnor",
-      "naur",
-      "nnaur"
-     ]
-    },
-    {
-     "t": "me",
-     "leurres": [
-      "m"
+      "nnorme",
+      "naurme",
+      "norm"
      ]
     }
    ],
@@ -6940,15 +6673,15 @@
    "dit": "une surprise",
    "etapes": [
     {
-     "t": "surpri",
+     "t": "sur",
      "leurres": [
-      "Surpri"
+      "Sur"
      ]
     },
     {
-     "t": "se",
+     "t": "prise",
      "leurres": [
-      "s"
+      "pris"
      ]
     }
    ],
@@ -6969,6 +6702,8 @@
     {
      "t": "attra",
      "leurres": [
+      "sattra",
+      "zattra",
       "atra"
      ]
     },
@@ -6998,23 +6733,16 @@
     {
      "t": "a",
      "leurres": [
-      "A",
-      "na"
+      "na",
+      "A"
      ]
     },
     {
-     "t": "ssie",
+     "t": "ssiette",
      "leurres": [
-      "sie",
-      "cie"
-     ]
-    },
-    {
-     "t": "tte",
-     "leurres": [
-      "tt",
-      "t",
-      "te"
+      "siette",
+      "ciette",
+      "ssiett"
      ]
     }
    ],
@@ -7191,8 +6919,8 @@
     {
      "t": "a",
      "leurres": [
-      "A",
-      "na"
+      "na",
+      "A"
      ]
     },
     {
@@ -7252,15 +6980,10 @@
    "dit": "bientôt",
    "etapes": [
     {
-     "t": "Bi",
+     "t": "Bien",
      "leurres": [
-      "bi"
-     ]
-    },
-    {
-     "t": "en",
-     "leurres": [
-      "an"
+      "bien",
+      "Bian"
      ]
     },
     {
@@ -7287,15 +7010,9 @@
    "dit": "la ferme",
    "etapes": [
     {
-     "t": "fer",
+     "t": "ferme",
      "leurres": [
-      "Fer"
-     ]
-    },
-    {
-     "t": "me",
-     "leurres": [
-      "m"
+      "ferm"
      ]
     }
    ],
@@ -7372,8 +7089,8 @@
     {
      "t": "oi",
      "leurres": [
-      "Oi",
-      "noi"
+      "noi",
+      "Oi"
      ]
     },
     {
@@ -7471,16 +7188,16 @@
    "dit": "un article",
    "etapes": [
     {
-     "t": "artic",
+     "t": "ar",
      "leurres": [
-      "Artic",
-      "nartic"
+      "nar",
+      "Ar"
      ]
     },
     {
-     "t": "le",
+     "t": "ticle",
      "leurres": [
-      "l"
+      "ticl"
      ]
     }
    ],
@@ -7579,15 +7296,11 @@
      ]
     },
     {
-     "t": "li",
+     "t": "lise",
      "leurres": [
-      "lli"
-     ]
-    },
-    {
-     "t": "se",
-     "leurres": [
-      "s"
+      "llise",
+      "lis",
+      "llis"
      ]
     }
    ],
@@ -7608,6 +7321,7 @@
     {
      "t": "impati",
      "leurres": [
+      "timpati",
       "inpati",
       "einpati"
      ]
@@ -7766,18 +7480,11 @@
      ]
     },
     {
-     "t": "sse",
+     "t": "ssette",
      "leurres": [
-      "se",
-      "ce"
-     ]
-    },
-    {
-     "t": "tte",
-     "leurres": [
-      "tt",
-      "t",
-      "te"
+      "sette",
+      "cette",
+      "ssett"
      ]
     }
    ],
@@ -7802,23 +7509,11 @@
      ]
     },
     {
-     "t": "xi",
+     "t": "xième",
      "leurres": [
-      "zi",
-      "si"
-     ]
-    },
-    {
-     "t": "è",
-     "leurres": [
-      "é",
-      "ai"
-     ]
-    },
-    {
-     "t": "me",
-     "leurres": [
-      "m"
+      "zième",
+      "sième",
+      "xiéme"
      ]
     }
    ],
@@ -7867,15 +7562,11 @@
    "dit": "un texte",
    "etapes": [
     {
-     "t": "tex",
+     "t": "texte",
      "leurres": [
-      "tecs"
-     ]
-    },
-    {
-     "t": "te",
-     "leurres": [
-      "t"
+      "tecste",
+      "text",
+      "tecst"
      ]
     }
    ],
@@ -7948,8 +7639,8 @@
     {
      "t": "e",
      "leurres": [
-      "E",
-      "ne"
+      "ne",
+      "E"
      ]
     },
     {
@@ -8024,15 +7715,11 @@
      ]
     },
     {
-     "t": "ri",
+     "t": "rieur",
      "leurres": [
-      "rri"
-     ]
-    },
-    {
-     "t": "eur",
-     "leurres": [
-      "eure"
+      "rrieur",
+      "rieure",
+      "rrieure"
      ]
     }
    ],
@@ -8086,17 +7773,11 @@
      ]
     },
     {
-     "t": "ri",
+     "t": "rieux",
      "leurres": [
-      "rri"
-     ]
-    },
-    {
-     "t": "eux",
-     "leurres": [
-      "eu",
-      "eut",
-      "eud"
+      "rrieux",
+      "rieu",
+      "rieut"
      ]
     }
    ],
@@ -8121,17 +7802,11 @@
      ]
     },
     {
-     "t": "mai",
+     "t": "maine",
      "leurres": [
-      "mmai",
-      "mè",
-      "mé"
-     ]
-    },
-    {
-     "t": "ne",
-     "leurres": [
-      "n"
+      "mmaine",
+      "mène",
+      "méne"
      ]
     }
    ],
@@ -8284,17 +7959,11 @@
      ]
     },
     {
-     "t": "ti",
+     "t": "tier",
      "leurres": [
-      "tti"
-     ]
-    },
-    {
-     "t": "er",
-     "leurres": [
-      "é",
-      "ez",
-      "et"
+      "ttier",
+      "tié",
+      "tiez"
      ]
     }
    ],
@@ -8407,15 +8076,9 @@
    "dit": "une vache",
    "etapes": [
     {
-     "t": "va",
+     "t": "vache",
      "leurres": [
-      "Va"
-     ]
-    },
-    {
-     "t": "che",
-     "leurres": [
-      "ch"
+      "vach"
      ]
     }
    ],
@@ -8436,20 +8099,17 @@
     {
      "t": "é",
      "leurres": [
+      "né",
       "è",
       "e"
      ]
     },
     {
-     "t": "toi",
+     "t": "toile",
      "leurres": [
-      "ttoi"
-     ]
-    },
-    {
-     "t": "le",
-     "leurres": [
-      "l"
+      "ttoile",
+      "toil",
+      "ttoil"
      ]
     }
    ],
@@ -8525,16 +8185,11 @@
    "dit": "le ciel",
    "etapes": [
     {
-     "t": "ci",
+     "t": "ciel",
      "leurres": [
-      "si",
-      "ssi"
-     ]
-    },
-    {
-     "t": "el",
-     "leurres": [
-      "ele"
+      "siel",
+      "ssiel",
+      "ciele"
      ]
     }
    ],
@@ -8577,9 +8232,9 @@
     {
      "t": "es",
      "leurres": [
-      "Es",
+      "ses",
       "zes",
-      "ses"
+      "Es"
      ]
     },
     {
@@ -8613,15 +8268,15 @@
    "dit": "l'espace",
    "etapes": [
     {
-     "t": "espa",
+     "t": "es",
      "leurres": [
-      "Espa"
+      "Es"
      ]
     },
     {
-     "t": "ce",
+     "t": "pace",
      "leurres": [
-      "c"
+      "pac"
      ]
     }
    ],
@@ -8674,17 +8329,11 @@
      ]
     },
     {
-     "t": "nè",
+     "t": "nète",
      "leurres": [
-      "nnè",
-      "né",
-      "nai"
-     ]
-    },
-    {
-     "t": "te",
-     "leurres": [
-      "t"
+      "nnète",
+      "néte",
+      "naite"
      ]
     }
    ],
@@ -8705,9 +8354,9 @@
     {
      "t": "i",
      "leurres": [
-      "I",
+      "si",
       "zi",
-      "si"
+      "I"
      ]
     },
     {
@@ -8748,8 +8397,8 @@
     {
      "t": "activi",
      "leurres": [
-      "Activi",
-      "nactivi"
+      "nactivi",
+      "Activi"
      ]
     },
     {
@@ -8776,17 +8425,17 @@
    "dit": "le dernier jour",
    "etapes": [
     {
-     "t": "derni",
+     "t": "der",
      "leurres": [
-      "Derni"
+      "Der"
      ]
     },
     {
-     "t": "er",
+     "t": "nier",
      "leurres": [
-      "é",
-      "ez",
-      "et"
+      "nié",
+      "niez",
+      "niet"
      ]
     }
    ],
@@ -8840,19 +8489,11 @@
      ]
     },
     {
-     "t": "can",
+     "t": "cances",
      "leurres": [
-      "quan",
-      "cen",
-      "quen"
-     ]
-    },
-    {
-     "t": "ces",
-     "leurres": [
-      "ses",
-      "sses",
-      "ce"
+      "quances",
+      "cences",
+      "canses"
      ]
     }
    ],
@@ -9770,7 +9411,8 @@
      "mot": "une-rose",
      "fautes": [
       "rause",
-      "ros"
+      "ros",
+      "raus"
      ]
     },
     {
@@ -10063,7 +9705,8 @@
      "mot": "un-film-drole",
      "fautes": [
       "drole",
-      "drôl"
+      "drôl",
+      "drol"
      ]
     },
     {
@@ -10302,7 +9945,8 @@
      "mot": "une-peluche",
      "fautes": [
       "pelluche",
-      "peluch"
+      "peluch",
+      "pelluch"
      ]
     },
     {
@@ -10690,7 +10334,8 @@
      "mot": "la-vente",
      "fautes": [
       "vante",
-      "vent"
+      "vent",
+      "vant"
      ]
     },
     {
@@ -10733,7 +10378,8 @@
      "mot": "la-vente",
      "fautes": [
       "vante",
-      "vent"
+      "vent",
+      "vant"
      ]
     },
     {
@@ -11026,7 +10672,8 @@
      "fautes": [
       "cuizine",
       "cuissine",
-      "cuisin"
+      "cuisin",
+      "cuizin"
      ]
     },
     {
@@ -11174,8 +10821,8 @@
      "fautes": [
       "bisquotte",
       "biscautte",
-      "bisquautte",
-      "biscott"
+      "biscott",
+      "biscot"
      ]
     },
     {
@@ -11294,8 +10941,8 @@
      "fautes": [
       "carrotte",
       "carautte",
-      "carrautte",
-      "carott"
+      "carott",
+      "carot"
      ]
     },
     {
@@ -11420,10 +11067,9 @@
      "colle": false,
      "mot": "la-neige",
      "fautes": [
-      "naige",
       "nège",
-      "neig",
-      "naig"
+      "naige",
+      "neig"
      ]
     },
     {
@@ -11571,10 +11217,9 @@
      "colle": false,
      "mot": "la-neige",
      "fautes": [
-      "naige",
       "nège",
-      "neig",
-      "naig"
+      "naige",
+      "neig"
      ]
     },
     {
@@ -12681,9 +12326,7 @@
      "mot": "un-jeu-simple",
      "fautes": [
       "sinple",
-      "seinple",
-      "simpl",
-      "simples"
+      "seinple"
      ]
     },
     {
@@ -13759,7 +13402,8 @@
      "fautes": [
       "siel",
       "ssiel",
-      "ciele"
+      "ciele",
+      "siele"
      ]
     },
     {
@@ -14102,7 +13746,8 @@
      "mot": "une-valise",
      "fautes": [
       "vallise",
-      "valis"
+      "valis",
+      "vallis"
      ]
     },
     {
@@ -14289,8 +13934,8 @@
      "fautes": [
       "vaquances",
       "vacences",
-      "vaquences",
-      "vacanses"
+      "vacanses",
+      "vacansses"
      ]
     },
     {
@@ -14392,7 +14037,8 @@
      "mot": "un-texte",
      "fautes": [
       "tecste",
-      "text"
+      "text",
+      "tecst"
      ]
     },
     {
@@ -14748,7 +14394,8 @@
      "fautes": [
       "siel",
       "ssiel",
-      "ciele"
+      "ciele",
+      "siele"
      ]
     },
     {
@@ -14929,8 +14576,8 @@
      "fautes": [
       "vaquances",
       "vacences",
-      "vaquences",
-      "vacanses"
+      "vacanses",
+      "vacansses"
      ]
     },
     {
