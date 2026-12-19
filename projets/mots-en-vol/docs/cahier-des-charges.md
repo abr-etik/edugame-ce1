@@ -128,3 +128,8 @@ Enchaînement des modes : fondé sur la **progression** de l'enfant, pas sur le 
 - Premier écran : « Qui joue ? ». Une carte par joueur (son compagnon, son prénom, son nombre de rapaces) et une carte « + Nouveau joueur ». L'écran revient à chaque ouverture de l'appli ; sur l'accueil, « Changer de joueur » y ramène.
 - Chaque profil a sa propre progression : clés `motsenvol-<id>-profil`, `-mots`, `-journal`, `-partie`. Communes : `motsenvol-profils`, `motsenvol-actif`, `motsenvol-son`. La progression d'avant les profils devient le profil « p1 », sous le prénom enregistré.
 - Espace parent, bloc « Profil » : renommer, copier la progression d'un autre profil (tout sauf le prénom ; le mode test et le jeu forcé du profil sont gardés ; la partie en cours n'est pas copiée), supprimer le profil. Sauvegarde, restauration et remise à zéro ne touchent que le profil ouvert.
+
+## Page « Réviser » (décembre 2026)
+
+- Tuile « Réviser » sur l'accueil. La page montre les 6 mots du chantier les moins avancés (puis ceux qui ont eu le plus d'erreurs), en cursive, la partie à apprendre en bleu, avec 4 points de progression jusqu'à « maîtrisé ».
+- Toucher un mot le fait dire par la voix. Consigne : l'écrire sur une feuille, sans regarder. Rien n'est compté : c'est une aide, pas un jeu.

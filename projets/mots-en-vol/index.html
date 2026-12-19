@@ -50,6 +50,7 @@
     <div class="tuiles">
       <button class="tuile orange" id="btn-couvoir"><span class="ico" id="ico-couvoir"></span>Couvoir</button>
       <button class="tuile bleue" id="btn-territoires"><span class="ico">🗺️</span>Ma carte</button>
+      <button class="tuile violette" id="btn-revision"><span class="ico">📖</span>Réviser</button>
     </div>
   </div>
 </section>
@@ -93,6 +94,15 @@
 </section>
 
 <!-- Couvoir -->
+<section id="revision" class="ecran">
+  <div class="barre-haut">
+    <button class="rond" id="btn-retour-rev" aria-label="Retour"><i class="ico-retour"></i></button>
+    <h2>À réviser</h2><span></span>
+  </div>
+  <p class="rev-aide" id="rev-aide"></p>
+  <div class="liste-rev" id="liste-rev"></div>
+</section>
+
 <section id="couvoir" class="ecran">
   <div class="barre-haut">
     <button class="rond" id="btn-retour-couv" aria-label="Retour"><i class="ico-retour"></i></button>

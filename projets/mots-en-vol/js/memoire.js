@@ -35,6 +35,15 @@ export function chantier(mots, actives) {
   return mots.filter(m => actives.includes(m.liste) && enChantier(etats[m.id]));
 }
 
+/** Les mots à réviser : ceux du chantier les moins avancés, puis ceux qui ont eu le plus d'erreurs. */
+export function aReviser(mots, actives, n = 6) {
+  const vus = new Set();
+  return chantier(mots, actives)
+    .sort((a, b) => etats[a.id].b - etats[b.id].b || etats[b.id].err - etats[a.id].err)
+    .filter(m => !vus.has(m.cible.toLowerCase()) && vus.add(m.cible.toLowerCase()))
+    .slice(0, n);
+}
+
 /** Intérêt d'un mot pour la chasse aux fautes : chantier, puis maîtrisé, puis jamais vu. */
 export function interetChasse(id) {
   const e = etats[id];

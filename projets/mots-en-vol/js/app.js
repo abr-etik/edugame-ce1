@@ -444,6 +444,22 @@ function espaceParent() {
   };
 }
 
+// --- Révision : les quelques mots du chantier les moins avancés, à écouter et à écrire ---
+function revision() {
+  montrer("revision");
+  const mots = memoire.aReviser(donnees.mots, profil.listes);
+  $("#rev-aide").textContent = mots.length
+    ? "Touche un mot pour l'entendre. Puis écris-le sur une feuille, sans regarder !"
+    : "Rien à réviser pour l'instant. Bravo !";
+  $("#liste-rev").innerHTML = mots.map(m => {
+    const b = memoire.etat(m.id).b;
+    const debut = m.pre ? echapperHTML(m.pre.toLowerCase()) + " " : "";
+    const cible = echapperHTML(m.pre ? m.cible : m.cible.toLowerCase());
+    return `<button class="carte-rev" data-id="${m.id}"><span class="ecriture">${debut}<b>${cible}</b>${m.post ? " " + echapperHTML(m.post) : ""}</span>
+      <span class="crans" aria-label="${b} sur ${memoire.BOITE_MAITRISE}">${"<i class=\"plein\"></i>".repeat(b)}${"<i></i>".repeat(memoire.BOITE_MAITRISE - b)}</span></button>`;
+  }).join("");
+}
+
 // --- Choix du joueur ---
 function ecranProfils() {
   montrer("profils");
@@ -478,6 +494,15 @@ async function demarrer() {
   $("#btn-son").onclick = () => { son.deverrouiller(); son.basculerSon(); $("#btn-son").innerHTML = iconeSon(son.sonActif()); };
   $("#btn-couvoir").onclick = () => couvoir();
   $("#btn-territoires").onclick = () => territoires();
+  $("#btn-revision").onclick = () => revision();
+  $("#btn-retour-rev").onclick = () => history.back();
+  $("#liste-rev").onclick = e => {
+    const c = e.target.closest("[data-id]"); if (!c) return;
+    son.deverrouiller();
+    document.querySelectorAll(".carte-rev.parle").forEach(x => x.classList.remove("parle"));
+    c.classList.add("parle");
+    son.dire(c.dataset.id, () => c.classList.remove("parle"));
+  };
   $("#btn-fin-accueil").onclick = () => history.back();
   $("#btn-retour-couv").onclick = () => history.back();
   $("#btn-fermer-fiche").onclick = () => history.back();
