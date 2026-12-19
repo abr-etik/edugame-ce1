@@ -217,8 +217,7 @@ function couvoir(id, ouvrir = true, terr = null) {
   montrer("couvoir");
   dessinerCouvoir();
   if (terr) $(`#grille [data-sec="${terr}"]`)?.scrollIntoView({ block: "start" });
-  else if (id) $(`#grille [data-id="${id}"]`)?.scrollIntoView({ block: "center" });
-  else $("#grille").scrollTop = 0;
+  else $(`#grille [data-id="${id || profil.compagnon}"]`)?.scrollIntoView({ block: "center" });
   if (id && ouvrir) ouvrirFiche(id);
 }
 
@@ -228,21 +227,18 @@ function vignetteHTML(r, ombre) {
 
 function dessinerCouvoir() {
   $("#couv-oeufs").innerHTML = compteur(oeufSVG("k"), profil.oeufs);
-  // En haut, « Mes rapaces » : le compagnon en grand, puis les autres rapaces éclos.
-  // Ensuite, une section par territoire avec les rapaces qui restent à faire éclore.
+  // Une section par territoire. Chaque rapace reste dans la sienne : le compagnon en grand (toute la largeur),
+  // les rapaces éclos en vert (« ✔ éclos »), ceux à faire éclore un peu ternis, avec leur prix.
   const g = $("#grille"), haut = g.scrollTop;
-  const comp = parId[profil.compagnon];
-  const miens = RAPACES.filter(x => possede(x.id) && x.id !== comp.id);
-  const voliere = `<h3 class="section-terr section-miens">🪺 Mes rapaces <small>${profil.possedes.length} / ${RAPACES.length}</small></h3>
-    <button class="fiche-compagnon" data-id="${comp.id}"><span class="vignette"><img src="${vignette(comp)}" alt=""></span>
-      <span class="txt"><span class="titre-comp">⭐ Mon compagnon</span><b>${comp.nom}</b><small>il joue avec toi</small></span></button>
-    ${miens.length ? `<div class="grille-terr">${miens.map(x => `<button class="fiche a-moi" data-id="${x.id}">
-      <span class="gemme" style="background:${RARETES[x.r].couleur}"></span><span class="vignette">${vignetteHTML(x)}</span>
-      <span class="nom">${x.nom}</span><span class="prix">✔ éclos</span></button>`).join("")}</div>`
-      : `<p class="couv-vide">Fais éclore un œuf pour agrandir ta famille de rapaces !</p>`}`;
-  g.innerHTML = voliere + TERRITOIRES.map(t => {
-    const restants = RAPACES.filter(x => x.t === t.id && !possede(x.id));
-    const fiches = restants.map(x => {
+  g.innerHTML = TERRITOIRES.map(t => {
+    const especes = RAPACES.filter(x => x.t === t.id);
+    const ordre = [...especes.filter(x => x.id === profil.compagnon), ...especes.filter(x => x.id !== profil.compagnon)];
+    const fiches = ordre.map(x => {
+      if (x.id === profil.compagnon) return `<button class="fiche-compagnon" data-id="${x.id}"><span class="vignette"><img src="${vignette(x)}" alt=""></span>
+        <span class="txt"><span class="titre-comp">⭐ Mon compagnon</span><b>${x.nom}</b><small>il joue avec toi</small></span></button>`;
+      if (possede(x.id)) return `<button class="fiche a-moi" data-id="${x.id}">
+        <span class="gemme" style="background:${RARETES[x.r].couleur}"></span><span class="vignette">${vignetteHTML(x)}</span>
+        <span class="nom">${x.nom}</span><span class="prix">✔ éclos</span></button>`;
       const c = cache(x);
       const badge = x.id === profil.cible ? "Je le couve" : "";
       return `<button class="fiche a-eclore ${x.img || c ? "" : "bientot"} ${c ? "masquee" : ""}" data-id="${x.id}">
@@ -250,9 +246,10 @@ function dessinerCouvoir() {
         <span class="vignette">${vignetteHTML(x, c)}</span><span class="nom">${c ? "?" : x.nom}</span>
         <span class="prix">${c ? "🔒" : x.img ? oeufSVG("f" + x.id) + (x.id === profil.cible ? `${Math.min(profil.oeufs, prix(x))}/${prix(x)}` : prix(x)) : "bientôt"}</span></button>`;
     }).join("");
-    const ferme = !ouvert(t.id);
-    return `<h3 class="section-terr ${ferme ? "ferme" : ""}" data-sec="${t.id}" ${ferme ? `data-t="${t.id}"` : ""}><span>${ferme ? "🔒" : t.ico}</span> ${t.nom}${ferme ? ` <small>${t.prix} ${plumeSVG()}</small>` : ""}</h3>
-      ${restants.length ? `<div class="grille-terr">${fiches}</div>` : `<p class="couv-vide">Tous éclos ✔</p>`}`;
+    const ferme = !ouvert(t.id), eclos = especes.filter(x => possede(x.id)).length;
+    const droite = ferme ? `<small>${t.prix} ${plumeSVG()}</small>` : `<small class="eclos">${eclos} / ${especes.length} éclos</small>`;
+    return `<h3 class="section-terr ${ferme ? "ferme" : ""}" data-sec="${t.id}" ${ferme ? `data-t="${t.id}"` : ""}><span>${ferme ? "🔒" : t.ico}</span> ${t.nom} ${droite}</h3>
+      <div class="grille-terr">${fiches}</div>`;
   }).join("");
   g.scrollTop = haut;
 }

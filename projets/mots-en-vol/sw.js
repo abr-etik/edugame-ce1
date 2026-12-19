@@ -4,7 +4,7 @@
 //   le cache ne sert que hors ligne ou si le réseau traîne (plus de 4 s).
 // - Médias (planches, voix) : cache d'abord. Ils sont gardés d'une version à l'autre
 //   (repérés par leur empreinte) et téléchargés en arrière-plan, sans bloquer la mise à jour.
-const VERSION = "db8ddbfad6";
+const VERSION = "679656b672";
 const CACHE_CODE = "motsenvol-code-" + VERSION, CACHE_MEDIAS = "motsenvol-medias";
 const CODE = [
   "./",
